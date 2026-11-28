@@ -1,20 +1,22 @@
 # PS Preisradar
 
 Eine Website, auf der du PS5- und PS4-Spiele suchst und direkt zu den Preisen in den
-wichtigsten Shops springst. Dazu gibt es die neuesten PlayStation- und Gaming-News.
+wichtigsten Shops springst. Dazu kommende Releases, neue Spiele und Wertungen.
 Ein GitHub-Job aktualisiert die Daten alle 2 Stunden. Die geöffnete Seite lädt sie
 alle 10 Minuten neu.
 
 ## Was die Seite kann
 
-- **Spielesuche mit echten Preisen:** Beim Tippen schlägt die Seite Spiele aus dem kompletten
-  deutschen PS Store vor (PS4 und PS5, rund 16.700 Einträge), mit aktuellem Preis, Rabatt und
-  PS-Plus-Preis. Dazu kommen direkte Links zur Suche nach dem Spiel bei PSPrices, idealo,
-  Amazon, MediaMarkt und Saturn.
-- **Top-Angebote:** die stärksten aktuellen Rabatte im PS Store.
-- **Merkliste:** Spiele merken und immer den aktuellen Preis sehen (wird im Browser gespeichert).
-- **News:** PlayStation Blog (deutsch), PLAY3.DE und Push Square (englisch), neueste zuerst,
-  filterbar nach Quelle. Bei einer Suche erscheinen passende News zum Spiel.
+- **Kommt bald:** angekündigte PS5- und PS4-Spiele mit Termin und Countdown, nach Monat gruppiert.
+  Der Schalter „Nur bekannte Spiele“ blendet kleine Titel ohne eigenen Wikipedia-Artikel aus.
+- **Neu erschienen:** die Releases der letzten sechs Monate, mit Metacritic-Wertung und PS-Store-Preis.
+- **Bestbewertet:** die besten Spiele der letzten zwei Jahre laut Metacritic.
+- **Angebote:** die größten Rabatte im PS Store.
+- **Spielansicht:** Release-Termin, Genre, Entwickler, Wertungen (Metacritic, OpenCritic, IGN,
+  GameSpot, Eurogamer und weitere), der aktuelle PS-Store-Preis (digital) und Links zu den
+  Shops für die Disc-Version (idealo, Amazon, MediaMarkt, Saturn, eBay, Otto).
+- **Suche** über alle Releases und den kompletten deutschen PS Store, mit Vorschlägen beim Tippen.
+- **Merkliste:** Spiele merken und Preis oder Countdown im Blick behalten (im Browser gespeichert).
 
 ## Online stellen (einmalig, ca. 5 Minuten)
 
@@ -30,21 +32,21 @@ alle 10 Minuten neu.
 Danach ist die Seite unter `https://<dein-name>.github.io/ps-preisradar/` erreichbar und
 aktualisiert sich von selbst.
 
-## Woher die Preise kommen
+## Woher die Daten kommen
 
-`scripts/update.mjs` lädt den Katalog über die inoffizielle Schnittstelle, mit der
-store.playstation.com selbst seine Kategorieseiten füllt, und speichert ihn in `data/catalog.json`.
-Sony dokumentiert diese Schnittstelle nicht und kann sie jederzeit ändern. Schlägt der Abruf fehl,
-bleibt der letzte Stand erhalten und im Log des GitHub-Jobs steht eine Warnung. Andere Shops haben
-keine freie Schnittstelle, deshalb gibt es für sie Such-Links.
+- **Digitale Preise:** `scripts/update.mjs` lädt alle 2 Stunden den Katalog über die inoffizielle
+  Schnittstelle, mit der store.playstation.com seine Kategorieseiten füllt (`data/catalog.json`).
+  Sony kann sie jederzeit ändern. Dann bleibt der letzte Stand erhalten.
+- **Releases und Wertungen:** `scripts/releases.mjs` liest alle 12 Stunden die Wikipedia-Listen
+  „List of video games released in <Jahr>“ und die Wertungen aus den Artikeln der Spiele
+  (`data/releases.json`). Bei Portierungen stammen die Wertungen oft von der Originalversion.
+- **Disc-Preise:** idealo, Amazon, MediaMarkt, Saturn und eBay blockieren automatische Abrufe von
+  GitHub-Servern. Deshalb gibt es dort Links zur Suche nach der Disc-Version. Für echte eBay-Preise
+  gibt es die offizielle eBay-Schnittstelle, die einen kostenlosen Entwicklerzugang braucht.
 
 ## Lokal ansehen
 
 ```bash
-node scripts/update.mjs        # News und PS-Store-Katalog holen (ca. 1,5 Min.)
+node scripts/update.mjs        # Katalog und Releases holen (ca. 2 Min.)
 python3 -m http.server 8000    # dann http://localhost:8000 öffnen
 ```
-
-## Weitere News-Quellen
-
-In `scripts/update.mjs` oben in der Liste `FEEDS` eine Zeile mit Name, Sprache und RSS-Adresse ergänzen.

@@ -1,4 +1,4 @@
-# Holt alle 2 Stunden neue News (und Preise, sobald eingerichtet)
+# Holt alle 2 Stunden die PS-Store-Preise (Releases und Wertungen alle 12 Stunden)
 # und veröffentlicht die Seite auf GitHub Pages.
 name: Daten aktualisieren und veröffentlichen
 
@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: News und Preise abrufen
+      - name: Preise, Releases und Wertungen abrufen
         run: node scripts/update.mjs
       - name: Neue Daten speichern
         run: |
