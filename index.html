@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PS Preisradar</title>
-<meta name="description" content="PS5- und PS4-Spiele suchen, aktuelle PS-Store-Preise und Rabatte sehen, mit anderen Shops vergleichen und die neuesten PlayStation-News lesen.">
+<meta name="description" content="PS5- und PS4-Spiele: kommende Releases, neue Spiele mit Wertungen, aktuelle PS-Store-Preise und Links zu Disc-Angeboten.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
@@ -27,7 +27,7 @@
     <form class="search" id="search-form" role="search" autocomplete="off">
       <div class="search__field">
         <label class="visually-hidden" for="q">Spieletitel</label>
-        <input id="q" name="q" type="search" placeholder="z. B. Gran Turismo 7" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest" required>
+        <input id="q" name="q" type="search" placeholder="z. B. Ghost of Yōtei" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest" required>
         <ul class="suggest" id="suggest" role="listbox" aria-label="Vorschläge" hidden></ul>
       </div>
       <div class="platform" role="radiogroup" aria-label="Plattform">
@@ -37,49 +37,40 @@
       </div>
       <button type="submit" id="search-btn">Suchen</button>
     </form>
-    <div class="chips" id="chips" aria-label="Beliebte Suchen"></div>
-  </section>
-
-  <section class="deals" aria-labelledby="deals-title">
-    <div class="panel__head">
-      <h2 id="deals-title">Top-Angebote im PS Store</h2>
-      <p class="sub" id="deals-sub"></p>
-    </div>
-    <ul class="deals__row" id="deals"></ul>
   </section>
 
   <div class="grid">
-    <section class="panel panel--compare" id="compare" aria-labelledby="compare-title">
+    <section class="panel panel--detail" id="detail" aria-labelledby="detail-title">
       <div class="panel__head">
-        <h2 id="compare-title">Preisvergleich</h2>
+        <h2 id="detail-title">Spiel</h2>
         <button class="ghost" id="watch-btn" type="button" hidden>Merken</button>
       </div>
-      <div id="compare-body"></div>
+      <div id="detail-body"></div>
 
       <div class="watch" id="watch" hidden>
         <h3>Deine Merkliste</h3>
         <ul id="watch-list"></ul>
       </div>
-
-      <div class="related" id="related" hidden>
-        <h3 id="related-title">News zum Spiel</h3>
-        <ul id="related-list" class="mini-news"></ul>
-      </div>
     </section>
 
-    <section class="panel panel--news" aria-labelledby="news-title">
-      <div class="panel__head">
-        <h2 id="news-title">Neueste News</h2>
-        <div class="filters" id="filters" role="group" aria-label="Nach Quelle filtern"></div>
+    <section class="panel panel--lists" aria-label="Spielelisten">
+      <div class="tabs" role="tablist" aria-label="Listen">
+        <button type="button" role="tab" id="tab-upcoming" aria-controls="list" aria-selected="true" data-tab="upcoming">Kommt bald</button>
+        <button type="button" role="tab" id="tab-recent" aria-controls="list" aria-selected="false" data-tab="recent">Neu erschienen</button>
+        <button type="button" role="tab" id="tab-top" aria-controls="list" aria-selected="false" data-tab="top">Bestbewertet</button>
+        <button type="button" role="tab" id="tab-deals" aria-controls="list" aria-selected="false" data-tab="deals">Angebote</button>
       </div>
-      <ol class="news" id="news"></ol>
-      <p class="empty" id="news-empty" hidden>Gerade keine News verfügbar. Die Seite versucht es in ein paar Minuten erneut.</p>
+      <div class="list-bar">
+        <p class="list-intro" id="list-intro"></p>
+        <label class="switch" id="notable-wrap"><input type="checkbox" id="notable" checked> Nur bekannte Spiele</label>
+      </div>
+      <div id="list" role="tabpanel" aria-labelledby="tab-upcoming"></div>
     </section>
   </div>
 </main>
 
 <footer class="foot wrap">
-  <p>PS-Store-Preise und News werden alle 2 Stunden automatisch abgerufen. News von PlayStation Blog, PLAY3.DE und Push Square. Die Links zu anderen Shops öffnen dort die Suche nach dem Spiel. Preise können sich jederzeit ändern. Keine offizielle Seite von Sony.</p>
+  <p>Releases und Wertungen: Wikipedia (Metacritic, OpenCritic und Fachmagazine). Digitale Preise: PlayStation Store, alle 2 Stunden aktualisiert. Disc-Preise: Die Shops erlauben keinen automatischen Abruf, deshalb öffnen die Links dort die Suche nach der Disc-Version. Release-Termine gelten meist weltweit und können sich verschieben. Keine offizielle Seite von Sony.</p>
 </footer>
 
 <script src="app.js"></script>

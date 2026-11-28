@@ -1,118 +1,20 @@
-// Holt die neuesten Gaming-News aus RSS-Feeds
-// und den PS-Store-Katalog mit Preisen; schreibt data/news.json und data/catalog.json.
+// Aktualisiert die Daten der Seite:
+//  - data/catalog.json:  kompletter PS-Store-Katalog (PS4/PS5) mit Preisen und Rabatten
+//  - data/releases.json: Releases und Ankündigungen von Wikipedia, mit Wertungen
 // Läuft ohne Abhängigkeiten mit Node 20+ (wird vom GitHub-Workflow aufgerufen).
 
 import { writeFile, readFile, mkdir } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { wikitext, parseReleaseList, parseReviews } from "./releases.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
-
-// Quellen: Name, Sprache, Feed-URL. Weitere Feeds einfach hier ergänzen.
-const FEEDS = [
-  { source: "PlayStation Blog", lang: "de", url: "https://blog.de.playstation.com/feed/" },
-  { source: "PLAY3.DE", lang: "de", url: "https://www.play3.de/feed/" },
-  { source: "Push Square", lang: "en", url: "https://www.pushsquare.com/feeds/latest" },
-];
-
-const MAX_ITEMS = 60;
-const UA = "Mozilla/5.0 (compatible; PS-Preisradar/1.0; RSS reader)";
-
-const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", hellip: "…", ndash: "–", mdash: "—", laquo: "«", raquo: "»", bdquo: "„", ldquo: "“", rdquo: "”", lsquo: "‘", rsquo: "’", auml: "ä", ouml: "ö", uuml: "ü", Auml: "Ä", Ouml: "Ö", Uuml: "Ü", szlig: "ß", eacute: "é" };
-
-function decode(s = "") {
-  return s
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
-    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
-    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
-    .replace(/&([a-z]+);/gi, (m, n) => ENTITIES[n] ?? m);
-}
-
-function stripHtml(s = "") {
-  return decode(decode(s).replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
-}
-
-function tag(xml, name) {
-  const m = xml.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i"));
-  return m ? m[1] : "";
-}
-
-function attr(xml, tagName, attrName) {
-  const m = xml.match(new RegExp(`<${tagName}\\b[^>]*\\b${attrName}=["']([^"']+)["']`, "i"));
-  return m ? decode(m[1]) : "";
-}
-
-function findImage(item) {
-  const candidates = [
-    attr(item, "media:content", "url"),
-    attr(item, "media:thumbnail", "url"),
-    attr(item, "enclosure", "url"),
-    attr(decode(tag(item, "content:encoded")), "img", "src"),
-    attr(decode(tag(item, "description")), "img", "src"),
-  ];
-  return candidates.find((u) => u.startsWith("https://")) || "";
-}
-
-function summarize(text, max = 220) {
-  if (text.length <= max) return text;
-  const cut = text.slice(0, max);
-  return cut.slice(0, cut.lastIndexOf(" ")) + " …";
-}
-
-function parseFeed(xml, feed) {
-  const items = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
-  return items.map((item) => {
-    const link = stripHtml(tag(item, "link")) || attr(item, "link", "href");
-    const date = new Date(stripHtml(tag(item, "pubDate")) || stripHtml(tag(item, "dc:date")));
-    return {
-      title: stripHtml(tag(item, "title")),
-      url: link,
-      source: feed.source,
-      lang: feed.lang,
-      published: isNaN(date) ? null : date.toISOString(),
-      summary: summarize(stripHtml(tag(item, "description"))),
-      image: findImage(item),
-    };
-  }).filter((n) => n.title && n.url.startsWith("https://"));
-}
-
-async function fetchText(url) {
-  const res = await fetch(url, { headers: { "user-agent": UA, accept: "application/rss+xml, application/xml, text/xml" }, signal: AbortSignal.timeout(20000) });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return res.text();
-}
+const UA = "PS-Preisradar/1.0 (https://github.com/tkt4cf64pt-hub/ps-preisradar; private non-commercial site)";
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function readJson(file, fallback) {
   try { return JSON.parse(await readFile(file, "utf8")); } catch { return fallback; }
-}
-
-async function updateNews() {
-  const previous = await readJson(join(DATA, "news.json"), { items: [] });
-  const results = await Promise.allSettled(FEEDS.map(async (f) => parseFeed(await fetchText(f.url), f)));
-  const sources = [];
-  let items = [];
-  results.forEach((r, i) => {
-    const f = FEEDS[i];
-    if (r.status === "fulfilled") {
-      items.push(...r.value);
-      sources.push({ name: f.source, ok: true, count: r.value.length });
-    } else {
-      // Quelle ausgefallen: alte Meldungen dieser Quelle behalten
-      const old = previous.items.filter((n) => n.source === f.source);
-      items.push(...old);
-      sources.push({ name: f.source, ok: false, error: String(r.reason?.message || r.reason) });
-      console.warn(`! ${f.source}: ${r.reason}`);
-    }
-  });
-  const seen = new Set();
-  items = items
-    .filter((n) => (seen.has(n.url) ? false : seen.add(n.url)))
-    .sort((a, b) => (b.published || "").localeCompare(a.published || ""))
-    .slice(0, MAX_ITEMS);
-  const out = { updated: new Date().toISOString(), sources, items };
-  await writeFile(join(DATA, "news.json"), JSON.stringify(out, null, 1) + "\n");
-  console.log(`News: ${items.length} Meldungen (${sources.map((s) => `${s.name} ${s.ok ? s.count : "FEHLER"}`).join(", ")})`);
 }
 
 // ---------- PS-Store-Katalog mit Preisen ----------
@@ -128,7 +30,6 @@ const CATEGORIES = [
 const KINDS = { FULL_GAME: "Vollversion", PREMIUM_EDITION: "Premium-Edition", GAME_BUNDLE: "Bundle" };
 const PAGE = 1000;
 const IMG_PREFIX = "https://image.api.playstation.com/";
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function euroToNumber(s) {
   if (!s) return null;
@@ -166,7 +67,7 @@ function toEntry(p, platform) {
   const base = pr.isFree ? 0 : euroToNumber(pr.basePrice);
   const now = pr.isFree ? 0 : euroToNumber(pr.discountedPrice);
   if (now == null) return null;
-  // Kompaktes Format, damit die Datei klein bleibt (siehe app.js -> loadCatalog)
+  // Kompaktes Format, damit die Datei klein bleibt (siehe app.js)
   return {
     id: p.id,
     n: p.name,
@@ -204,10 +105,64 @@ async function updateCatalog() {
   console.log(`Katalog: ${games.length} Spiele, davon ${games.filter((g) => g.d > 0).length} im Angebot`);
 }
 
+// ---------- Releases und Wertungen (Wikipedia) ----------
+const RELEASES_EVERY_H = 12; // Wikipedia nicht bei jedem Lauf abfragen
+const RATING_BATCH = 20;
+
+async function updateReleases() {
+  const file = join(DATA, "releases.json");
+  const prev = await readJson(file, null);
+  if (prev?.updated && Date.now() - new Date(prev.updated) < RELEASES_EVERY_H * 3600 * 1000 && !process.env.FORCE_RELEASES) {
+    console.log(`Releases: Stand ist jünger als ${RELEASES_EVERY_H} Std., übersprungen.`);
+    return;
+  }
+  const year = new Date().getUTCFullYear();
+  const games = [];
+  for (const y of [year - 1, year, year + 1, year + 2]) {
+    const page = `List of video games released in ${y}`;
+    const texts = await wikitext([page]);
+    const text = texts.get(page);
+    if (!text) { console.log(`Releases ${y}: keine Liste vorhanden`); continue; }
+    const list = parseReleaseList(y, text);
+    games.push(...list);
+    console.log(`Releases ${y}: ${list.length} PS4/PS5-Spiele`);
+    await sleep(1000);
+  }
+  if (games.length < 100) throw new Error(`nur ${games.length} Releases, Stand wird nicht ersetzt`);
+
+  // Wertungen für erschienene Spiele mit eigenem Artikel
+  const today = new Date().toISOString().slice(0, 10);
+  const oldRatings = new Map((prev?.games || []).filter((g) => g.reviews).map((g) => [g.wiki, g.reviews]));
+  const titles = [...new Set(games.filter((g) => g.wiki && g.date && g.date <= today).map((g) => g.wiki))];
+  const ratings = new Map();
+  let failed = 0;
+  for (let i = 0; i < titles.length; i += RATING_BATCH) {
+    const batch = titles.slice(i, i + RATING_BATCH);
+    try {
+      const texts = await wikitext(batch);
+      for (const t of batch) {
+        const r = texts.has(t) ? parseReviews(texts.get(t)) : null;
+        if (r) ratings.set(t, r);
+      }
+    } catch (err) {
+      failed++;
+      batch.forEach((t) => oldRatings.has(t) && ratings.set(t, oldRatings.get(t)));
+    }
+    await sleep(800);
+  }
+  for (const g of games) if (g.wiki && ratings.has(g.wiki)) g.reviews = ratings.get(g.wiki);
+
+  games.sort((a, b) => (a.date || "9999") .localeCompare(b.date || "9999") || a.title.localeCompare(b.title));
+  const out = { updated: new Date().toISOString(), source: "Wikipedia (List of video games released in …)", games };
+  await writeFile(file, JSON.stringify(out).replace(/\},\{"title"/g, '},\n{"title"') + "\n");
+  console.log(`Wertungen: ${ratings.size} von ${titles.length} Spielen${failed ? `, ${failed} Abfragen fehlgeschlagen` : ""}`);
+}
+
 await mkdir(DATA, { recursive: true });
-await updateNews();
-try {
-  await updateCatalog();
-} catch (err) {
-  console.warn(`! PS-Store-Katalog: ${err.message} (alter Stand bleibt erhalten)`);
+for (const [name, job] of [["PS-Store-Katalog", updateCatalog], ["Releases", updateReleases]]) {
+  try {
+    await job();
+  } catch (err) {
+    console.warn(`! ${name}: ${err.message} (alter Stand bleibt erhalten)`);
+  }
 }
