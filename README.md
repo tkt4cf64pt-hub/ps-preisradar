@@ -40,9 +40,11 @@ aktualisiert sich von selbst.
 - **Releases und Wertungen:** `scripts/releases.mjs` liest alle 12 Stunden die Wikipedia-Listen
   „List of video games released in <Jahr>“ und die Wertungen aus den Artikeln der Spiele
   (`data/releases.json`). Bei Portierungen stammen die Wertungen oft von der Originalversion.
-- **Disc-Preise:** idealo, Amazon, MediaMarkt, Saturn und eBay blockieren automatische Abrufe von
-  GitHub-Servern. Deshalb gibt es dort Links zur Suche nach der Disc-Version. Für echte eBay-Preise
-  gibt es die offizielle eBay-Schnittstelle, die einen kostenlosen Entwicklerzugang braucht.
+- **Disc-Preise:** eBay über die offizielle Browse API (`scripts/ebay.mjs`, alle 12 Stunden,
+  `data/ebay.json`): günstigstes Sofort-Kaufen-Angebot neu und gebraucht inklusive Versand, für
+  bekannte Spiele der letzten zwei Jahre und Vorbestellungen der nächsten 60 Tage. Dafür braucht
+  das Repo die Secrets `EBAY_CLIENT_ID` und `EBAY_CLIENT_SECRET`. idealo, Amazon, MediaMarkt und
+  Saturn blockieren automatische Abrufe, dort gibt es Links zur Suche.
 
 ## Lokal ansehen
 

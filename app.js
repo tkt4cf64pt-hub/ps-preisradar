@@ -31,7 +31,7 @@ const REVIEW_ORDER = ["IGN", "GameSpot", "Game Informer", "Eurogamer", "GamesRad
 const $ = (id) => document.getElementById(id);
 const state = {
   store: [], storeById: new Map(), storeByNorm: new Map(), catalogUpdated: null,
-  releases: [], releasesUpdated: null,
+  releases: [], releasesUpdated: null, ebay: {}, ebayUpdated: null,
   tab: "upcoming", limit: 60, notable: true, current: null, suggest: [], active: -1,
 };
 const matchCache = new Map();
@@ -268,7 +268,22 @@ function renderDetail() {
   }
   digital.append(...shopLinks(DIGITAL_LINKS, v.title, pf));
 
-  const disc = el("ul", { class: "shops" }, ...shopLinks(DISC_SHOPS, v.title, pf));
+  // eBay-Preise (offizielle Schnittstelle), sonst nur Links
+  const eb = state.ebay[`${norm(r ? r.title : v.title)}|${pf}`];
+  const ebayRows = [];
+  for (const [cond, label] of [["new", "neu"], ["used", "gebraucht"]]) {
+    const o = eb?.[cond];
+    const url = safeUrl(o?.url);
+    if (!o || !url) continue;
+    ebayRows.push(el("li", { class: "shop is-live" }, el("a", { href: url, target: "_blank", rel: "noopener noreferrer" },
+      el("span", { class: "shop__name" }, `eBay · ${label}`, el("span", { class: "shop__hint", text: o.title || "" })),
+      el("span", { class: "price" },
+        el("span", { class: "price-now", text: euro(o.total) }),
+        el("span", { class: "price-plus", text: o.ship > 0 ? `inkl. ${euro(o.ship)} Versand` : "Versand kostenlos" })))));
+  }
+  const discShops = ebayRows.length ? DISC_SHOPS.map((s) => (s.name === "eBay" ? { ...s, name: "eBay: alle Angebote", hint: "Weitere Angebote ansehen" } : s)) : DISC_SHOPS;
+  const disc = el("ul", { class: "shops" }, ...ebayRows, ...shopLinks(discShops, v.title, pf));
+  const discNote = ebayRows.length ? `eBay-Preis ${timeAgo(eb.at)}, günstigstes Sofort-Kaufen-Angebot` : "Physische Version";
 
   const more = el("div", { class: "more" });
   if (r?.wiki) more.append(el("a", { href: wikiUrl(r.wiki), target: "_blank", rel: "noopener noreferrer", text: "Mehr bei Wikipedia" }));
@@ -279,7 +294,7 @@ function renderDetail() {
     facts.childElementCount ? facts : null,
     scoreSect,
     el("div", { class: "sect" }, el("div", { class: "sect__head" }, el("h4", { text: "Digital" }), el("span", { text: "Download-Version" })), digital),
-    el("div", { class: "sect" }, el("div", { class: "sect__head" }, el("h4", { text: "Disc" }), el("span", { text: "Physische Version" })), disc),
+    el("div", { class: "sect" }, el("div", { class: "sect__head" }, el("h4", { text: "Disc" }), el("span", { text: discNote })), disc),
     more));
 }
 
@@ -476,6 +491,14 @@ async function refresh() {
       changed = true;
     }
   } catch { /* alter Stand bleibt */ }
+  try {
+    const eb = await getJson("data/ebay.json");
+    if (eb.updated !== state.ebayUpdated && eb.prices && typeof eb.prices === "object") {
+      state.ebay = eb.prices;
+      state.ebayUpdated = eb.updated || null;
+      changed = true;
+    }
+  } catch { /* noch keine eBay-Daten */ }
   if (changed) {
     matchCache.clear();
     if (state.current) {

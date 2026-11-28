@@ -28,6 +28,9 @@ jobs:
           node-version: 22
       - name: Preise, Releases und Wertungen abrufen
         run: node scripts/update.mjs
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
       - name: Neue Daten speichern
         run: |
           git config user.name "github-actions[bot]"

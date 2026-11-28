@@ -158,8 +158,38 @@ async function updateReleases() {
   console.log(`Wertungen: ${ratings.size} von ${titles.length} Spielen${failed ? `, ${failed} Abfragen fehlgeschlagen` : ""}`);
 }
 
+// ---------- Disc-Preise (eBay, offizielle Schnittstelle) ----------
+const EBAY_EVERY_H = 12; // eBay erlaubt 5.000 Abfragen pro Tag
+
+async function updateEbay() {
+  const id = process.env.EBAY_CLIENT_ID, secret = process.env.EBAY_CLIENT_SECRET;
+  if (!id || !secret) { console.log("eBay: keine Zugangsdaten hinterlegt, übersprungen."); return; }
+  const file = join(DATA, "ebay.json");
+  const prev = await readJson(file, null);
+  if (prev?.updated && Date.now() - new Date(prev.updated) < EBAY_EVERY_H * 3600 * 1000 && !process.env.FORCE_EBAY) {
+    console.log(`eBay: Stand ist jünger als ${EBAY_EVERY_H} Std., übersprungen.`);
+    return;
+  }
+  const rel = await readJson(join(DATA, "releases.json"), { games: [] });
+  const now = new Date();
+  const from = new Date(now); from.setFullYear(from.getFullYear() - 2);
+  const until = new Date(now); until.setDate(until.getDate() + 60);
+  const iso = (d) => d.toISOString().slice(0, 10);
+  // bekannte Spiele der letzten zwei Jahre und Vorbestellungen der nächsten 60 Tage
+  const games = [];
+  for (const r of rel.games) {
+    if (!r.wiki || !r.date || r.date < iso(from) || r.date > iso(until)) continue;
+    for (const platform of r.platforms) games.push({ title: r.title, platform });
+  }
+  games.sort((a, b) => a.title.localeCompare(b.title));
+  const { ebayPrices } = await import("./ebay.mjs");
+  const { prices, calls, found } = await ebayPrices(games, { id, secret, previous: prev?.prices || {} });
+  await writeFile(file, JSON.stringify({ updated: new Date().toISOString(), source: "eBay Browse API (EBAY_DE)", prices }).replace(/\},"/g, '},\n"') + "\n");
+  console.log(`eBay: ${found} von ${games.length} Spielen mit Angebot (${calls} Abfragen)`);
+}
+
 await mkdir(DATA, { recursive: true });
-for (const [name, job] of [["PS-Store-Katalog", updateCatalog], ["Releases", updateReleases]]) {
+for (const [name, job] of [["PS-Store-Katalog", updateCatalog], ["Releases", updateReleases], ["eBay", updateEbay]]) {
   try {
     await job();
   } catch (err) {
