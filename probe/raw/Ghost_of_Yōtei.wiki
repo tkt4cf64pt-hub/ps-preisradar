@@ -1,0 +1,458 @@
+{{short description|2025 video game}} 
+{{Use American English|date=September 2024}}
+{{Use mdy dates|date=September 2024}}
+{{Infobox video game
+| title = Ghost of Yōtei
+| image = Ghost of Yōtei cover art.png
+| developer = [[Sucker Punch Productions]]
+| publisher = [[Sony Interactive Entertainment]]
+| director = {{ubl|Nate Fox|Jason Connell}}
+| producer = Brian Fleming
+| artist = Joanna Wang
+| writer = {{ubl|Ian Ryan|John Dombrow|Li Kuo|Ariadna Martinez|Courtney Woods}}
+| composer = [[Wataru Hokoyama|Toma Otowa]]
+| platforms = [[PlayStation 5]]
+| released = October 2, 2025
+| genre = [[Action-adventure]]
+| modes = [[Single-player]], [[multiplayer]]
+}}
+'''''Ghost of Yōtei''''' is a 2025 [[action-adventure game]] developed by [[Sucker Punch Productions]] and published by [[Sony Interactive Entertainment]]. It is a standalone sequel to the 2020 game ''[[Ghost of Tsushima]]''.<ref name="Kotaku Reveal" /> Set in 1603 in [[Ezo]], Japan, the story follows Atsu, a [[mercenary]] seeking vengeance against the "Yōtei Six" for slaughtering her family sixteen years prior.
+
+''Ghost of Yōtei'' was released for the [[PlayStation 5]] on October 2, 2025. It received generally positive reviews and sold over 3.3 million copies by November 2025. The game won "[[D.I.C.E. Award for Adventure Game of the Year|Adventure Game of the Year]]" at the [[29th Annual D.I.C.E. Awards]]. A [[Multiplayer video game|multiplayer]] mode titled ''Ghost of Yōtei: Legends'' was released in March 2026, and the game's Complete Edition, featuring new DLC, in the form of both ''Legends'', a single-player narrative-expansion titled ''Echoes of Sekigahara'', and a survival mode titled "Most Wanted", was released on October 1, 2026.
+
+==Gameplay==
+[[File:Ghost of Yotei gameplay screenshot.jpg|thumb|right|''Ghost of Yōtei'' introduces several new weapons, including the ''[[yari]]'' (spear).]]
+''Ghost of Yōtei'' is played in the [[Third-person (video games)|third-person perspective]], and features elements of combat, stealth, and open-world exploration. As Atsu, the player is free to explore various regions of Ezo, each with its own series of locations to visit, allies to recruit, and enemies to fight. 
+
+===Combat===
+As the player progresses through the story, they unlock an arsenal of melee, ranged, and throwable weapons, expanding upon the selection available in ''Tsushima''. The "stance" system has been replaced by a "weapon counter system"; unlocking new weapons gives the player more options to counter various enemy archetypes. Atsu begins with a single ''[[katana]]'', and as the game progresses, she unlocks the ''[[yari]]'' (spear), ''[[kusarigama]]'' (chain-sickle), ''[[ōdachi]]'' (two-handed greatsword), and will also be able to dual-wield ''katana''. The ''hankyu'' and ''[[yumi]]'' bows return from ''Tsushima'', and Atsu can also gain access to a ''[[Tanegashima (gun)|tanegashima]]'' (matchlock rifle) and a ''tanzutsu'' (matchlock pistol).  
+
+Returning elements from ''Tsushima's'' gameplay are combination attacks (that must be parried), and unblockable attacks (that must be evaded). New features include disarming attacks that can cause Atsu or her enemies to drop their weapons, and the ability to pick up and throw dropped weapons at foes.<ref name="GSpot" /> Atsu can use a resource called "Spirit" which functions similarly to "Resolve" from the first game, using it to heal herself or perform powerful moves in combat. Throughout the game, Atsu befriends a wild wolf, which she can summon to aid her in combat or stealth encounters. 
+
+===Environments and Exploration===
+''Ghost of Yōtei''{{'s}} environments have been updated with dynamic weather effects inspired by the real climate around [[Mount Yōtei]], including snow, rain, and [[aurora borealis]].<ref name="SOP" /> The game is divided into several unique biomes, each with their own characteristics and enemy archetypes. For example, Teshio Ridge in the north of the map is dominated by the Kitsune and the Nine-Tails shinobi clan, and its freezing temperatures will reduce Atsu's maximum health. Oshima Coast in the south is dominated by the best-equipped of Lord Saito's forces, with many of them wielding firearms. 
+
+Unlike in ''Tsushima'', Atsu is able to use the grappling hook from the beginning of the game, and will frequently use it to climb up and down from steep ledges and swing along treacherous paths.
+
+Atsu has the ability to set up a camp almost anywhere on the map, allowing her to regain health and spirit, cook meals for stat boosts, craft ammunition, and interact with vendors to trade resources and equipment.<ref name="GSpot" /> Side activities allow the player to improve their statistics; returning from ''Tsushima'', players can bathe in ''[[onsen]]'' (hot springs), cut bamboo, and follow foxes and trek steep mountain paths to find charms and altars to learn new skills. 
+
+New side activities include [[Ink wash painting|''sumi-e'' painting]] (replacing ''Tsushima''{{'s}} ''[[haiku]]'' composition), gambling by playing ''zeni hajiki'', and learning new songs on the ''[[shamisen]]''. The "guiding wind" also returns to direct Atsu to objectives, and its target can be changed by playing the ''[[shamisen]].''<ref name="SOP" /><ref name="GSpot" /> 
+
+===Storyline===
+The game is open-world, and allows the player to explore the various regions at their own pace on their quest to defeat the Yōtei Six (with the exception of the Snake and Lord Saito's family, who are fought as the first and final bosses respectively). 
+
+Players can take on side-quests for [[Non-player character|NPC]]s for money, rewards, or cosmetic items. New activities include "Bounties", which can be found in each region of the map. Atsu can pursue these quests to defeat especially powerful enemies in exchange for money and cosmetic items. In order to get stronger, Atsu's quest will also lead her to master the various weapons and acquire new equipment, culminating in her final battle against Lord Saito.<ref name="GSpot" /> 
+
+Kurosawa Mode returns to ''Ghost of Yōtei'', based on the black-and-white films of [[Akira Kurosawa]]. Two additional modes, inspired by the works of [[Takashi Miike]] and [[Shinichirō Watanabe]], are also available in the game.<ref name="f3WqZ" />
+
+=== Multiplayer ===
+A sequel to ''Tsushima''{{'s}} [[co-op multiplayer]] ''Legends'' mode was announced, titled ''Ghost of Yōtei: Legends''. Like its previous entry, it will feature two-player story missions and four-player survival matches where players will fight against gigantic, monstrous versions of the Yōtei Six and enemies inspired by [[Japanese mythology]]. ''Yōtei: Legends'' released on March 10, 2026 as a free update for all base game owners.<ref name="PS DLC" /><ref>{{Cite web |last=McCaffrey |first=Ryan |date=2026-02-12 |title=Ghost of Yotei: Legends Announced as Free DLC {{!}} Sony State of Play |url=https://www.ign.com/articles/ghost-of-yotei-legends-announced-as-free-dlc-sony-state-of-play |access-date=2026-02-13 |website=[[IGN]] |language=en}}</ref>
+
+=== Downloadable Content ===
+As part of the game's one year anniversary, Sucker Punch studios announced a re-release of the game. Titled ''Ghost of Yōtei: Complete Edition'', the game includes all previously released content, as well as a new narrative expansion, ''Echoes of Sekigahara'', and a new single-player combat survival mode, ''Most Wanted''. Players who already owned the game at launch could upgrade to the Complete Edition for a reduced cost. <ref name="PS DLC" /><ref>{{Cite web|last=Goldfarb |first=Andrew |date= 2026-08-12 |title=Ghost of Yōtei Complete Edition Comes to PS5 October 2 |url=https://blog.playstation.com/2026/08/12/20260813-goy/ |access-date=2026-10-03| website=[[PlayStation Blog]] |language=en}}</ref>
+
+''Echoes of Sekigahara'' is set as part of the game's main story, before Atsu confronts Lord Saito, and explores some of the events prior to her returning to Ezo to exact her revenge, and the consequences of her quest. In addition to a previously unseen region being added to the main game, the expansion includes new enemy archetypes, skills, and armor sets with unique perks. Meanwhile, ''Most Wanted'' is a rogue-like combat survival mode, in which players can take on waves of enemies that culminate in a boss fight against a member of the Yōtei Six. Players can play as Atsu, Oyuki, new character Nagato (who appears in the ''Echoes of Sekigahara'' narrative), and Jin Sakai, the player character and protagonist of ''[[Ghost of Tsushima]]''. <ref name="PS DLC"/><ref>{{Cite web|last=Goldfarb |first=Andrew |date= 2026-09-03 |title=Jin Sakai returns in Ghost of Yōtei: Most Wanted |url=https://blog.playstation.com/2026/09/03/20260904-goy/ |access-date=2026-10-03| website=[[PlayStation Blog]] |language=en}}</ref>
+
+Besides the paid content, Sucker Punch also released the ''Beauty of Yōtei'' mode, a purely visual mode which allows for more opportunities for players to take in-game photos of Ezo's environment, and new tracks for ''Watanabe Mode'', as a free update.
+
+''Ghost of Yōtei: Complete Edition'' was launched on October 1, 2026 globally, and on October 2 in Asia, Australia and New Zealand.
+
+==Synopsis==
+
+=== Premise ===
+The story is set in the environs of [[Mount Yōtei]] in [[Ezo]] (modern-day [[Hokkaido]], Japan) in 1603, 329 years after the events of ''Tsushima''. The main character, Atsu ([[Erika Ishii]] / [[Fairouz Ai]]), is a wandering mercenary who adopts the persona of the vengeful ''[[onryō]]'' in her quest to hunt down the "Yōtei Six" – renegade [[samurai]] Lord Nariaki Saito ([[Feodor Chin]] / [[Miou Tanaka]]) and his lieutenants the Snake/Yukiharu ([[Nelson Lee]] / Mutsumi Sasaki), the Oni/Lord Hyozo (Tommy Kang / [[Atsushi Miyauchi]]), the Kitsune/Dojun ([[Matthew Yang King]] / [[Jun Fukuyama]]), and Saito's sons, the Spider/Sakichi ([[Robert Wu]] / [[Tomokazu Sugita]]) and the Dragon/Ukichi ([[David Sakurai]] / [[Tomokazu Seki]]) – who, sixteen years prior, had slaughtered her family, destroyed her home, and left her for dead, pinned against a burning [[ginkgo]] tree with her father's ''[[katana]]''.<ref name="NYT Reveal" /><ref name="GameKult" /><ref name="PS" /><ref name="YoteiReleaseDate" />
+
+Supporting characters allied with Atsu – referred to as her "Wolf Pack" – include Oyuki (Jeannie Bolet / [[Romi Park]]), a traveling ''[[shamisen]]'' performer and former Yōtei Six member; Jubei ([[Noshir Dalal]] / Shogo Nakamura), Atsu's twin brother and a [[Matsumae clan]] samurai who goes by the title Lord Kitamori; and Kiku ([[Suzie Yeung]] / [[Shion Wakayama]]), Jubei's teenage daughter.
+
+===Plot===
+{{Hatnote|Note: After killing the Snake in the prologue, Atsu can choose to pursue either the Oni or the Kitsune, before engaging the final members of the Yōtei Six.}}
+<!-- Per MOS:VGPLOT, plot summaries for video games should be less than 700 words. Please check the word count before making any additions. As of 8 January, 2026, the word count is 699 -->
+
+In 1587, after her family is killed, a young girl named Atsu is left for dead by a band of outlaws known as the Yōtei Six, led by the renegade [[samurai]] [[Daimyo|lord]] Nariaki Saito, in an event later called the Night of the Burning Tree. Atsu survives and flees [[Ezo]], becoming a wandering mercenary for the next sixteen years before returning home to exact revenge against the Yōtei Six. She first finds the Snake drunk in a backwater village and kills him, but is seriously wounded in the process. Atsu miraculously survives and recovers from her injury, causing witnesses to fearfully dub her the "''[[onryō]]''". Saito puts a bounty on her head.
+
+Returning to her family home, Atsu begins her hunt for the remaining Yōtei Six. She learns that Saito is recruiting soldiers to claim the entire island of Ezo for himself, as the self-appointed "Shogun of the North"; the [[Matsumae clan]], who are loyal to the [[Shogun]], have declared war against Saito. Atsu travels around Yōtei, killing Saito's forces, assisting locals, and training under various weapon masters. As Atsu's reputation grows, many ''[[rōnin]]'' attempt to claim her bounty, and Atsu gains new allies who aid her, known as the "Wolf Pack".
+
+After learning how to dual wield ''katana'' from Hanbei, formerly Ezo's best bounty hunter and an old friend of her father, Atsu attempts to assassinate Saito at his training camp, but fails. Surprised she is alive, he challenges her to a duel, which is interrupted when the Matsumae attack the stronghold; Hanbei manages to save her and encourages her to stop chasing her vendetta, while Saito escapes.
+
+While pursuing the Oni in Ishikari Plain, Atsu discovers her brother Jubei also survived the massacre and was rescued by the Matsumae clan, rising in rank to become the samurai officer Lord Kitamori. Atsu and Jubei infiltrate the Oni’s stronghold, Ishikari Castle, to assassinate him, but their attempt is unsuccessful, and the two flee. Jubei struggles to reconcile his love for his sister and his duty to the Matsumae, coupled with her recklessness and disregard for the lives of the prisoners taken by the Oni, and he leaves her behind in frustration before returning to his men. Atsu heads to a Matsumae camp to obtain information from a former Oni Raider named Mad Goro, but the Oni's forces arrive and slaughter the samurai. The siblings reconcile and learn of a secret passage into the castle. They infiltrate, incite a prisoner rebellion, and slay the Oni together, and Atsu helps burn down the castle.
+
+After narrowly surviving an ambush in Teshio Ridge, Atsu assists the traveling ''shamisen'' performer Oyuki to track down the Kitsune and thwart his production of [[Aconitum#As a poison|wolfsbane poison]] at his fortress. When the Kitsune fails to recognize her, Atsu deduces that Oyuki was the original Kitsune; Oyuki admits she was formerly the Kitsune who served as Saito's ''[[shinobi]]'', who saved Atsu and let her escape after Saito hanged Atsu's mother. Disillusioned by the Night of the Burning Tree, Oyuki planned to betray him, but was herself betrayed and replaced as the Kitsune by her disciple, Dojun, with Saito branding her as punishment. After a duel, Atsu forgives Oyuki, who teaches her ''shinobi'' techniques, gives her the antidote to Dojun's toxin, and helps her to kill him.
+
+As Atsu and Jubei reunite at home, Jubei meets Oyuki and nearly attacks her in anger when she reveals she was the Kitsune, before she informs the siblings that Saito and his sons, the Dragon and the Spider, are planning to attack the [[Matsumae Domain|Matsumae heartland]], shocked to discover that Saito has an entire fleet of warships. After breaking through enemy lines, Jubei saves a teenager from execution, revealing she is his daughter, Kiku. While Jubei takes her to the safety of [[Matsumae Castle]], Atsu and Oyuki search for Saito's sons. With the Dragon proving too cautious after Atsu and Jubei attempt to kill him at the lighthouse, Atsu captures his younger brother, the Spider, as he re-enacts the Night of the Burning Tree as a play; enraged, she massacres the Saito forces, but stops at killing the Spider, and Oyuki takes him to Matsumae Castle. The Matsumae organize his public execution to lure out the Dragon, with the Spider mentioning his clan's burial grounds in Tokachi Range, but they are outmaneuvered by a Saito counterattack on the castle and distracted by Saito's ships. Jubei and Oyuki leave to defend the castle and save Kiku, imploring Atsu to help, but she stays to kill the Dragon; as the castle is destroyed, Jubei and Oyuki end up missing, despite Atsu fighting through Saito's men to reach them. The Spider manages to recover the Dragon's body and brings it to Saito, who angrily disowns him for letting his brother die and orders him to bury the Dragon.
+
+Finding Kiku safe at a nearby temple, Atsu evacuates her to her family home and begins to have doubts about her grudge when Kiku similarly becomes obsessed with revenge and lambasts her for abandoning Jubei and Oyuki to kill the Dragon, going to Hanbei for help. At Saito's clan cemetery, she tracks down the Spider, who reveals Jubei and Oyuki were captured by Saito, and tells her that he lost his infant sister after Atsu's father betrayed Saito. Following a duel that leads Atsu to spare the Spider, he offers to lead her to his father's castle, before leaving Ezo for the mainland. Atsu rescues Jubei and Oyuki and learns Saito is waiting for her at her family home with Kiku as his hostage. Together, Atsu and Jubei duel Saito, but Jubei is mortally wounded. Atsu manages to disarm Saito and pin him to her family ginkgo tree with both of their swords, and when he begs her to kill him, she leaves him to bleed out, promising to Jubei that she will raise Kiku in his stead before Jubei dies of his wounds; when Atsu sees Kiku as her younger self, she embraces her. Having finally found closure and something to live for instead of revenge, she retires the ''onryō'' role to live a quiet, peaceful life as Kiku's guardian.
+
+====''Echoes of Sekigahara''====
+{{Hatnote|Note: The narrative of ''Echoes of Sekigahara'' is set after Atsu has taken down the Oni and the Kitsune, and before she confronts the remaining members of the Yōtei Six.}}
+Atsu learns from bounty broker Kojiro of a new bounty for "Nagato the Handsome", whom she recognizes. Travelling to the Ashoro Foothills in eastern Ezo, Atsu discovers that it has been overrun by the Vipers, a faction who once served under the Snake. With his death at Atsu's hands, his followers have begun fighting among themselves while vying for Lord Saito's favor to become a new member of the Yōtei Six. 
+
+Atsu reunites with Nagato, albeit on uneasy terms. It is revealed that three years prior to the events of the game, Nagato was a commander for the Western Army at the [[Battle of Sekigahara]], and Atsu had been hired as an ''[[Ashigaru|ashigaru]]''. The two also developed feelings for each other as they spent more time together. Nagato also coached Atsu in archery, and was responsible for forging her the grappling hook she uses. However, Atsu and Nagato fell out when the latter betrayed the Western Army, having been promised wealth and status by the Eastern factions (led by [[Tokugawa Ieyasu]]). 
+
+In the present day, Atsu briefly allies with Nagato to take down the Vipers, which leads to them invading the Snake's estate deep in the swamps. They discover a stash of gold, and learn that Lord Saito has used gold from a wrecked Portuguese merchant ship to fund his war effort. They also find out that the Snake was responsible for protecting the bulk of the treasure, and had drawn a map to recover it for his master someday. Although the two initially plan to claim the treasure together, Atsu learns that Nagato has been asking about the bounty on her head. Feeling betrayed, Atsu cuts ties with Nagato. 
+
+While on the trail for Saito's fortune, Atsu finds that Nagato has been captured by the Vipers, who turn him over to Saito's elite Black Guard. Rescuing him, Atsu learns that Nagato never intended to claim her bounty, and that he still has feelings for her. Nagato also shares that he intends to use a portion of Saito's fortune to build a forge and begin a new life, touching Atsu and causing her to re-consider her impression of him. In a last-ditch effort to cripple Saito's war effort, Nagato and Atsu bury the gold caravan in a landslide, and recover some of the money. However, the gold is spilled during their escape attempt, and Nagato is killed by the Vipers while attempting to gather the money. A distraught Atsu exacts vengeance on the Vipers, cremates Nagato's body, and donates the gold to the people of Ashoro to rebuild their homes, before resuming her quest for revenge.
+
+== Development ==
+[[File:Hokkaido-Toya Lake-xl (cropped).jpg|thumb|The game's creative directors were inspired by the sight of [[Mount Yōtei]] reflecting across [[Lake Tōya]].<ref name="NYT Reveal" />]]
+''Ghost of Yōtei'' began pre-production in 2021.<ref name="DigiPen" /> The game cost around $60 million to develop, similar to its predecessor.<ref>{{cite web|url=https://www.gamesradar.com/games/open-world/at-roughly-usd60-million-ghost-of-yotei-has-dodged-the-spiralling-sequel-costs-that-rocked-marvels-spider-man-2-and-horizon-forbidden-west/|title=At roughly $60 million, Ghost of Yotei has dodged the spiralling sequel costs that rocked Marvel's Spider-Man 2 and Horizon Forbidden West|first=Ali|last=Jones|work=[[GamesRadar+]]|date=September 22, 2025|accessdate=September 13, 2026}}</ref> According to Rob Davis, Sucker Punch's Campaign Director, the studio wanted the game to be an origin story to allow "the narrative, gameplay, and the character [to] all grow together."<ref name = "Davis"/> Creative directors Nate Fox and Jason Connell worked together on the game's pitch; Fox focussed on the story and character perspectives, including the theme of vengeance, whilst Connell – a former art director – brought ideas focussing on world-building, and wanted [[Hokkaido]] as the setting.<ref name = "Davis"/>
+
+During research trips for the game's setting, [[Sucker Punch Productions]] were inspired by the "stunning" view of [[Mount Yōtei]] reflecting across [[Lake Tōya]], after they had visited "more than a dozen location" across [[northern Japan]].<ref name="NYT Reveal" /> The development team recorded nature sounds at [[Shiretoko National Park]].<ref name="NYT Reveal" /> The team relied upon cultural advisors during development, as well as visiting important cultural sites and consulting with the local [[Ainu people]] on their trips to Japan.<ref name="GRadar Cultural" />
+
+The game's directors felt a [[women in video games|female protagonist]] was key to convey the theme of an "underdog defying society's expectations"; Fox said Atsu's in-game reputation as an ''[[onryō]]'' grows as "People think there's no way this woman could have taken out members of the Yōtei Six unless she is a supernatural creature."<ref name="BBC Newsbeat">{{cite news |last1=Richardson |first1=Tom |title=Ghost of Yotei: A return to form for PlayStation? |url=https://www.bbc.com/news/articles/c2lxy1w121lo |access-date=27 January 2026 |work=[[BBC Newsbeat]] |date=3 October 2025}}</ref>
+
+Fox wanted a sequel to ''Tsushima'' to maintain its core elements: "transporting the player to the romance and beauty of [[feudal Japan]]".<ref name="NYT Reveal" /> Combat was designed to mimic the feel of a "classic [[Samurai cinema|samurai movie]]".<ref name="Verge" /> Compared to ''Tsushima'', the studio wanted to make the game world of ''Yōtei'' more varied, with more unique activities for players to complete.<ref name="IGN weapon" />
+
+== Release ==
+''Ghost of Yōtei'' was officially revealed during [[PlayStation]]'s [[State of Play (video program)|State of Play]] presentation on September 24, 2024,<ref name="Kotaku Reveal" /> and it was nominated for Most Anticipated Game at [[The Game Awards 2024|the Game Awards]] in November 2024.<ref name="Variety TGA" /> On April 23, 2025, it was confirmed that the game was scheduled for release for the [[PlayStation 5]] on October 2, 2025.<ref name="YoteiReleaseDate" /> In March 2026 it was revealed that despite the port being nearly finished, ''Ghost of Yotei'' will not be released on PC.<ref>{{Cite news |date=2026-03-04 |title=Sony is U-turning on its 'let's put our games on PC' strategy, says report |url=https://www.pcgamer.com/gaming-industry/kiss-goodbye-to-ghost-of-yotei-on-pc-sony-is-u-turning-on-its-lets-put-our-games-on-pc-strategy-and-bunkering-back-down-with-console-exclusives-says-bloomberg/ |access-date=2026-07-24 |work=PC Gamer |language=en}}</ref>
+
+On September 10, 2025, Sucker Punch developer Drew Harrison posted a joke on [[Bluesky]] regarding the [[assassination of Charlie Kirk]].<ref name="Gach" /><ref name="GameBiz" /><ref name="gamdevdrew" /> The next day, Harrison reported that she had been subjected to an ongoing harassment campaign and individuals were contacting her employer in an attempt to [[Reprisals against commentators on the Charlie Kirk assassination|have her fired]].<ref name="Gach" /><ref name="gamdevdrew" /> Sucker Punch co-founder Brian Fleming condemned the comment,<ref>{{cite web |last1=Wolens |first1=Joshua |title=Sucker Punch confirms it fired artist for joking about Charlie Kirk shooting: 'Making light of someone's murder is a deal-breaker' |url=https://www.pcgamer.com/gaming-industry/sucker-punch-confirms-it-fired-artist-for-joking-about-charlie-kirk-shooting-making-light-of-someones-murder-is-a-deal-breaker/ |website=[[PC Gamer]] |access-date=6 October 2025 |date=September 22, 2025 }}</ref> and Sony confirmed to ''[[Kotaku]]'' that she was no longer employed by the studio.<ref name="Gach" /><ref name="GameBiz" /><ref name="gamdevdrew" /> Upon the release of the game's trailer on September 16, 2025, many of the respondents threatened to boycott ''Ghost of Yōtei'' while also writing "RIP Charlie Kirk".<ref name="GameBiz" />
+
+Despite the game's commercial success, Sucker Punch laid off 26 people (about 10% of the headcount at the time) after the release of the ''Complete Edition.'' <ref>{{cite web |last1=Onder |first1=Cade |title=Ghost of Yotei Developer Sucker Punch Lays Off Over 20 Staff Members |url=https://www.ign.com/articles/ghost-of-yotei-developer-sucker-punch-hit-with-layoffs |website=IGN |access-date=28 November 2026 |language=en |date=26 October 2026}}</ref>
+
+== Reception ==
+=== Reviews ===
+<!-- Per Template:Video game reviews,
+Every single-site review source should be used within the reception section. The reviews table supports the text. It is not to replicate the function of external review aggregators.
+-->{{Video game reviews
+| MC = 86/100<ref name="MC"/>{{efn-la|Based on 138 reviews}}
+| OC = 94% recommend<ref name="OC" />{{efn|Based on 161 reviews}}
+<!--| DT = 5/5<ref name="DT" />-->
+| EuroG = 3/5<ref name="EuroG" />
+| Fam = 39/40<ref name="famitsu">{{cite web|url=https://www.gematsu.com/2025/10/famitsu-review-scores-issue-1917|title=Famitsu Review Scores: Issue 1917|date=October 1, 2025|last=Romano|first=Sal|website=Gematsu|access-date=October 15, 2025|archive-date=October 1, 2025|archive-url=https://web.archive.org/web/20251001110722/https://www.gematsu.com/2025/10/famitsu-review-scores-issue-1917|url-status=live}}</ref>
+<!--| GI = 9.25/10<ref name="GI" />-->
+| GSpot = 9/10<ref name="GSpot"/>
+| GRadar = 4.5/5<ref name="GRadar" />
+| IGN = 8/10<ref name="IGN" />
+<!--| PSQ = 9/10<ref name="PSQ" />
+| SN = 9/10<ref name="SN" />-->
+| VG = 7/10<ref name="VG" />
+<!--| VGC = 5/5<ref name="VGC" />-->
+}}
+
+''Ghost of Yōtei'' received "generally favorable" reviews, according to review aggregator [[Metacritic]].<ref name="MC" /> [[OpenCritic]] reported that 94% of critics recommended the game.<ref name="OC" />
+
+''[[GameSpot]]''{{'s}} Richard Wakling called it an improvement on ''Tsushima'' with its "gripping story, rewarding exploration, and fantastic combat".<ref name="GSpot" /> ''[[IGN]]''{{'s}} Michael Higham praised the game's setting and mechanics.<ref name="IGN" /> Chris Tapsell of ''[[Eurogamer]]'' lauded its "great swordplay and heartfelt storytelling" while criticizing its "poor sidequests and dated open world".<ref name="EuroG" />
+
+The game's story received a generally positive reception, with some critics noting issues with its pacing and sidequests. In his review for ''GameSpot,'' Wakling called it "a fairly conventional revenge tale, but one that's well told";<ref name="GSpot" /> ''IGN''{{'s}} Higham similarly called it a "predictable but well-executed story".<ref name="IGN" /> In comparison to its predecessor, ''Polygon''{{'s}} Giovanni Colantonio called it a "more personal, standalone story",<ref name="Colantonio" /> while ''[[GamesRadar+|GamesRadar]]''{{'s}} Andrew Brown called Atsu's story a "more than worthy successor" that "struggled with pacing" towards its end;<ref name="GRadar" /> ''VideoGamer''{{'s}} Tom Bardwell called it an improvement over ''Tsushima'', but noted the pacing was "questionable".<ref name="VG" /> ''Eurogamer''{{'s}} Tapsell felt it would have been "better served as a linear action game", and that the game's side-quests felt "prehistoric".<ref name="EuroG" />
+
+=== Sales ===
+By September 20, 2025, ''Ghost of Yōtei'' was one of the top-selling games on the [[PlayStation Store]]'s pre-order charts,<ref name="Rehman" /> placing first in Australia and Canada, and second in France, Germany, Japan, Poland, United Kingdom, and the United States.<ref name="Eteknix" /> By September 27, it had reached number one in thirteen countries.<ref name="Foster"/> It was the 11th best-selling game of 2025 in the US.<ref>{{cite web|url=https://www.gamespot.com/gallery/2025-best-selling-games/2900-6281/|title=Battlefield 6 Beats Black Ops 7 And Finishes 2025 As No. 1 Best-Selling Game In The US|first=Chris|last=Pereira|work=[[GameSpot]]|date=January 22, 2026|accessdate=March 1, 2026}}</ref>
+
+The game was the third best selling title in the United States in October 2025 behind ''[[Battlefield 6]]'' and ''[[Pokémon Legends: Z-A]]''.<ref>{{Cite web |first=Brian | last = Valay |date=November 20, 2025 |title=Best-selling games in the U.S. for October 2025 – Pokemon Legends: Z-A just misses out at #1 |url=https://nintendoeverything.com/best-selling-games-in-the-u-s-for-october-2025-pokemon-legends-z-a-just-misses-out-at-1/ |website=Nintendo Everything |language=en |access-date=December 4, 2025 }}</ref> According to ''[[Famitsu]]'', ''Ghost of Yōtei'' sold an estimated 120,196 retail copies during the week September 29 to October 5, 2025 of its debut in Japan.<ref>{{cite magazine |title=【ソフト＆ハード週間販売数】『ゴースト・オブ・ヨウテイ』が首位獲得！ 新作では『スーパーマリオギャラクシー1＋2』、『FFT - イヴァリース クロニクルズ』、『デジモンストーリー タイムストレンジャー』がランクイン【9/29～10/5】|url=https://www.famitsu.com/article/202510/54802 |magazine=Famitsu |language=ja |date=9 October 2025}} Cited in {{cite web |last1=Romano |first1=Sal |title=Famitsu Sales: 9/29/25 – 10/5/25 |url=https://www.gematsu.com/2025/10/famitsu-sales-9-29-25-10-5-25 |website=Gematsu |date=9 October 2025}}</ref> Sony's financial reports stated ''Ghost of Yōtei'' sold about 3.3 million units as of November 2, 2025.<ref>{{cite web |title=Supplemental Information for the Consolidated Financial Results  for the Second Quarter Ended September 30, 2025 |url=https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/25q2_supplement.pdf |website=Sony |date=November 11, 2025}} Cited in {{cite web|last=Romano|first=Sal|date=November 10, 2025|title=PS5 shipments top 84.2 million; Ghost of Yotei sales top 3.3 million|url=https://www.gematsu.com/2025/11/ps5-shipments-top-84-2-million-ghost-of-yotei-sales-top-3-3-million|website=Gematsu|access-date=November 10, 2025}}</ref> Analysts estimate first-year sales at about 5.4 million units, with 36.8% of those sales being from physical copies. <ref>{{cite web |last1=Cripe |first1=Michael |title=Ghost of Yotei Analysis Estimates Sales Remain Strong Despite Lagging Behind Tsushima at Same Point in Time |url=https://www.ign.com/articles/ghost-of-yotei-sales-lagging-behind-tsushima-but-still-strong-on-ps5-analyst-estimates-show |website=IGN |access-date=28 November 2026 |language=en |date=16 October 2026}}</ref>
+
+=== Awards ===
+{| class="wikitable sortable"
+! scope="col" | Year
+! scope="col" | Award
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable" | {{refh}}
+|-
+| rowspan="13" align="center" scope="row" | 2025
+| rowspan="5" | [[Golden Joystick Awards]]
+| [[Golden Joystick Award for Game of the Year|Ultimate Game of the Year]]
+| {{nom}}
+| rowspan="5" align="center" |<ref>{{Cite web |title=Clair Obscur: Expedition 33 leads the Golden Joystick Award 2025 charge for most nominations, nudging out Death Stranding 2, Ghost of Yotei, and Kingdom Come: Deliverance 2 |url=https://www.gamesradar.com/games/events-conferences/clair-obscur-expedition-33-leads-the-golden-joystick-award-2025-charge-for-most-nominations-nudging-out-death-stranding-2-ghost-of-yotei-and-kingdom-come-deliverance-2/ |last=Harris |first=Iain|date=2025-10-03 |access-date=2025-10-03 |website=[[GamesRadar+]]}}</ref><br/><ref>{{Cite web |title=Clair Obscur, Ghost of Yotei, and More Battle for Golden Joystick's Ultimate Game of the Year Award |url=https://www.pushsquare.com/news/2025/11/clair-obscur-ghost-of-yotei-and-more-battle-for-golden-joysticks-ultimate-game-of-the-year-award |last=Ramsey |first=Robert |date=2025-11-03 |url-status=live |archive-url=https://web.archive.org/web/20251103173200/https://www.pushsquare.com/news/2025/11/clair-obscur-ghost-of-yotei-and-more-battle-for-golden-joysticks-ultimate-game-of-the-year-award |archive-date=2025-11-03 |website=[[Push Square]]}}</ref><br/><ref>{{Cite web |last=Bevan |first=Rhiannon |date=2025-11-20 |title=All Of The Winners At The Golden Joystick Awards 2025 |url=https://www.thegamer.com/golden-joystick-awards-2025-all-winners/ |access-date=2025-11-21 |website=TheGamer |language=en}}</ref>
+|-
+|Best Visual Design
+|{{nom}}
+|-
+|Best Audio Design
+|{{won}}
+|-
+|Best Lead Performer <small> ([[Erika Ishii]]) </small>
+|{{nom}}
+|-
+|Console Game of the Year
+|{{win}}
+|-
+| [[16th Hollywood Music in Media Awards]]
+| Score – Video Game (Console & PC)
+| {{nom}}
+| align="center" | <ref>{{Cite web|last=Pedersen |first=Erik |date=November 19, 2025 |title=‘Sinners’ Swings With Three Wins At Hollywood Music In Media Awards; “Golden” Night For ‘KPop Demon Hunters’ – Full List|url=https://deadline.com/2025/11/hollywood-music-in-media-awards-2025-winners-list-golden-sinners-1236623914/|access-date=November 26, 2025 |website=[[Deadline Hollywood]] |language=en-US}}</ref>
+|-
+| rowspan="7" | [[The Game Awards 2025]]
+| Best Game Direction
+| {{nom}}
+| rowspan="7" align="center" |<ref>{{cite magazine|title= The Game Awards 2025 Winners List |first= Jennifer |last= Maas |date= Dec 11, 2025 |magazine= [[Variety (magazine)|Variety]] |issn= 0042-2738 |language= en |url= https://variety.com/2025/gaming/news/game-awards-winners-2025-list-1236606885/ |access-date= February 4, 2026 |archive-url= https://web.archive.org/web/20260204023321/https://variety.com/2025/gaming/news/game-awards-winners-2025-list-1236606885/ |archive-date= February 4, 2026 |url-status=live}}</ref>
+|-
+| Best Narrative
+| {{nom}}
+|-
+| Best Art Direction
+| {{nom}}
+|-
+| Best Score and Music
+| {{nom}}
+|-
+| Best Audio Design
+| {{nom}}
+|-
+| Best Performance <small> ([[Erika Ishii]]) </small>
+| {{nom}}
+|-
+| Best Action/Adventure Game
+| {{nom}}
+|-
+| scope="row" align="center" rowspan="40" |2026
+|rowspan="4"|[[New York Game Awards#15th (2026)|15th New York Game Awards]]
+| Big Apple Award for Best Game of the Year
+| {{nom}}
+| rowspan="4" align="center" | <ref>{{Cite web |last=McWhertor |first=Michael |date=2025-12-15 |title=After setting records at The Game Awards, Clair Obscur is up for another GOTY |url=https://www.polygon.com/new-york-game-awards-goty-nominations-clair-obscur/ |access-date=2025-12-16 |website=Polygon |language=en}}</ref><br/><ref name="2026 GamesBeat">{{cite web |url=https://gamesbeat.com/clair-obscur-expedition-33-takes-game-of-the-year-at-new-york-game-awards/ |title=''Clair Obscur: Expedition 33'' takes Game of the Year at New York Game Awards |last=Takahashi |first=Dean |authorlink=Dean Takahashi |work=[[GamesBeat]] |date=January 18, 2026 |accessdate=January 19, 2026 |archiveurl=https://web.archive.org/web/20260119032825/https://gamesbeat.com/clair-obscur-expedition-33-takes-game-of-the-year-at-new-york-game-awards/ |archivedate=January 19, 2026 |url-status=live |url-access=registration }}</ref>
+|-
+| Herman Melville Award for Best Writing in a Game
+|{{nom}}
+|-
+|Great White Way Award for Best Acting in a Game <small>(Erika Ishii)</small>
+| {{nom}}
+|-
+| Tin Pan Alley Award for Best Music in a Game
+| {{nom}}
+|-
+| rowspan="8" | [[29th Annual D.I.C.E. Awards]]
+| [[D.I.C.E. Award for Game of the Year|Game of the Year]]
+| {{nom}}
+| rowspan="8" align="center" |<ref>{{cite web|url=https://gameinformer.com/2026/01/08/the-29th-dice-awards-nominees-have-been-revealed-clair-obscur-expedition-33-and-ghost-of|title=The 29th DICE Awards Nominees Have Been Revealed, Clair Obscur: Expedition 33 And Ghost Of Yōtei Lead The Pack|first=Wesley|last=LeBlanc|work=[[Game Informer]]|date=January 8, 2026|accessdate=January 10, 2026}}</ref><br/><ref>{{cite web|url=https://www.interactive.org/contact/29th_annual_dice_awards_winners_revealed.asp|title=29th Annual D.I.C.E. Awards Winners Revealed|website=[[Academy of Interactive Arts and Sciences]]|date=February 12, 2026|accessdate=February 12, 2026}}</ref><br/><ref name="IGN DICE 2026 Winners">{{cite web |last1=Weber |first1=Rachel |title=DICE Awards 2026 Winners: The Full List |url=https://www.ign.com/articles/dice-awards-2026-winners-the-full-list |website=IGN |access-date=13 February 2026}}</ref>
+|-
+| [[D.I.C.E. Award for Adventure Game of the Year|Adventure Game of the Year]]
+| {{won}}
+|-
+| [[D.I.C.E. Award for Outstanding Achievement in Game Direction|Outstanding Achievement in Game Direction]]
+| {{nom}}
+|-
+| [[D.I.C.E. Award for Outstanding Achievement in Animation|Outstanding Achievement in Animation]]
+| {{nom}}
+|-
+| [[D.I.C.E. Award for Outstanding Achievement in Art Direction|Outstanding Achievement in Art Direction]]
+| {{nom}}
+|-
+| [[D.I.C.E. Award for Outstanding Achievement in Character|Outstanding Achievement in Character]] <small>(Atsu)</small>
+| {{won}}
+|-
+| [[D.I.C.E. Award for Outstanding Achievement in Original Music Composition|Outstanding Achievement in Original Music Composition]]
+| {{won}}
+|-
+| [[D.I.C.E. Award for Outstanding Achievement in Audio Design|Outstanding Achievement in Audio Design]]
+| {{nom}}
+|-
+| rowspan="1" | [[53rd Annie Awards]]
+| [[Annie Award for Outstanding Achievement for Character Animation in a Video Game|Best Character Animation – Video Game]]
+| {{nom}}
+| align="center" |<ref>{{cite web|last=Lewis|first=Hilary|date=January 5, 2026|title=2026 Annie Awards Nominations: 'Elio,' 'KPop Demon Hunters' Lead Film Nods|url=https://www.hollywoodreporter.com/movies/movie-news/2026-annie-awards-nominations-nominees-list-1236464119/|website=[[The Hollywood Reporter]]|access-date=January 7, 2026}}</ref>
+|-
+| rowspan="5" | [[26th Game Developers Choice Awards]]
+| Best Audio
+| {{nom}}
+| rowspan="5" align="center" |<ref>{{cite web|url=https://www.gamespot.com/gallery/gdca-2026-nominees-winners/2900-7409/|title=Expedition 33 Wins Yet Another GOTY--See All The Winners From The 2026 Game Dev Awards|first=Eddie|last=Makuch|work=[[GameSpot]]|date=March 13, 2026|accessdate=March 15, 2026}}</ref>
+|-
+| Best Narrative
+| {{nom}}
+|-
+| Best Technology
+| {{nom}}
+|-
+| Best Visual Art
+| {{nom}}
+|-
+| Game of the Year
+| {{nom}}
+|-
+|[[International Film Music Critics Association#IFMCA Awards|International Film Music Critics Association Awards]] 2025
+|Best Original Score for a Video Game or Interactive Media
+| {{nom}}
+| align="center" |<ref>{{Cite web |date=2026-02-12 |title=IFMCA Award Nominations 2025 |url=https://filmmusiccritics.org/2026/02/ifmca-award-nominations-2025/ |access-date=2026-03-01 |website=IFMCA: International Film Music Critics Association |language=en-US}}</ref>
+|-
+| rowspan="3" | [[Golden Reel Awards 2025|73rd Golden Reel Awards]]
+| Outstanding Achievement in Sound Editing – Game Dialogue / ADR
+| {{nom}}
+| rowspan="3" align="center" |<ref>{{cite web|last=Pedersen|first=Erik|date=January 12, 2026|title='One Battle After Another', 'Sinners' & 'Stranger Things' Lead MPSE’s Golden Reel Awards Nominations|url=https://deadline.com/2026/01/golden-reel-awards-nominations-2026-list-one-battle-stranger-things-1236680690/|access-date=January 13, 2026|website=[[Deadline Hollywood]]}}</ref>
+|-
+| Outstanding Achievement in Music Editing – Game Music
+| {{won}}
+|-
+| Outstanding Achievement in Sound Editing – Game Effects / Foley
+| {{nom}}
+|-
+| rowspan="9" | [[22nd British Academy Games Awards]]
+| [[British Academy Games Award for Best Game|Best Game]]
+| {{nom}}
+| rowspan="9" align="center" |<ref>{{cite web|url=https://variety.com/2025/gaming/news/bafta-game-longlist-indiana-jones-ghost-yotei-split-fiction-1236604921/|title=‘Indiana Jones and the Great Circle,’ ‘Ghost of Yōtei’ and ‘Split Fiction’ Among Best Game Contenders in 2026 BAFTA Games Awards Longlist|first=Andrew|last=McGowen|work=[[Variety (magazine)|Variety]]|date=December 9, 2025|accessdate=December 10, 2025}}</ref><br/><ref>{{cite news|title= Clair Obscur: Expedition 33 and Dispatch Lead BAFTA Game Awards 2026 Nominations |first= Tom |last= Phillips |date= March 12, 2026 |work= [[IGN]] |publisher= [[Ziff Davis]] |language= en |url= https://www.ign.com/articles/clair-obscur-expedition-33-and-dispatch-lead-bafta-game-awards-2026-nominations |access-date= July 9, 2026 |archive-url= https://web.archive.org/web/20260709075935/https://www.ign.com/articles/clair-obscur-expedition-33-and-dispatch-lead-bafta-game-awards-2026-nominations |archive-date= July 9, 2026 |url-status=dead}}</ref>
+|-
+| [[British Academy Games Award for Animation|Animation]]
+| {{nom}}
+|-
+| [[British Academy Games Award for Artistic Achievement|Artistic Achievement]]
+| {{nom}}
+|-
+| [[British Academy Games Award for Audio Achievement|Audio Achievement]]
+| {{nom}}
+|-
+| [[British Academy Games Award for Game Design|Game Design]]
+| {{nom}}
+|-
+| [[British Academy Games Award for Music|Music]]
+| {{won}}
+|-
+| [[British Academy Games Award for Narrative|Narrative]]
+| {{longlisted}}
+|-
+| [[British Academy Games Award for Performer in a Leading Role|Performer in a Leading Role]] <small>(Erika Ishii)</small>
+| {{nom}}
+|-
+| [[British Academy Games Award for Technical Achievement|Technical Achievement]]
+| {{won}}
+|-
+|[[24th Visual Effects Society Awards]]
+|Outstanding Visual Arts in a Real-Time Project
+|{{won}}
+| align="center" |<ref>{{cite web|url=https://www.hollywoodreporter.com/movies/movie-news/2026-visual-effects-society-awards-nominations-1236471944/|title=‘Avatar: Fire and Ash’ Leads 2026 Visual Effects Society Nominations With 10 Nods|work=Hollywood Reporter|first=Brande|last=Victorian|date=January 13, 2026|access-date=January 13, 2026}}</ref>
+|-
+| rowspan="6"| [[Develop (UK magazine)|Develop:Star Awards 2026]]
+| Best Game
+| {{nom}}
+| rowspan="6" align="center" |<ref>{{cite web|url=https://mcvuk.com/business-news/event-news-developstar-awards-2026-clair-obscur-expedition-33-and-ghost-of-yotei-lead-nominations-ahead-of-industry-voting/|title=[Event news] Develop:Star Awards 2026: Clair Obscur: Expedition 33 and Ghost of Yōtei Lead Nominations Ahead of Industry Voting|first=Matt|last=Broughton|date=May 20, 2026|accessdate=November 20, 2026|work=[[Develop (UK magazine)|Develop]]}}</ref><ref>{{cite web|url=https://www.gamesindustry.biz/clair-obscur-expedition-33-wins-best-game-at-developstar-awards-2026|title=Clair Obscur: Expedition 33 wins Best Game at Develop:Star Awards 2026|first=Sophie|last=McEvoy|work=[[Gameindustry.biz]]|date=July 16, 2026|accessdate=November 20, 2026}}</ref>
+|-
+| Best Visual Art
+| {{won}}
+|-
+| Best Game Design
+| {{nom}}
+|-
+| Best Narrative
+| {{nom}}
+|-
+| Best Marketing Campaign
+| {{nom}}
+|-
+| Best Technical Innovation
+| {{nom}}
+|-
+| [[Japan Game Awards]] 2026
+| Award for Excellence
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web |last=Liu |first=Stephanie |url=https://www.siliconera.com/pokemon-pokopia-wins-goty-at-japan-game-awards-2026/ |title=Pokémon Pokopia Wins GOTY at Japan Game Awards 2026 |publisher=Siliconera |date=September 15, 2026 |access-date=November 25, 2026}}</ref>
+|-
+|[[The Independent Game Developers' Association|TIGA Awards 2026]]
+| Best Visual Design
+| {{won}}
+| align="center"|<ref>{{cite web|url=https://www.gamesindustry.biz/007-first-light-wins-goty-at-2026-tiga-awards-dovetail-games-takes-home-four-accolades-including-best-publisher|title=007 First Light wins GOTY at 2026 TIGA Awards, Dovetail Games takes home four accolades including Best Publisher|first=Sophie|last=McEvoy|work=[[Gameindustry.biz]]|date=November 19, 2026|accessdate=November 20, 2026}}</ref><ref>{{Cite web |title=2026 Winners |url=https://tiga.org/awards/2026-winners |access-date=2026-11-19 |website=[[The Independent Game Developers' Association]] |language=en}}</ref>
+|-
+| align="center" rowspan="2" | 2027
+| rowspan="2" | [[69th Annual Grammy Awards]]
+| [[Grammy Award for Best Score Soundtrack for Video Games and Other Interactive Media|Best Score Soundtrack for Video Games and Other Interactive Media]] 
+| {{pending}}
+| align="center"|<ref>{{cite web|url=https://www.videogameschronicle.com/news/this-years-video-game-soundtrack-grammy-nominations-include-bond-star-wars-and-wolverine/|title=This year’s video game soundtrack Grammy nominations include Bond, Star Wars and Wolverine|first=Chris|last=Scullion|work=[[Video Games Chronicle]]|date=November 16, 2026|accessdate=January 16, 2026}}</ref>
+|-
+| [[Grammy Award for Best Immersive Audio Album|Best Immersive Audio Album]]
+| {{pending}}
+| align="center"|<ref>{{cite web |url=https://www.grammy.com/awards/69th-annual-grammy-awards-2027/#cer-acc-99674-38426 |title=69th Annual Grammy Awards 2027 Nominations & Winners |publisher=[[The Recording Academy]] |website=grammy.com |access-date=17 November 2026}}</ref>
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+<references>
+<ref name="Kotaku Reveal">{{Cite web |last=Gach |first=Ethan |date=September 24, 2024 |title=Here's Our First Look At Ghost Of Tsushima 2, Out Next Year |url=https://kotaku.com/ghost-tsushima-2-yotei-atsu-woman-trailer-release-date-1851656719 |url-status=live |archive-url=https://web.archive.org/web/20240924225942/https://kotaku.com/ghost-tsushima-2-yotei-atsu-woman-trailer-release-date-1851656719 |archive-date=September 24, 2024 |access-date=September 24, 2024 |website=[[Kotaku]]}}</ref>
+
+<ref name="SOP">{{cite web|url=https://www.ign.com/articles/ghost-of-yotei-state-of-play-july-2025-everything-revealed|title=Ghost of Yotei State of Play July 2025: Everything Revealed|first=Michael|last=Cripe|work=[[IGN]]|date=July 11, 2025|accessdate=August 23, 2025}}</ref>
+
+<ref name="NYT Reveal">{{Cite web |last=Small |first=Zachary |date=September 24, 2024 |title=Sequel to Ghost of Tsushima Expands a Fresh Sony Franchise |url=https://www.nytimes.com/2024/09/24/arts/ghost-of-yotei-tsushima-sequel-playstation.html |website=[[The New York Times]]}}</ref>
+
+<ref name="PS">{{Cite web |title=Ghost of Yōtei - Games |url=https://www.playstation.com/en-us/games/ghost-of-yotei/ |access-date=2025-04-15 |website=PlayStation |language=en-US}}</ref>
+
+<ref name="YoteiReleaseDate">{{Cite web |last1=Goldfarb |first1=Andrew |date=2025-04-23 |title=Ghost of Yōtei comes to PlayStation 5 on October 2 |url=https://blog.playstation.com/2025/04/23/ghost-of-yotei-comes-to-playstation-5-on-october-2/ |access-date=2025-04-23 |website=PlayStation.Blog |language=en-US}}</ref>
+
+<ref name="IGN weapon">{{cite web |last=Yin-Poole |first=Wesley |date=March 31, 2025 |title=PS5 Exclusive Ghost of Yōtei Gets New Story Info, Commits to 2025 Release Date |url=https://www.ign.com/articles/ps5-exclusive-ghost-of-ytei-gets-new-story-info-commits-to-2025-release-date |accessdate=April 5, 2025 |work=[[IGN]]}}</ref>
+
+<ref name = "Davis"> {{citation|title=Sucker Punch’s Rob Davis Talks Ghost of Yotei, Inspiration, and Humanity in Violence  - Explosion Network|language=en|work=Explosion Network|first1=Dylan|last1=Blight|date=2025-10-16|access-date=2026-02-02|url=https://explosionnetwork.com/sucker-punchs-rob-davis-talks-ghost-of-yotei-inspiration-and-humanity-in-violence/}}</ref>
+
+<ref name="Variety TGA">{{cite web |url=https://variety.com/2024/gaming/news/game-awards-nominations-list-2024-1236213137/ |title=Game Awards Nominations 2024: ''Astro Bot'', ''Final Fantasy VII Rebirth'' Lead With 7 Nods Each |last=Maas |first=Jennifer |work=[[Variety (magazine)|Variety]] |publisher=[[Penske Media Corporation]] |date=18 November 2024 |accessdate=19 November 2024 |archiveurl=https://web.archive.org/web/20241118175852/https://variety.com/2024/gaming/news/game-awards-nominations-list-2024-1236213137/ |archivedate=18 November 2024 |url-status=live}}</ref>
+
+<ref name="gamdevdrew">{{cite web |last1=Francis |first1=Bryant |title=Ghost of Yotei artist fired after Kirk killing joke |url=https://www.gamedeveloper.com/business/sony-fires-ghost-of-yotei-artist-after-posts-joking-about-charlie-kirk-killing |website=Game Developer |date=September 16, 2025 |access-date=September 19, 2025}}</ref>
+
+<ref name="Gach">{{cite news |last=Gach |first=Ethan |title=Ghost Of Yotei Dev Fired Over Charlie Kirk Joke After Pressure Campaign |url=https://kotaku.com/ghost-yotei-charlie-kirk-joke-playstation-sony-2000625478 |access-date=September 18, 2025 |work=Kotaku |date=September 12, 2025}}</ref>
+
+<ref name="GameBiz">{{cite news |last=Hood |first=Vic |title=Sony fires Ghost of Yotei artist, allegedly over Charlie Kirk joke |url=https://www.gamesindustry.biz/sony-fires-ghost-of-yotei-artist-allegedly-over-charlie-kirk-joke |access-date=September 18, 2025 |work=GamesIndustry.biz |date=September 17, 2025 |language=en}}</ref>
+
+
+<ref name="Foster">{{Cite web |last=Foster |first=George |date=2025-09-27 |title=Ghost Of Yotei's Boycotts Clearly Aren't Working, As It's The Best-Selling PS5 Game Worldwide |url=https://www.thegamer.com/ghost-of-yotei-best-selling-most-preordered-game-worldwide-boycotts-failed/ |access-date=2025-10-02 |website=TheGamer |language=en}}</ref>
+
+<ref name="MC">{{cite web |url=https://www.metacritic.com/game/ghost-of-yotei/critic-reviews/?platform=playstation-5 |title=Ghost of Yotei for PlayStation 5 Reviews |website=[[Metacritic]] |accessdate=September 26, 2025}}</ref>
+
+
+<ref name="OC">{{cite web |url=https://opencritic.com/game/18449/ghost-of-yotei |title=Ghost of Yotei |website=[[OpenCritic]] |accessdate=May 9, 2026}}</ref>
+
+<ref name="EuroG">{{cite web |last=Tapsell |first=Chris |date=September 25, 2025 |url=https://www.eurogamer.net/ghost-of-yotei-review |title=Ghost of Yōtei review - simple pleasures and missed opportunities |website=[[Eurogamer]] |accessdate=September 25, 2025}}</ref>
+
+<ref name="GSpot">{{cite web |last=Wakeling |first=Richard |date=September 25, 2025 |url=https://www.gamespot.com/reviews/ghost-of-yotei-review-lone-wolf/1900-6418414/ |title=Ghost Of Yotei Review - Lone Wolf |website=[[GameSpot]] |accessdate=September 25, 2025}}</ref>
+
+<ref name="IGN">{{cite web |last=Higham |first=Michael |date=September 25, 2025 |url=https://www.ign.com/articles/ghost-of-yotei-review |title=Ghost of Yotei Review |website=[[IGN]] |accessdate=September 25, 2025}}</ref>
+
+<ref name="f3WqZ">{{cite web|url=https://www.polygon.com/gaming/603401/ghost-of-yotei-ps5-gameplay-trailer-state-of-play/|title=Ghost of Yōtei brings back Kurosawa Mode, adds new presentations inspired by more great Japanese directors|first=Austin|last=Manchester|work=[[Polygon (website)|Polygon]]|date=July 10, 2025|accessdate=August 23, 2025}}</ref>
+
+<ref name="PS DLC">{{Cite web |last=Goldfarb |first=Andrew |date=19 August 2025 |title=Ghost of Yōtei Legends DLC is coming in 2026 |url=https://blog.playstation.com/2025/08/19/ghost-of-yotei-legends-dlc-is-coming-in-2026/ |access-date=28 August 2025 |website=PlayStation Blog}}</ref>
+
+<ref name="GameKult">{{cite web |url=https://www.gamekult.com/actualite/sucker-punch-devoile-ghost-of-yotei-le-successeur-de-ghost-of-tsushima-3050859917.html |title=Sucker Punch dévoile Ghost of Yôtei, le successeur de Ghost of Tsushima |lang=fr |trans-title=Sucker Punch unveils Ghost of Yôtei, the successor to Ghost of Tsushima |last=Mambrucchi |first=Steeve |work=[[Gamekult]] |date=September 25, 2024}}</ref>
+
+<ref name="GRadar Cultural">{{Cite web |last=Bailey |first=Dustin |date=2025-05-15 |title=Ghost of Yotei devs know "how ignorant we were about Japanese culture," but as with Ghost of Tsushima they've had "cultural advisors" to help "deliver a respectful representation" of Japan |url=https://www.gamesradar.com/games/open-world/ghost-of-yotei-devs-know-how-ignorant-we-were-about-japanese-culture-but-as-with-ghost-of-tsushima-theyve-had-cultural-advisors-to-help-deliver-a-respectful-representation-of-japan/ |access-date=2025-07-22 |website=GamesRadar+ |language=en}}</ref>
+
+<ref name="Verge">{{Cite web |last=Webster |first=Andrew |date=2025-07-10 |title=Ghost of Yōtei's gameplay deep dive shows the open world, combat, and chill beats |url=https://www.theverge.com/news/704597/ghost-of-yotei-ps5-gameplay-trailer |access-date=2025-07-17 |website=[[The Verge]] |language=en-US}}</ref>
+
+<ref name="Rehman">{{Cite web |last=Rehman |first=Obaid Ur |date=2025-09-20 |title=Ghost of Yotei Tops PlayStation Pre-Orders Across Multiple Countries Despite Heavy Criticism |url=https://tech4gamers.com/ghost-of-yotei-tops-playstation-pre-orders/ |access-date=2025-09-22 |website=Tech4Gamers |language=en-US}}</ref>
+
+<ref name="Eteknix">{{Cite web |last=Thompson |first=Solomon |date=2025-09-21 |title=Ghost of Yotei is One of the Most Pre-Ordered PS5 Games on the PlayStation Store |url=https://www.eteknix.com/ghost-of-yotei-is-one-of-the-most-pre-ordered-ps5-games-on-the-playstation-store/ |access-date=2025-09-22 |website=eTeknix |language=en-GB}}</ref>
+
+<!-- <ref name="DT">{{cite web |last=Lennox |first=Jesse |date=September 25, 2025 |url=https://www.digitaltrends.com/gaming/ghost-of-yotei-review/ |title=Ghost of Yotei review: Sucker Punch has raised the bar for future PS5 games |website=[[Digital Trends]] |accessdate=September 25, 2025}}</ref> -->
+
+<!-- <ref name="famitsu">{{cite web|url=https://www.gematsu.com/2025/10/famitsu-review-scores-issue-1917|title=Famitsu Review Scores: Issue 1917|date=October 1, 2025|last=Romano|first=Sal|website=Gematsu|access-date=October 1, 2025}}</ref> -->
+
+<!-- <ref name="GI">{{cite web |last=Hilliard |first=Kyle |date=September 25, 2025 |url=https://gameinformer.com/review/ghost-of-yotei/action-and-vengeance-unbounded |title=Ghost of Yōtei Review - Action And Vengeance Unbounded |website=[[Game Informer]] |accessdate=September 25, 2025}}</ref> -->
+
+<ref name="GRadar">{{cite web |last=Brown |first=Andrew |date=September 25, 2025 |url=https://www.gamesradar.com/games/action-rpg/ghost-of-yotei-review/ |title=Ghost of Yotei review: "One of the first PS5 games to feel truly boundary-pushing, this hyper violent samurai revenge quest truly hooked me" |website=[[GamesRadar]] |accessdate=September 25, 2025}}</ref>
+
+<!-- <ref name="PSQ">{{cite web |last=Croft |first=Liam |date=September 25, 2025 |url=https://www.pushsquare.com/reviews/ps5/ghost-of-yotei |title=Ghost of Yotei Review (PS5) |website=[[Push Square]] |accessdate=September 25, 2025}}</ref> -->
+
+<!-- <ref name="SN">{{cite web |last=O'Brien |first=Aidan |date=September 25, 2025 |url=https://www.shacknews.com/article/146066/ghost-of-yotei-review-score |title=Ghost of Yotei review: May she who sets out on the path for vengeance dig six graves |website=[[Shacknews]] |accessdate=September 25, 2025}}</ref> -->
+
+<ref name="VG">{{cite web |last=Bardwell |first=Tom |date=September 25, 2025 |url=https://www.videogamer.com/reviews/ghost-of-yotei/ |title=Ghost of Yotei review – Style over substance |website=VideoGamer.com |accessdate=September 25, 2025}}</ref>
+
+<!-- <ref name="VGC">{{cite web |last=Middler |first=Jordan |date=September 25, 2025 |url=https://www.videogameschronicle.com/review/ghost-of-yotei/ |title=Ghost of Yotei review: Sucker Punch delivers on the promise of Tsushima with a touching samurai epic |website=[[Video Game Chronicle]] |accessdate=September 25, 2025}}</ref> -->
+
+<ref name="Colantonio">{{cite web |last1=Colantonio |first1=Giovanni |title=Ghost of Yōtei is as close as PlayStation can get to an old Hollywood epic |url=https://www.polygon.com/ghost-of-yotei-review/ |website=Polygon |access-date=30 September 2025 |language=en |date=25 September 2025}}</ref>
+
+<ref name="DigiPen">{{cite web |date=November 10, 2025 |url=https://www.digipen.edu/showcase/news/producing-ghost-of-yotei |title=Maria Bourg’s Non-Linear, Open-World Journey to Producing Ghost of Yotei |website=[[DigiPen Institute of Technology]] |accessdate=December 22, 2025}}</ref>
+
+</references>
+
+{{Sucker Punch Productions}}
+{{Portal|Video games}}
+
+{{DEFAULTSORT:Ghost of Yotei}}
+[[Category:2025 video games]]
+[[Category:Action-adventure games]]
+[[Category:Works set in 1603]]
+[[Category:Fiction set in 17th-century Sengoku period]]
+[[Category:Golden Joystick Award winners]]
+[[Category:Hack and slash games]]
+[[Category:Japan in non-Japanese culture]]
+[[Category:Open-world video games]]
+[[Category:PlayStation 5 games]]
+[[Category:PlayStation 5-only games]]
+[[Category:Sengoku video games]]
+[[Category:Sequel video games]]
+[[Category:Single-player video games]]
+[[Category:Sony Interactive Entertainment games]]
+[[Category:Sucker Punch Productions games]]
+[[Category:Stealth video games]]
+[[Category:Video games about ninja]]
+[[Category:Video games about revenge]]
+[[Category:Video games about samurai]]
+[[Category:Video games developed in the United States]]
+[[Category:Video games featuring female protagonists]]
+[[Category:Video games set in 17th-century Edo period]]
+[[Category:Video games set in feudal Japan]]
+[[Category:Video games set in Hokkaido]]
+[[Category:Video games set in Japan]]
+[[Category:Video games set in the 1600s]]
+[[Category:Video games set on islands]]

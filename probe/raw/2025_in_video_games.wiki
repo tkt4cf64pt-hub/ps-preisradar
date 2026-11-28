@@ -1,0 +1,931 @@
+{{Short description|none}} <!-- "none" is preferred when the title is sufficiently descriptive; see [[WP:SDNONE]] -->
+{{Use mdy dates|date=May 2025}}
+{{Year topic navigation|2025|video games}}
+
+In the [[video game industry]], 2025 saw [[2022–2026 video game industry layoffs|large-scale layoffs occurring since 2022]], contracting from the large growth that had happened during the [[COVID-19 pandemic]]. Among other hardware, [[Nintendo]] released the [[Nintendo Switch 2]] console, though along with [[Sony Interactive Entertainment]] and [[Microsoft]], had to adjust the pricing on their hardware within the United States and Canada as a result of [[Liberation Day tariffs|tariffs placed by U.S. President Donald Trump]]. Additional costs to hardware came about from the growth of the [[AI bubble]], with memory chips being directed to commercial data center growth over consumer sales.
+
+2025 also saw smaller companies and individual developers achieve outsize success compared to larger [[AAA (video game industry)|AAA studios]] with games developed by smaller teams such as ''[[Clair Obscur: Expedition 33]]'' and ''[[Kingdom Come: Deliverance II]]'' achieving critical acclaim and commercial success while ''[[Schedule I (video game)|Schedule I]]''{{'s}} early access release generated $60–125 million in gross revenue within just months of release, and ''[[Hollow Knight: Silksong]]'' sold over 7 million copies.
+
+Major developers faced financial difficulties and continued layoffs, leading to [[Ubisoft]] striking a deal with [[Tencent]] and [[Electronic Arts]] being bought out by a group of private equity firms led by the [[Saudi Arabia|Saudi]] [[Public Investment Fund]]. ''[[Call of Duty: Black Ops 7]]''{{'s}} negative reception saw [[Activision]] announce a change to its release schedule for upcoming ''[[Call of Duty]]'' games.
+
+<!-- Financial performance-->
+==Top-rated games==
+===Critically acclaimed games===
+The following table lists the top-rated games released in 2025 based on [[Metacritic]], which generally considers [[Expansion pack|expansions]] as separate entities. The original versions of these games were released in 2025.
+
+{| class="wikitable sortable" style="text-align:center" 
+|+2025 releases scoring 90/100 or higher on Metacritic<ref>{{#invoke:cite|web |title=Best Games This Year|url=https://www.metacritic.com/browse/game/all/all/2025/ |website=[[Metacritic]]|access-date=March 8, 2025}}</ref>
+|-
+! Title
+! Developer(s)
+! Publisher(s)
+! Release
+! class="unsortable" | Platform(s)
+! Average score
+|-
+|''[[Hades II]]''
+| colspan="2" |[[Supergiant Games]]
+| {{dts|September 25, 2025}}
+|[[Microsoft Windows|WIN]], [[Nintendo Switch|NS]], [[Nintendo Switch 2|NS2]]
+|95
+|-
+| ''[[Clair Obscur: Expedition 33]]''
+| Sandfall Interactive
+| [[Kepler Interactive]]
+| {{dts|April 24, 2025}}
+| [[Windows|WIN]], [[PS5]], [[XSX/S]]
+| 92
+|-
+| ''[[Blue Prince]]''
+| Dogubomb
+| [[Raw Fury]]
+| {{dts|April 10, 2025}}
+| [[Windows|WIN]], [[PS5]], [[XSX/S]]
+| 92
+|-
+| ''[[Split Fiction]]''
+| [[Hazelight Studios]]
+| [[Electronic Arts]]
+| {{dts|March 6, 2025}}
+| [[Windows|WIN]], [[PS5]], [[XSX/S]], [[Nintendo Switch 2|NS2]]
+| 91
+|-
+| ''[[Donkey Kong Bananza]]''
+| [[Nintendo Entertainment Planning & Development|Nintendo EPD]]
+| [[Nintendo]]
+| {{dts|July 17, 2025}}
+| [[Nintendo Switch 2|NS2]]
+| 91
+|-
+| ''[[Hollow Knight: Silksong]]''
+| colspan="2" | [[Team Cherry (developer)|Team Cherry]]
+| {{dts|September 4, 2025}}
+| [[Windows|WIN]], [[PS4]], [[PS5]], [[XBO]], [[XSX/S]], [[Nintendo Switch|NS]], [[Nintendo Switch 2|NS2]]
+| 90
+|}
+
+===Major awards===
+''[[Clair Obscur: Expedition 33]]'' became the second game (after [[2023 in video games|2023]]'s ''[[Baldur's Gate 3]]''{{--)}} to sweep the [[List of Game of the Year awards|Game of the Year]] categories at the five major awards ceremonies: the British Academy Games Awards, D.I.C.E. Awards, Game Awards, Game Developers Choice Awards, and Golden Joystick Awards.<ref name="Polygon BAFTA"/>
+
+{|class="wikitable" style="border:none; margin:0; width:100%; font-size: 90%;"
+! colspan="2" style="width:16%;"| Category
+! style="width:14%;" | 43rd [[Golden Joystick Awards]]<br />{{small|November 20, 2025}}<ref>{{cite magazine | url = https://www.gamesradar.com/games/events-conferences/golden-joystick-awards-2025-all-winners/ | title = All the Golden Joystick Awards 2025 winners revealed | first = Sam | last = Loveridge | date = November 20, 2025 | accessdate = November 20, 2025 | magazine = [[Games Radar]] }}</ref>
+! style="width:14%;" | [[The Game Awards 2025]]<br />{{small|December 11, 2025}}<ref>{{cite web | url = https://www.polygon.com/the-game-awards-2025-all-winners/ | title = Here are all The Game Awards 2025 winners | first= Claire | last = Lewis | date = December 11, 2025 | accessdate = December 11, 2025 | work = [[Polygon (website)|Polygon]] }}</ref>
+! style="width:14%;" | [[29th Annual D.I.C.E. Awards]]<br />{{small|February 12, 2026}}<ref>{{cite web | url = https://www.polygon.com/clair-obscur-goty-2025-dice-awards/ | title = Clair Obscur's GOTY rampage continues at the DICE Awards | first = Oli | last = Welsh | date = February 13, 2026 | accessdate = February 13, 2026 | work = [[Polygon (website)|Polygon]] }}</ref>
+! style="width:14%;" | [[26th Game Developers Choice Awards]]<br />{{small|March 12, 2026}}<ref>{{cite web | url = https://www.gamesindustry.biz/clair-obscur-expedition-33-wins-game-of-the-year-at-game-developers-choice-awards-2026 | title = Clair Obscur: Expedition 33 wins Game of the Year at Game Developers Choice Awards 2026 | first = Sophie | last =McEvoy | date = March 13, 2026 | accessdate = April 17, 2026 | work = [[Game Informer]] }}</ref>
+! style="width:14%;" | [[22nd British Academy Games Awards]]<br />{{small|April 17, 2026}}<ref name="Polygon BAFTA">{{cite web |url=https://www.polygon.com/bafta-games-awards-2026-winners/ |title=''Clair Obscur'' completes its sweep of all the major GOTY awards with BAFTA win |last1=Welsh |first1=Oli |last2=McWhertor |first2=Michael |work=[[Polygon (website)|Polygon]] |date=April 17, 2026 |access-date=April 21, 2026 }}</ref>
+|-
+! colspan="2" | [[List of Game of the Year awards|Game of the Year]] 
+| colspan="5" | ''[[Clair Obscur: Expedition&nbsp;33]]'' 
+|-
+! rowspan="2" style="width:9%;" | Independent / Debut{{efn-lr|name=combine|Some award presentations combine these categories.}} || Indie 
+| rowspan="2" | ''[[Blue Prince]]'',<br/>''[[Hollow Knight: Silksong]]''{{efn|Self-published Indie}}  || ''[[Clair Obscur: Expedition&nbsp;33]]'' || rowspan="2" | ''[[Blue Prince]]'' || rowspan="2"  colspan="2" | ''[[Clair Obscur: Expedition&nbsp;33]]'' 
+|-
+! Debut
+| ''[[Clair Obscur: Expedition&nbsp;33]]''
+|-
+! colspan="2" | Mobile
+| rowspan="2" {{n/a}} || ''[[Umamusume: Pretty Derby]]'' || ''[[Persona 5: The Phantom X]]'' || colspan="2" rowspan="2" {{n/a}}
+|-
+! colspan="2" | [[Virtual reality|VR]] / [[Augmented reality|AR]] 
+| ''[[The Midnight Walk]]'' || ''Ghost Town''
+|-
+! rowspan="2" style="width:9%;" | Artistic Achievement{{efn-lr|name=combine|Some award presentations combine these categories.}} || Animation
+| rowspan="2" colspan="2" | ''[[Clair Obscur: Expedition&nbsp;33]]'' || ''[[South of Midnight]]'' || rowspan="2" | ''[[Clair Obscur: Expedition&nbsp;33]]'' ||[[Dispatch (video game)|''Dispatch'']]
+|-
+! Art Direction
+| ''[[Clair Obscur: Expedition&nbsp;33]]'' || ''[[Death Stranding 2: On the Beach]]''
+|-
+! rowspan="2" style="width:9%;" | Audio{{efn-lr|name=combine|Some award presentations combine these categories.}} || Music
+| colspan="2" | ''[[Clair Obscur: Expedition&nbsp;33]]''|| ''[[Ghost of Yōtei]]'' || rowspan="2" | ''[[Clair Obscur: Expedition&nbsp;33]]'' ||''[[Ghost of Yōtei]]''
+|-
+! Sound Design
+| ''[[Ghost of Yōtei]]'' || ''[[Battlefield 6]]'' || ''[[Death Stranding 2: On the Beach]]'' || [[Dispatch (video game)|''Dispatch'']]
+|-
+! rowspan="2" | Character or Performance{{efn-lr|name=combine}} || Leading Role
+| [[Jennifer English]] as Maelle <br/><small>''[[Clair Obscur: Expedition&nbsp;33]]''</small> || rowspan="2" | [[Jennifer English]] as Maelle<br/><small> ''[[Clair Obscur: Expedition&nbsp;33]]''</small> || rowspan="2" | Atsu<br/><small>''[[Ghost of Yōtei]]''</small> || rowspan="2"  colspan="1" {{n/a}} || [[Jennifer English]] as Maelle<br /><small> ''[[Clair Obscur: Expedition 33]]''</small>
+|-
+! Supporting Role
+| [[Ben Starr (actor)|Ben Starr]] as Verso <br/><small> ''[[Clair Obscur: Expedition&nbsp;33]]''</small> || [[Jeffrey Wright]] as Chase <br/><small>''[[Dispatch (video game)|Dispatch]]''</small>
+|-
+! rowspan="2" style="width:9%;" | Game Design<br />or Direction{{efn-lr|name=combine}} || Game Design 
+| rowspan="2" {{n/a}} || rowspan="2" | ''[[Clair Obscur: Expedition&nbsp;33]]'' || ''[[Blue Prince]]'' || rowspan="2"   colspan="2" | ''[[Blue Prince]]'' 
+|-
+! Game Direction
+|  ''[[Clair Obscur: Expedition&nbsp;33]]''
+|-
+! colspan="2" | Narrative
+| colspan="4" | ''[[Clair Obscur: Expedition&nbsp;33]]'' ||''[[Kingdom Come: Deliverance II]]''
+|-
+! colspan="2" | Technical Achievement
+| colspan="2" {{n/a}} || colspan="2" | ''[[Death Stranding 2: On the Beach]]'' ||''[[Ghost of Yōtei]]''
+|-
+! colspan="2" | Multiplayer / Online
+| ''[[Peak (video game)|Peak]]'' || colspan="2 | ''[[ARC Raiders]]'' || colspan="1" {{n/a}} || ''[[ARC Raiders]]''
+|-
+! colspan="2" | Action
+| rowspan="11" {{n/a}} || colspan="2" | ''[[Hades II]]'' || colspan="2" rowspan="2" {{n/a}}
+|-
+! colspan="2" | Adventure
+| ''[[Hollow Knight: Silksong]]'' || ''[[Ghost of Yōtei]]''
+|-
+! colspan="2" | Family
+| ''[[Donkey Kong Bananza]]'' || ''[[Lego Party]]'' || colspan="1" {{n/a}} || ''[[Lego Party]]''
+|-
+! colspan="2" | Fighting
+| ''[[Fatal Fury: City of the Wolves]]'' || ''[[Mortal Kombat: Legacy Kollection]]'' || colspan="2" rowspan="5" {{n/a}}
+|-
+! colspan="2" | Role-Playing
+| colspan="2" | ''[[Clair Obscur: Expedition&nbsp;33]]'' 
+|-
+! rowspan="2" | Sports / Racing{{efn-lr|name=combine}} || Sports
+| rowspan="2" | ''[[Mario Kart World]]'' || ''[[Rematch (video game)|Rematch]]''
+|-
+! Racing 
+| ''[[Mario Kart World]]''
+|-
+! colspan="2" | Strategy / Simulation
+| ''[[Final Fantasy Tactics|Final Fantasy Tactics - The Ivalice Chronicles]]'' || {{sort|Alters|''[[The Alters]]''}}
+|-
+! colspan="2" | Social Impact
+| ''[[South of Midnight]]'' || {{n/a}} || ''[[Consume Me]]'' ||''[[Despelote]]''
+|-
+! rowspan="2" colspan="2" | Special Award
+! Game Changer
+! Hall of Fame 
+! Lifetime Achievement
+! [[BAFTA Fellowship]]
+|-
+| [[Girls Make Games]] || [[Evan Wells]] || [[Don Daglow]] || [[Ilkka Paananen]]
+|}
+
+{{notelist-lr}}
+
+==Major events==
+{{See also|2025 in esports}}
+{| class="wikitable"
+! Month
+! Day(s)
+! Event
+|-
+| rowspan="1" | January
+| 7–10
+| New [[Video game accessory|gaming accessories]] and [[Handheld game console|handheld consoles]] were revealed during the [[Consumer Electronics Show]] (CES) 2025 showcase held at the [[Las Vegas Convention Center]] in [[Winchester, Nevada]].<ref>{{#invoke:cite|web|last=Macy|first=Seth|title=CES 2025: The Biggest Announcements |url=https://www.ign.com/videos/ces-2025-the-biggest-announcements|website=IGN|date=January 11, 2025|access-date=January 14, 2025}}</ref>
+|-
+| rowspan="2" | February
+| 11–13
+| The [[Academy of Interactive Arts & Sciences]] hosted the 2025 D.I.C.E. Summit and the [[28th Annual D.I.C.E. Awards]] at the [[Aria Resort and Casino]] in [[Las Vegas, Nevada]].<ref>{{#invoke:cite|web |url=https://www.polygon.com/awards/506810/dice-awards-nominations-2025 |title=Indiana Jones and the Great Circle is a GOTY front-runner at the DICE Awards |first=Oli |last=Welsh |date=January 10, 2025 |access-date=January 10, 2025 |work=[[Polygon (website)|Polygon]]}}</ref>
+|-
+| 25
+| [[Warner Bros. Games]] closed [[Monolith Productions]], [[Player First Games]], and [[WB Games San Diego]].<ref>{{#invoke:cite|web |url=https://www.polygon.com/news/529310/warner-bros-games-monolith-productions-multiversus-studio-closure |title=Warner Bros. closes Monolith Productions and MultiVersus studio, cancels Wonder Woman game |first=Michael |last=McWhertor |date=February 25, 2025 |access-date=February 25, 2025 |work=[[Polygon (website)|Polygon]]}}</ref>
+|-
+| rowspan="5" | March
+| 12
+| [[Scopely]] acquired the games division and related intellectual property of [[Niantic, Inc.]] for $3.5 billion, which included Niantic's ''[[Pokémon Go]]'' and ''[[Monster Hunter Now]]''.<ref>{{#invoke:cite|web |url=https://www.theverge.com/news/615267/niantic-pokemon-go-scopely-acquisition-deal |title=Pokémon Go developer Niantic to sell gaming business to Saudi group |first=Jess |last=Weatherbed |date=March 12, 2025 |access-date=March 12, 2025 |work=[[The Verge]]}}</ref>
+|- 
+| 17–21
+| The 2025 [[Game Developers Conference]], including the [[Game Developers Choice Awards]] and the [[Independent Game Festival]], were held in [[San Francisco, California]].
+|-
+| 19
+| The first industry-wide video game union, the United Videogame Workers-Communication Workers of America, covering both the United States and Canada, was announced.<ref>{{#invoke:cite|magazine |url=https://variety.com/2025/gaming/news/united-video-game-workers-union-launches-cwa-1236341871/ |title=United Videogame Workers Union Launches in Partnership With Communication Workers of America |first=Jennifer |last=Maas |date=March 19, 2025 |access-date=March 19, 2025 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+|-
+| 25
+| ''[[Game Informer]]'' announced that it had been acquired by Gunzilla Games and re-established themselves as an independent video game news outlet, additionally mentioning a revival of their print magazine and return of all laid off staff members.<ref>{{Cite magazine|url=https://www.gameinformer.com/letter-from-the-editor/2025/03/25/game-informer-is-back|title=Game Informer Is Back |last=Miller|first=Matt|date=March 21, 2025|magazine=[[Game Informer]]|access-date=March 25, 2025}}</ref>
+|-
+| 27
+| [[Ubisoft]] announced the formation of [[Vantage Studios]], a four billion euro subsidiary, with a 25% ownership by [[Tencent]], to manage its top franchises, including ''[[Assassin's Creed]]'' and ''[[Far Cry]]''.<ref>{{#invoke:cite|web |last1=Berthelot |first1=Benoit |last2=Zuidijk |first2=Daniel |date=March 27, 2025 |title='Assassin's Creed' Maker Carves Out €4 Billion Unit with Tencent |url=https://www.bloomberg.com/news/articles/2025-03-27/ubisoft-carves-out-top-games-tencent-invests-1-16-billion |access-date=March 27, 2025 |website=[[Bloomberg News]]}}</ref><ref>{{cite web |last=Makar |first=Connor |url=https://www.eurogamer.net/ubisoft-and-tencent-announce-new-subsidiary-vantage-studios-to-lead-development-for-the-assassins-creed-far-cry-rainbow-six-franchises |title=Ubisoft and Tencent form new subsidiary, Vantage Studios, to lead development for the Assassin's Creed, Far Cry, Rainbow Six franchises |work=[[Eurogamer]] |date=October 1, 2025 |access-date=October 3, 2025}}</ref>
+|-
+| rowspan="2" | April
+| 2–13
+| The 2025 [[London Games Festival]], which comprises New Game Plus, the [[BAFTA Games Awards]], Games Finance Market, Screen Play, Now Play This, The Trafalgar Square Games Festival, Side Events and The London Video Game Orchestra were held in [[London, England]].<ref>{{#invoke:cite|web |url=https://bleedingcool.com/games/london-games-festival-reveals-speakers-orchestral-performance/ |title=London Games Festival Reveals Speakers & Orchestral Performance |first=Gavin |last=Sheehan |date=January 19, 2025 |access-date=January 20, 2025 |work=[[Bleeding Cool]]}}</ref>
+|-
+| 29
+| [[Electronic Arts]] laid off between 300 and 400 employees, including at [[Respawn Entertainment]] and [[Codemasters]].<ref name="EA layoff">{{#invoke:cite|web|last=Makuch|first=Eddie|title=Titanfall Game Reportedly Canceled At Respawn Amid Wider EA Shakeup|url=https://www.gamespot.com/articles/apex-legends-studio-cancels-two-incubation-projects-lays-off-staff-amid-big-ea-shakeup/1100-6531200/|website=[[GameSpot]]|date=April 29, 2025|access-date=May 4, 2025}}</ref><ref>{{#invoke:cite|web |url=https://www.videogameschronicle.com/news/codemasters-confirms-layoffs-as-ea-owned-studio-shifts-focus-away-from-beloved-rally-games/ |title=Codemasters confirms layoffs as EA-owned studio shifts focus away from beloved rally games |first=Andy |last=Robinson |date=May 3, 2025 |access-date=May 4, 2025 |work=[[Video Games Chronicle]]}}</ref>
+|-
+| rowspan="4" | May
+| 2
+| [[Rockstar Games]] issued a statement announcing a delay for ''[[Grand Theft Auto VI]]'', pushing its release date to May 26, 2026.<ref>{{#invoke:cite|web|last=Yin-Poole|first=Wesley|title=GTA 6 Delayed to May 2026 |url=https://www.ign.com/articles/gta-6-delayed-to-may-2026|website=IGN|date=May 2, 2025|access-date=May 3, 2025}}</ref>
+|-
+| 9–11
+| [[Evo Japan]] 2025 was held at [[Tokyo Big Sight]] in [[Tokyo]].<ref>{{#invoke:cite|web|last=Romano|first=Sal|title=EVO Japan 2025 title lineup announced |url=https://www.gematsu.com/2024/12/evo-japan-2025-title-lineup-announced|website=Gematsu|date=December 4, 2024|access-date=December 9, 2024}}</ref>
+|-
+| rowspan="2" | 22
+| [[Super Nintendo World]] opened to the public alongside [[Universal Epic Universe]] in [[Florida]].<ref>{{#invoke:cite|web |last=Spangler |first=Todd |date=October 17, 2024 |title=Universal Orlando Sets Opening Date for Massive Epic Universe Theme Park, Featuring Worlds for Harry Potter, Nintendo and More |url=https://variety.com/2024/biz/news/universal-orlando-epic-universe-opening-date-harry-potter-1236181065/ |access-date=October 17, 2024 |website=Variety}}</ref>
+|-
+|The ''[[Pac-Man (franchise)|Pac-Man]]'' franchise celebrated its 45th anniversary in Japan.<ref>{{Cite news |last=Khan |first=Melina |date=May 22, 2025 |title=Iconic yellow chomper Pac-Man turns 45 with doughnuts, cookbook, more |url=https://www.usatoday.com/story/tech/gaming/2025/05/22/pac-man-45-anniversary/83768928007 |access-date=October 16, 2025 |work=[[USA Today]]}}</ref>
+|-
+| June
+| 6–9
+| Several streamed presentations were shown as part of [[Summer Game Fest]] 2025, including a live show on June 6 at the [[YouTube Theater]] in [[Inglewood, California]].<ref>{{#invoke:cite|web |last=McWhertor |first=Michael |url=https://www.si.com/videogames/news/summer-game-fest-2025-confirmed |title=Summer Games Fest 2025 schedule: All conference dates and times |work=[[Polygon (website)|Polygon]] |date=June 3, 2025 |access-date=August 2, 2025}}</ref>
+|-
+| rowspan="3" | July
+| 2
+| [[Microsoft]] laid off about 4% of its workforce, leading to the closure of [[The Initiative (company)|The Initiative]], layoffs at several Microsoft Gaming studios, and the cancellation of several games.<ref>{{#invoke:cite|web |last=Warren |first=Tom |date=July 2, 2025 |title=Microsoft cancels its Perfect Dark and Everwild Xbox games |url=https://www.theverge.com/news/696877/xbox-perfect-dark-everwild-cancelled-the-initiative-layoffs |access-date=July 2, 2025 |website=[[The Verge]]}}</ref>
+|-
+| 9
+| [[SAG-AFTRA]] members voted to ratify a new interactive media contract negotiated with game developers and publishers, ending the [[2024–2025 SAG-AFTRA video game strike|year-long strike]] impacting voice actors.<ref>{{#invoke:cite|web |last=Francis |first=Bryant |date=July 10, 2025 |title=SAG-AFTRA members ratify new interactive media contract |url=https://www.gamedeveloper.com/audio/sag-aftra-members-ratify-new-interactive-media-contract-conclude-year-long-strike |url-status=live |archive-url=https://web.archive.org/web/20250710034828/https://www.gamedeveloper.com/audio/sag-aftra-members-ratify-new-interactive-media-contract-conclude-year-long-strike |archive-date=July 10, 2025 |access-date=July 10, 2025 |website=Game Developer |publisher=Informa TechTarget}}</ref>
+|-
+| 29
+| [[Atari SA]] announced plans to acquire a controlling interest of [[Thunderful Group]] for about 4.5 million euro.<ref>{{#invoke:cite|web |last=Scullion |first=Chris |url=https://www.videogameschronicle.com/news/atari-has-agreed-to-acquire-thunderful-for-around-e4-5-million/ |title=Atari has agreed to acquire Thunderful for around €4.5 million |work=[[Video Games Chronicle]] |date=July 29, 2025 |access-date=August 2, 2025}}</ref>
+|-
+| rowspan="2" | August
+| 1–3
+| The 2025 [[Evolution Championship Series]] was held at the Las Vegas Convention Center in Winchester, Nevada.<ref>{{#invoke:cite|web|url=https://www.gematsu.com/2025/01/evo-2025-title-lineup-announced|title=EVO 2025 title lineup announced|last=Romano|first=Sal|website=Gematsu|date=January 14, 2025|access-date=January 16, 2025}}</ref>
+|-
+| 20–24
+| [[Gamescom]] 2025 was held in [[Cologne]], Germany.<ref>{{#invoke:cite|web |last=Shearon |first=Andrea |title=Gamescom 2025 schedule: All the showcases and events you can watch this year |url=https://www.pcgamer.com/gaming-industry/events-conferences/gamescom-2025-schedule/ |website=PC Gamer |date=August 13, 2025}}</ref>
+|-
+| rowspan="3" |September
+|13
+|The ''[[Super Mario]]'' franchise celebrated its 40th anniversary in Japan.<ref>{{Cite web |date=September 12, 2025 |title=New Nintendo Direct kicks off the Super Mario Bros. 40th Anniversary and brings slate of new announcements |url=https://www.nintendo.com/us/whatsnew/new-nintendo-direct-kicks-off-the-super-mario-bros-40th-anniversary-and-brings-slate-of-new-announcements |url-status=live |archive-url=https://web.archive.org/web/20251016193954/https://web.archive.org/screenshot/https://www.nintendo.com/us/whatsnew/new-nintendo-direct-kicks-off-the-super-mario-bros-40th-anniversary-and-brings-slate-of-new-announcements |archive-date=October 16, 2025 |access-date=October 16, 2025 |website=[[Nintendo]]}}</ref>
+|-
+| 25–28
+| [[Tokyo Game Show]] 2025 was held in the [[Makuhari Messe]], in [[Chiba (city)|Chiba, Japan]].<ref>{{#invoke:cite|web |title=Tokyo Game Show 2025 |url=https://events.nikkeibp.co.jp/tgs/2025/en/exhibitor/ |work=Tokyo Game Show |publisher=Nikkei BP |access-date=August 2, 2025 |language=en}}</ref>
+|-
+| 29
+| Electronic Arts announced its intent to be acquired as a private company by the Saudi Arabian [[Public Investment Fund]], [[Silver Lake (investment firm)|Silver Lake]] and [[Affinity Partners]] for $55 billion, to close by June 2026 pending approvals.<ref name="pif buyout announce">{{cite web | url = https://www.eurogamer.net/ea-privately-acquired-in-55bn-deal-by-group-of-investors-including-saudi-arabias-investment-fund-and-donald-trumps-son-in-law | title = EA privately acquired in $55bn deal by group of investors, including Saudi Arabia's investment fund and Donald Trump's son-in-law | first = Ed | last = Nightengale | date = September 29, 2025 | accessdate = September 29, 2025 | work = [[Eurogamer]] }}</ref>
+|-
+| November
+| 6
+| [[Rockstar Games]] issued a statement announcing a delay for ''[[Grand Theft Auto VI]]'', pushing its release date to November 19, 2026.<ref>{{#invoke:cite|web|last=Games|first=Rockstar|title=Grand Theft Auto VI is Now Set to Launch November 19, 2026|url=https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026|website=Rockstar Games|date=November 6, 2025|access-date=November 6, 2025}}</ref>
+|-
+| rowspan="3" | December
+| 5
+| [[Netflix]] announced its intent to acquire [[Warner Bros. Discovery]], including [[Warner Bros. Games]], in a deal valued at $82.6 billion.<ref>{{Cite news |title=Yes, Netflix is acquiring Warner Bros. Games |url=https://www.gamedeveloper.com/business/yes-netflix-is-acquiring-warner-bros-games |archive-url=https://web.archive.org/web/20251227021404/https://www.gamedeveloper.com/business/yes-netflix-is-acquiring-warner-bros-games |archive-date=2025-12-27 |access-date=2026-01-09 |work=Game Developer |language=en}}</ref>
+|-
+| 11
+| [[The Game Awards 2025]] was held at the [[Peacock Theater]] in [[Los Angeles]].<ref>{{#invoke:cite|web|last=Macdonald|first=Cheyenne|url=https://www.engadget.com/gaming/the-game-awards-has-already-set-a-date-for-its-2025-show-155936829.html|title=The Game Awards has already set a date for its 2025 show|work=[[Engadget]]|date=December 14, 2024|access-date=December 14, 2024}}</ref>
+|-
+| 31
+| [[Doug Bowser]] retired as president and COO of [[Nintendo of America]], with executive vice president of revenue, marketing and consumer experience [[Devon Pritchard]] succeeding as president and former president of Nintendo of Europe [[Satoru Shibata]] joining as CEO.<ref>{{Cite web|url=https://www.gamedeveloper.com/business/nintendo-of-america-president-doug-bowser-retires|title=Nintendo of America president Doug Bowser retires|last=Bryant|first=Francis|date=September 24, 2025|website=[[Game Developer (website)|Game Developer]]|access-date=September 29, 2025}}</ref>
+|}
+
+==Notable deaths==
+* January 9 – [[Alan Emrich]], 65, video game writer who coined the term [[4X]].<ref>{{#invoke:cite|web | url = https://www.pcgamer.com/games/strategy/alan-emrich-the-game-designer-and-writer-who-coined-the-term-4x-has-died/ | title = Alan Emrich, the game designer and writer who coined the term '4X,' has died | first = Andy | last = Chalk | date = January 9, 2025 | accessdate = January 9, 2025 | work = [[PC Gamer]] }}</ref>
+* January 12 – [[Robert Machray (actor)|Robert Machray]], 79, actor with voice roles in ''[[The Dark Eye (video game)|The Dark Eye]]'' and ''[[Star Wars Rogue Squadron II: Rogue Leader]]''.<ref>{{#invoke:cite|web |last1=Evans |first1=Greg |title=Robert Machray Dies: Character Actor Who Played Fire Marshal Dobbins On 'Cheers' Was 79 |url=https://deadline.com/2025/01/robert-machray-dead-1236256765/ |website=[[Deadline Hollywood]] |access-date=March 3, 2025 |date=January 14, 2025}}</ref>
+* January 15 – [[David Lynch]], 78, surrealist filmmaker whose work influenced numerous video games, including the ''[[Alan Wake]]'' series, ''[[The Legend of Zelda: Link's Awakening]]'', ''[[Silent Hill 2]]'', the ''[[Persona (franchise)|Persona]]'' series, ''[[Disco Elysium]]'', and ''[[Deadly Premonition]]''.<ref>{{#invoke:cite|web | url = https://www.thegamer.com/video-games-debt-david-lynch-legacy-impact/ | title = Video Games Will Forever Owe A Debt To David Lynch
+ | first = Tessa | last = Kaur| date = January 18, 2025 | accessdate = January 18, 2025 | work = TheGamer }}</ref><ref>{{Cite news |date=January 23, 2025 |title=Column {{!}} David Lynch's deep influence on video games, from Alan Wake to Zelda |url=https://www.washingtonpost.com/entertainment/video-games/2025/01/23/david-lynch-video-games-influence/ |archive-url=https://web.archive.org/web/20250124090530/https://www.washingtonpost.com/entertainment/video-games/2025/01/23/david-lynch-video-games-influence/ |archive-date=January 24, 2025 |access-date=March 27, 2025 |newspaper=Washington Post |language=en |url-status=live }}</ref>
+* January 24 – Tetsuhisa Seko, 54, president of [[Nippon Ichi Software]].<ref>{{#invoke:cite|web | url = https://www.gematsu.com/2025/01/nippon-ichi-software-president-tetsuhisa-seko-dies-at-age-54 | title = Nippon Ichi Software president Tetsuhisa Seko dies at age 54 | first = Sal | last = Romano | date = January 24, 2025 | accessdate = January 24, 2025 | work = Gematsu }}</ref>
+* January 30 – Wayne June, voice actor who was announcer for ''[[Dota 2]]'' and narrator of ''[[Darkest Dungeon]]''.<ref>{{#invoke:cite|web |author=Darkest Dungeon |date=January 30, 2025 |title='Go with grace into the great beyond...' We at Red Hook are heartbroken to confirm the passing of our beloved voice actor, Wayne June. |url=https://bsky.app/profile/darkestdungeon.bsky.social/post/3lgy6v62vyc2b |url-status=live |archive-url=https://web.archive.org/web/20250130230436/https://bsky.app/profile/darkestdungeon.bsky.social/post/3lgy6v62vyc2b |archive-date=January 30, 2025 |access-date=January 31, 2025 |website=[[Bluesky]] }}</ref>
+* February 3 – [[Stéphane Picq]], 59, composer who scored ''[[Dune (video game)|Dune]]'', ''[[MegaRace]]'', ''[[Lost Eden]]'', ''[[Atlantis: The Lost Tales]]'', and ''[[Riverworld (video game)|Riverworld]]''.<ref>{{#invoke:cite|web |title=Mort de Stéphane Picq, compositeur emblématique des années French touch du jeu vidéo |url=https://www.lemonde.fr/pixels/article/2025/02/04/mort-de-stephane-picq-compositeur-emblematique-des-annees-french-touch-du-jeu-video_6531803_4408996.html |website=Le Monde |access-date=February 8, 2025 |language=fr |date=February 4, 2025}}</ref>
+* February 10 – [[Peter Tuiasosopo]], 61, actor who played [[E. Honda]] in 1994's ''[[Street Fighter (1994 film)|Street Fighter]]''.<ref>{{#invoke:cite|web |last=Jenkins |first=Dwayne |date=2025-02-11 |title='Street Fighter' Star, Peter Tuiasosopo, Who Played the Iconic E. Honda, Has Passed Away |url=https://www.vice.com/en/article/street-fighter-star-peter-tuiasosopo-who-played-the-iconic-e-honda-has-passed-away/ |access-date=2025-07-10 |website=VICE |language=en-US}}</ref>
+* February 14 – William Roberts, 80, voice actor who voiced Vesemir in ''[[The Witcher (video game series)|The Witcher]]'' series and Dromarch in ''[[Xenoblade Chronicles 2]]''.<ref>{{cite news | url = https://www.theguardian.com/stage/2025/feb/14/bill-roberts-obituary | title = Bill Roberts obituary | first = Nicolette | last = Roberts | date = February 14, 2025 | accessdate = April 11, 2025 | work = [[The Guardian]] }}</ref><ref>{{#invoke:cite|web | url = https://www.pcgamer.com/games/william-roberts-the-voice-of-vesemir-in-the-witcher-games-has-died/ | title = William Roberts, the voice of Vesemir in The Witcher games, has died | first = Andy | last = Chalk | date = April 11, 2025 | accessdate = April 11, 2025 | work = [[PC Gamer]] }}</ref>
+* February 16 – [[Viktor Antonov (art director)|Viktor Antonov]], 52, art director of ''[[Half-Life 2]]'' and ''[[Dishonored]]''.<ref>{{#invoke:cite|web | url = https://www.eurogamer.net/half-life-2-and-dishonored-art-lead-viktor-antonov-dies-aged-just-52 | title = Half-Life 2 and Dishonored art lead Viktor Antonov dies aged just 52 | first = Vikki | last = Blake | date = February 16, 2025 | accessdate = February 16, 2025 | work = [[Eurogamer]] }}</ref>
+* February 21 – [[Peter Jason]], 80, actor with voice roles in ''[[Fallout 2]]'' and ''[[Gears of War]]''.<ref>{{#invoke:cite|web | url = https://www.pcgamer.com/games/peter-jason-the-voice-of-fallout-2s-famous-drill-sergeant-and-dizzy-in-the-gear-of-war-games-has-died/ | title = Peter Jason, the voice of Fallout 2's famous drill sergeant and Dizzy in the Gear of War games, has died | first = Andy | last = Chalk | date = February 21, 2025 | accessdate = February 23, 2025 | work = [[PC Gamer]] }}</ref>
+* March 11 – [[Dave Mallow]], 76, voice actor who voiced [[Akuma (Street Fighter)|Akuma]] in the ''[[Street Fighter]]'' and ''[[Marvel vs. Capcom]]'' series.<ref>{{#invoke:cite|web |last=Valentine |first=Evan |date=March 12, 2025 |title=Digimon & Power Rangers Actor Dave Mallow Dies at 76 |url=https://comicbook.com/anime/news/digimon-power-rangers-dave-mallow-death-76/ |access-date=March 12, 2025 |website=ComicBook.com |language=en-US}}</ref>
+* March 12
+** Thomas Lee, 59, former [[EA]] employee who worked on games such as ''[[Final Fantasy IX]]'', ''[[Parasite Eve (video game)|Parasite Eve]]'', and ''[[Wing Commander III]]''.<ref>{{#invoke:cite|web |title=Obituary: Thomas Lee, EA alum and strategic advisor, has died |url=https://www.gamedeveloper.com/business/obituary-thomas-lee-ea-alum-and-strategic-advisor-has-died |access-date=March 13, 2025 |website=www.gamedeveloper.com |language=en}}</ref>
+** [[Takashi Inagaki]], 87, voice actor who voiced [[List of Fantasia (franchise) characters|Yen Sid]] in the ''[[Kingdom Hearts]]'' series, ''[[Epic Mickey]]'', and ''[[Epic Mickey 2: The Power of Two]]''.<ref>{{#invoke:cite|web |title=俳優・稲垣隆史さん、肺炎のため死去 87歳 『スター・ウォーズ』パルパティーン最高議長役など多くの吹き替えを担当（オリコン） |url=https://news.yahoo.co.jp/articles/76b4d42abf9ef9fc18a1d4d9a9b96d8356112596 |access-date=March 27, 2025 |website=Yahoo!ニュース |language=ja }}{{Dead link|date=June 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+* March 25 – Abdulaziz "HAX$" Al-Yami, 30, pro ''[[Super Smash Bros. Melee]]'' player.<ref>{{#invoke:cite|web|url=https://www.nintendolife.com/news/2025/03/super-smash-bros-melee-player-abdulaziz-haxusd-al-yami-has-died|title=Super Smash Bros. Melee Player Abdulaziz "Hax$" Al-Yami Has Died|last=Lane|first=Gavin|date=March 26, 2025|website=[[Nintendo Life]]|access-date=March 27, 2025}}</ref>
+* April 3 – Narayana "River Boy" Johnson, audio director and composer for ''[[Cult of the Lamb]]''.<ref>{{Cite news|url=https://www.pcgamer.com/gaming-industry/cult-of-the-lamb-audio-director-narayana-johnson-also-known-as-river-boy-has-died/|title=Cult of the Lamb audio director Narayana Johnson, also known as River Boy, has died|last=Phillips|first=Kara|work=[[PC Gamer]]|date=April 4, 2025|access-date=April 4, 2025}}</ref>
+* April 5 – Bill Petras, art director for [[Blizzard Entertainment]] on several games, including ''[[StarCraft]]'', ''[[World of Warcraft]]'' and ''[[Overwatch]]''.<ref>{{#invoke:cite|web | url = https://www.pcgamer.com/gaming-industry/overwatch-and-world-of-warcraft-art-director-bill-petras-has-died/ | title = Overwatch and World of Warcraft art director Bill Petras has died | first = Ted | last = Litchfield |date = April 5, 2025 | accessdate = April 5, 2025 | work = [[PC Gamer]] }}</ref>
+* May 30 – [[Renée Victor]], 86, actress who voiced female Argonians in ''[[The Elder Scrolls V: Skyrim]]''.<ref>{{Cite web|last=Mitten|first=Kane|title='Weeds' and 'ER' Actress Dies of Lymphoma|url=https://popculture.com/celebrity/news/weeds-and-er-actress-dies-of-lymphoma-renee-victor-was-86/|website=PopCulture.com|date=June 2, 2025|access-date=October 20, 2025}}</ref>
+* June 2 – Tim LeTourneau, developer with [[Maxis]] including producer on ''[[The Sims]]''.<ref>{{#invoke:cite|web | url=https://www.gamesindustry.biz/former-the-sims-producer-tim-letourneau-has-died | title=Former the Sims producer Tim LeTourneau has died | date=June 2, 2025 }}</ref>
+* June 9 – [[Pik-Sen Lim]], 80, Chinese-born actress, including the voice of the narrator in the ''[[Dark Souls]]'' series.<ref>{{#invoke:cite|web | url=https://www.gamespot.com/articles/iconic-narrator-of-dark-souls-1-and-3-has-passed-away/1100-6532464/?ftag=CAD-01-10abi2f | title=Iconic Narrator of Dark Souls 1 and 3 Has Passed Away }}</ref>
+* July 3 – [[Michael Madsen]], 67, film actor with various voice roles in video games including ''[[Grand Theft Auto III]]'', ''[[Driver 3]]'', ''[[Narc (video game)|Narc]]'' and ''[[Dishonored]]''.<ref>{{cite news |last=Arkin |first=Daniel |date=July 3, 2025 |title=Michael Madsen, 'Reservoir Dogs' and 'Kill Bill: Vol. 2' actor, dies at 67 |url=https://www.nbcnews.com/news/us-news/michael-madsen-reservoir-dogs-kill-bill-vol-2-actor-dies-67-rcna216802 |access-date=July 3, 2025 |work=NBC News}}</ref>
+* July 8 – [[James Carter Cathcart]], 71, voice actor who portrayed Gary Oak, [[Team Rocket|James]], [[Meowth]] and Professor Oak in ''[[Pokémon (TV series)|Pokémon]]'', and other appearances in ''[[Kirby: Right Back at Ya!]]'', ''[[Sonic X]]'', and ''[[Shadow the Hedgehog (video game)|Shadow the Hedgehog]]''.<ref>{{#invoke:cite|web |last=Valentine |first=Rebekah |date=2025-07-10 |title=James Carter Cathcart, the Voice of Pokémon's James, Meowth, Professor Oak, and More, Has Died |url=https://www.ign.com/articles/james-carter-cathcart-the-voice-of-pokemons-james-meowth-professor-oak-and-more-has-died |access-date=2025-07-10 |website=IGN |language=en}}</ref>
+* July 22 – [[Julian LeFay]], 59, programmer from [[Bethesda Softworks]] considered the "father of the ''Elder Scrolls''" for his work on ''[[The Elder Scrolls: Arena]]'' and ''[[The Elder Scrolls II: Daggerfall]]''.<ref>{{#invoke:cite|web | url = https://www.gamesradar.com/games/the-elder-scrolls/father-of-the-elder-scrolls-julian-lefay-has-passed-away-and-his-team-say-his-legacy-will-live-on-in-every-realm-every-quest-and-every-moment-of-wonder-in-the-upcoming-fantasy-rpg-the-wayward-realms/ | title = "Father of The Elder Scrolls" Julian LeFay has passed away, and his team say his "legacy will live on in every realm, every quest, and every moment of wonder" in the upcoming fantasy RPG The Wayward Realms | first = Issy | last = van der Velde | date = July 23, 2025 | accessdate = July 23, 2025 | work = [[GamesRadar]] }}</ref>
+* July 24 – [[Hulk Hogan]], 71, pro wrestler who appeared in several [[WWE]], [[World Championship Wrestling|WCW]], and [[Total Nonstop Action Wrestling|TNA]] video games including serving as the cover athlete of ''[[MicroLeague Wrestling]]'', ''[[WWF WrestleMania (1989 video game)|WWF WrestleMania]]'', among other titles.<ref>{{#invoke:cite|web |last=Cripe |first=Michael |date=2025-07-24 |title=Hulk Hogan, WWE Icon, Dies at 71 |url=https://www.ign.com/articles/hulk-hogan-wwe-icon-dies-at-71 |access-date=2025-07-24 |website=IGN |language=en}}</ref>
+* August 17 – [[Terence Stamp]], 87, actor who appeared in ''[[The Getaway: Black Monday]]'', ''[[The Elder Scrolls IV: Oblivion]]'', ''[[Halo 3]]'' and ''[[Wanted: Weapons of Fate]]''.<ref name="BBCobit">{{cite news|last=Rawnsley|first=Jessica|title=Actor Terence Stamp, who starred as Superman villain, dies aged 87|url=https://www.bbc.com/news/articles/c39d41g7nmlo|work=[[BBC News]]|date=August 17, 2025|access-date=September 15, 2025}}</ref>
+* September 26 – Andrew Dice, co-founder of [[Carpe Fulgur]].<ref>{{cite web | url = https://www.siliconera.com/carpe-fulgur-founder-andrew-dice-died/ | title = Carpe Fulgur Founder Andrew Dice Died | first=  Jenni | last =Lada | date = September 26, 2025 | accessdate = September 27, 2025 | work = [[Siliconera]] }}</ref>
+* October 2 – Kazuki Motoyama, 69, artist and writer of the [[List of non-video game media featuring Mario#Super Mario-kun|''Mario'' manga]] published by [[Kodansha]] in ''[[Comic BomBom]]''.<ref>{{Cite web|url=https://www.timeextension.com/news/2025/11/kazuki-motoyama-the-creator-of-kodanshas-super-mario-manga-has-passed-away-aged-69|title=Kazuki Motoyama, The Creator Of Kodansha's 'Super Mario' Manga, Has Passed Away, Aged 69|last=Yarwood|first=Jack|date=November 11, 2025|website=[[Time Extension]]|access-date=November 18, 2025}}</ref><ref>{{Cite web|url=https://www.animenewsnetwork.com/news/2025-11-12/super-mario-manga-artist-kazuki-motoyama-dies/.230950|title=Super Mario Manga Artist Kazuki Motoyama Dies|last=Mateo|first=Alex|date=November 12, 2025|website=[[Anime News Network]]|access-date=November 18, 2025}}</ref>
+* October 16 – [[Tomonobu Itagaki]], 58, game designer, creator of ''[[Dead or Alive (franchise)|Dead or Alive]]'' series and ''[[Ninja Gaiden]]'' series.<ref>{{Cite web|last=Yin-Poole|first=Wesley|title=Dead or Alive and Ninja Gaiden 2004 Creator Tomonobu Itagaki Dies Aged 58, Fans React to Final Message: 'I Am Proud to Say That I Followed My Beliefs and Fought to the End'|url=https://www.ign.com/articles/dead-or-alive-and-ninja-gaiden-2004-creator-tomonobu-itagaki-dies-aged-58-fans-react-to-final-message-i-am-proud-to-say-that-i-followed-my-beliefs-and-fought-to-the-end|website=[[IGN]]|date=October 16, 2025|access-date=October 16, 2025}}</ref>
+* November 17 – [[Rebecca Heineman]], 62, co-founder of [[Interplay Entertainment]] and video game developer for several titles.<ref>https://x.com/scottapogee/status/1990536909689381210?s=46</ref>{{Better source needed|date=April 2026}}
+* November 21 – [[Lamarr Wilson]], 48, [[YouTuber]] and technology reporter, as well as gaming-industry event host.<ref name="People">{{cite magazine |last=Lyttle |first=Zoey |title=Award-Winning Tech Influencer Lamarr Wilson's Cause of Death at 48 Revealed |url=https://people.com/award-winning-tech-influencer-lamarr-wilson-cause-of-death-revealed-11873432 |magazine=[[People (magazine)|People]] |publisher=[[Dotdash Meredith]] |date=December 19, 2025 |access-date=December 25, 2025 |issn=0093-7673 |archive-url=https://web.archive.org/web/20251220143104/https://people.com/award-winning-tech-influencer-lamarr-wilson-cause-of-death-revealed-11873432 |archive-date=December 20, 2025 |url-status=live}}</ref>
+* November 23 – [[Udo Kier]], 81, horror actor with multiple video game roles including Yuri from ''[[Command & Conquer: Red Alert 2]]''.<ref>{{Cite web|url=https://kotaku.com/tragically-udo-kier-dies-before-completing-his-role-for-next-kojima-game-2000646813|title=Tragically, Udo Kier Dies Before Completing His Role For Next Kojima Game|last=Walker|first=John|date=November 24, 2025|website=[[Kotaku]]|access-date=December 2, 2025}}</ref>
+* November 29 – [[Tomomichi Nishimura]], 79, Japanese voice actor who voiced [[Akuma (Street Fighter)|Akuma]] and [[M. Bison]] in the ''[[Street Fighter]]'' series.<ref>{{Cite web |last=Loo |first=Egan |date=December 8, 2025 |title=Slam Dunk, Street Fighter Voice Actor Tomomichi Nishimura Dies |url=https://www.animenewsnetwork.com/news/2025-12-08/slam-dunk-street-fighter-voice-actor-tomomichi-nishimura-dies/.231824 |access-date=December 8, 2025 |website=Anime News Network |language=en}}</ref>
+* December 1 – Nick Thorpe, 38, the Features Editor and primary writer for long-running British gaming magazine ''[[Retro Gamer]]''.<ref>{{Cite web|url=https://www.timeextension.com/news/2025/12/retro-gamers-nick-thorpe-has-passed-away|title=Retro Gamer's Nick Thorpe Has Passed Away|last=McFerran|first=Damien|date=December 2, 2025|website=[[Time Extension]]|access-date=December 2, 2025}}</ref>
+* December 4 – [[Cary-Hiroyuki Tagawa]], 75, actor who portrayed [[Shang Tsung]] in ''[[Mortal Kombat]]'' and [[Heihachi Mishima]] in the ''[[Tekken]]'' films.<ref>{{Cite web |last=Tapp |first=Tom |date=2025-12-05 |title=Cary-Hiroyuki Tagawa Dies: 'Mortal Kombat, 'Last Emperor' & 'Man In The High Castle' Actor Was 75 |url=https://deadline.com/2025/12/cary-hiroyuki-tagawa-dead-mortal-kombat-actor-1236636368/ |access-date=2025-12-05 |website=Deadline |language=en-US}}</ref>
+* December 10 
+** [[Jeff Garcia (comedian)|Jeff Garcia]], 50, actor and comedian who voiced Sheen Estevez in the ''[[Jimmy Neutron (franchise)|Jimmy Neutron]]'' franchise.<ref>{{Cite web|last=Cripe|first=Michael|title=Jeff Garcia, Actor Behind Jimmy Neutron's Sheen, Dies at 50|url=https://www.ign.com/articles/jeff-garcia-actor-behind-jimmy-neutrons-sheen-dies-at-50|website=[[IGN]]|date=December 10, 2025|access-date=December 12, 2025}}</ref>
+** [[Jim Ward (voice actor)|Jim Ward]], 66, voice actor who voiced Captain Qwark in the ''[[Ratchet & Clank]]'' series, Jack Krauser in ''[[Resident Evil 4]]'' and Doktor in ''[[Metal Gear Rising: Revengeance]]''.<ref>{{Cite web|last=Blake|first=Vikki|title=Jim Ward, the Voice of Ratchet & Clank's Captain Qwark and Scores of Other Characters, Has Died Aged 66|url=https://www.ign.com/articles/jim-ward-the-voice-of-ratchet-clanks-captain-qwark-and-scores-of-other-characters-has-died-aged-66|website=[[IGN]]|date=December 11, 2025|access-date=December 11, 2025}}</ref>
+* December 21 – [[Vince Zampella]], 55, co-founder of [[Infinity Ward]] and [[Respawn Entertainment]].<ref>{{cite web | title=Vince Zampella, video game developer behind 'Call of Duty' franchise, killed in Ferrari crash | date=December 22, 2025 | url=https://www.nbclosangeles.com/news/local/video-game-developer-vince-zampella-crash-call-of-duty/3819576/ }}</ref>
+* December 25 – [[David Rosen (businessman)|David M. Rosen]], 95, co-founder of [[Sega]] and founding father of the Japan [[Amusement arcade|arcade scene]].<ref>{{Cite web |last=Robinson |first=Andy |date=January 5, 2025 |title=Sega co-founder and arcade founding father, David Rosen, dies age 95 |url=https://www.videogameschronicle.com/news/sega-co-founder-and-arcade-founding-father-david-rosen-dies-age-95/ |access-date=January 5, 2025 |website=[[Video Games Chronicle]]}}</ref>
+
+==Hardware releases==
+[[File:Nintendo_Switch_2-Spieleequipment_20250605.png|thumb|[[Nintendo Switch 2]]]]
+{{Table alignment}}
+{| class="wikitable col-1center"
+! Date
+! Console
+! Manufacturer
+! {{refh}}
+|-
+| January 15
+| [[MSI Claw A8|MSI Claw 8 AI+]]
+| [[Micro-Star International]]
+| <ref>{{cite web |last=Stockton |first=Ben |title=MSI Claw 8 AI+ gaming handheld set to ship in January to rival the Steam Deck |url=https://www.pcgamesn.com/msi/claw-8-ai-plus-shipping-date |website=[[PCGamesN]] |date=December 23, 2024|access-date=December 4, 2025}}</ref>
+|-
+| February 14
+| [[Lenovo Legion Go S]]
+| [[Lenovo]]
+| <ref>{{#invoke:cite|web|last=Hoolihan|first=Hannah|url=https://www.ign.com/articles/where-to-buy-lenovo-legion-go-s|title=Lenovo's Legion Go S With Windows Is Available To Preorder (Out Soon)|work=[[IGN]]|date=February 11, 2025|access-date=July 23, 2025|quote=Set to release on February 14.}}</ref>
+|-
+| June 5
+| [[Nintendo Switch 2]] 
+| [[Nintendo]]
+| <ref>{{cite web |last=Romano |first=Sal |title=Nintendo Switch 2 announced, launches in 2025 |url=https://www.gematsu.com/2025/01/nintendo-switch-2-announced-launches-in-2025 |website=Gematsu |date=January 16, 2025|access-date=December 4, 2025}}</ref>
+|-
+| October 16
+| [[ROG Xbox Ally]]
+| rowspan="2" | [[Asus]]
+| <ref name="ROGAlly">{{cite web |last=Romano |first=Sal |title=ROG Xbox Ally and ROG Xbox Ally X handheld devices announced |url=https://www.gematsu.com/2025/06/rog-xbox-ally-and-rog-xbox-ally-x-handheld-devices-announced |website=Gematsu |date=June 8, 2025|access-date=December 4, 2025}}</ref>
+|-
+| October 16
+| [[ROG Xbox Ally X]]
+| <ref name="ROGAlly" />
+|-
+| October 21
+| [[Samsung Galaxy XR]]
+| [[Samsung]]
+| <ref>{{Cite web |last=Eadicicco |first=Lisa |date=2025-10-22 |title=Samsung's Big Answer to the Apple Vision Pro is here. I got to try it |url=https://www.cnn.com/2025/10/21/tech/samsung-galaxy-xr-headset-release-price-google-ai |access-date=2026-06-09 |website=CNN |language=en}}</ref>
+|-
+| October 31
+| Atari Gamestation Go
+| My Arcade
+| <ref>{{cite web |last=Petite |first=Steven |title=Atari Gamestation Go Is Still Available To Preorder At Amazon, Sold Out At Official Store |url=https://www.gamespot.com/articles/atari-gamestation-go-retro-handheld-with-200-games/1100-6535527/ |website=[[GameSpot]] |date=October 17, 2025|access-date=December 14, 2025}}</ref>
+|-
+| October 31
+| [[Lenovo Legion Go|Lenovo Legion Go 2]]
+| [[Lenovo]]
+| <ref>{{cite web |last=Hindy |first=Joe |title=The Lenovo Legion Go 2 is finally available for pre-order |url=https://mashable.com/article/lenovo-legion-go-2 |website=[[Mashable]] |date=September 5, 2025|access-date=December 4, 2025}}</ref>
+|-
+| December 5
+| [[Intellivision Sprint]]
+| [[Atari SA]]
+| <ref>{{cite web |last=Davis |first=Wes |title=Atari Announces the Intellivision Sprint, Begins Reanimating Old Rivals |url=https://www.ign.com/articles/atari-announces-the-intellivision-sprint-begins-reanimating-old-rivals |website=[[IGN]] |date=October 17, 2025 |access-date=December 4, 2025}}</ref>
+|}
+
+==Games released in 2025==
+{{Main|List of video games released in 2025}}
+
+==Cancelled games==
+{{Table alignment}}
+{| class="wikitable sortable col-1center" style=width:100%
+! Title
+! class="unsortable" | Platform(s)
+! Genre(s)
+! Developer(s)
+! Publisher(s)
+! Month cancelled
+! class="unsortable" | {{refh}}
+|-
+| ''[[Earthblade]]'' 
+| [[Microsoft Windows|WIN]]
+| [[Action game|Action]], [[Adventure game|Adventure]]
+| colspan="2" | [[Extremely OK Games]]
+| rowspan="2" | {{dts|January}}
+| <ref>{{#invoke:cite|web|last=Romano|first=Sal|url=https://www.gematsu.com/2025/01/earthblade-canceled|title=Earthblade canceled|work=Gematsu|date=January 22, 2025|access-date=January 22, 2025}}</ref>
+|-
+| ''[[List of Transformers video games#Other games|Transformers: Reactivate]]'' 
+| [[Microsoft Windows|WIN]]
+| [[Action game|Action]]
+| [[Splash Damage]] 
+| {{Unknown}}
+| <ref>{{#invoke:cite|web|last=Romano|first=Sal|url=https://www.gematsu.com/2025/01/transformers-reactivate-canceled-as-splash-damage-scales-down-and-refocuses-on-other-projects|title=Transformers: Reactivate canceled as Splash Damage scales down and refocuses on other projects|work=Gematsu|date=January 8, 2025|access-date=January 8, 2025}}</ref>
+|-
+|''Demis Re:Born''
+|[[Microsoft Windows|WIN]], [[iOS]], [[Android (operating system)|DROID]]
+|[[Role-playing video game|RPG]]
+|Netmarble F&C
+|[[Netmarble]]
+| rowspan="3" |{{dts|February}}
+|<ref>{{#invoke:cite|web|last=Kim|first=Seungju|url=https://www.thisisgame.com/articles/206546|title=넷마블 '데미스 리본' 개발 중단, 차기작 '칠대죄 오리진'에 집중|work=ThisIsGame|date=February 20, 2025|access-date=January 1, 2026}}</ref>
+|-
+| ''[[Football Manager 25]]''
+| [[Microsoft Windows|WIN]], [[Nintendo Switch|NS]], [[iOS]], [[Android (operating system)|DROID]], [[PS5]], [[XBO]], [[XSX/S]]
+| [[Sports management game|Sports management]]
+| [[Sports Interactive]]
+| [[Sega]]
+| <ref>{{#invoke:cite|web|last=Richardson|first=Tom|url=https://www.bbc.co.uk/news/articles/ckg0pm8k49ro|title=Football Manager 25 cancelled after two delays|work=[[BBC News]]|date=February 7, 2025|access-date=February 7, 2025}}</ref>
+|-
+| ''[[Wonder Woman#Video games|Wonder Woman]]'' 
+| [[Microsoft Windows|WIN]], [[PS5]], [[XSX/S]]
+| [[Action game|Action]]
+| [[Monolith Productions]] 
+| [[Warner Bros. Games]]
+| <ref>{{#invoke:cite|web|url=https://www.ign.com/articles/warner-bros-cancels-wonder-woman-game-closes-three-studios|title=Warner Bros. Cancels Wonder Woman Game, Closes Three Studios|last=Valentine|first=Rebekah|website=[[IGN]]|date=February 25, 2025|access-date=February 25, 2025}}</ref>
+|-
+| {{sort|Titanfall|Untitled ''[[Titanfall]]'' game}}
+| {{Unknown}}
+| [[First-person shooter|FPS]]
+| [[Respawn Entertainment]]
+| [[Electronic Arts]]
+| {{dts|April}}
+| <ref name="EA layoff"/>{{efn|Reported by [[Jason Schreier]].}}
+|-
+| ''[[Battle Aces]]''
+| [[Microsoft Windows|WIN]]
+| [[Real-time strategy|RTS]]
+| colspan="2" | Uncapped Games
+| rowspan="3" | {{dts|May}}
+| <ref>{{#invoke:cite|web|last=Romano|first=Sal|title=Battle Aces canceled|url=https://www.gematsu.com/2025/05/battle-aces-canceled|website=Gematsu|date=May 23, 2025|access-date=May 25, 2025}}</ref>
+|-
+| {{sort|Black Panther|Untitled ''[[Black Panther (character)|Black Panther]]'' game}}
+| {{Unknown}}
+| [[Action-adventure game|Action-adventure]]
+| Cliffhanger Games
+| [[Electronic Arts]]
+| <ref>{{#invoke:cite|web|last=Valentine |first=Rebekah |title=EA Cancels Black Panther Game, Closes Cliffhanger Games |url=https://www.ign.com/articles/ea-cancels-black-panther-game-closes-cliffhanger-games |website=[[IGN]] |date=May 28, 2025|access-date=December 3, 2025}}</ref>
+|-
+| ''[[Kingdom Hearts Missing-Link]]''
+| [[iOS]], [[Android (operating system)|DROID]]
+| [[Action role-playing game|Action RPG]]
+| colspan="2" | [[Square Enix]]
+| <ref>{{#invoke:cite|web|last=Romano|first=Sal|url=https://www.gematsu.com/2025/05/kingdom-hearts-missing-link-canceled|title=Kingdom Hearts Missing-Link canceled|work=Gematsu|date=May 14, 2025|access-date=May 14, 2025}}</ref>
+|-
+| ''Project Bifrost''
+| rowspan="2" {{Unknown}}
+| rowspan="2" {{Unknown}}
+| rowspan="2" | [[People Can Fly]]
+| rowspan="2" {{Unknown}}
+| rowspan="2" | {{dts|June}}
+| <ref name="Bifrost Gemini">{{#invoke:cite|web|last=Blake|first=Vikki|title=People Can Fly cancels two projects and confirms it will once again have to "scale down" its teams|url=https://www.eurogamer.net/people-can-fly-cancels-two-projects-and-confirms-it-will-once-again-have-to-scale-down-its-teams|website=[[Eurogamer]]|date=June 1, 2025|access-date=September 3, 2025}}</ref>
+|-
+| ''Project Gemini''
+| <ref name="Bifrost Gemini" />
+|-
+| ''[[Block N Load]] 2''
+| [[Microsoft Windows|WIN]], [[PS4]], [[PS5]], [[XBO]], [[XSX/S]]
+| [[First-person shooter|FPS]], [[Sandbox game|Sandbox]]
+| colspan="2" | [[Toadman Interactive]]
+| rowspan="4" | {{dts|July}}
+| <ref name="BlockNLoad-shutdown">{{cite web |last=Wilson |first=Tom |title=You Have 2 Days Left To Play This FREE Steam FPS Before It's Gone Forever |url=https://screenrant.com/block-n-load-free-fps-shut-down-steam/ |website=[[Screen Rant]] |date=July 30, 2025|access-date=December 15, 2025}}</ref>
+|-
+| ''[[Everwild (video game)|Everwild]]''
+| rowspan="2" | [[Microsoft Windows|WIN]], [[XSX/S]]
+| [[Action-adventure game|Action-adventure]]
+| [[Rare (company)|Rare]]
+| rowspan="4" | [[Xbox Game Studios]]
+| <ref>{{#invoke:cite|web|last=Bonthuys|first=Darryn|title=After A Decade, Rare's Everwild Canceled As Part Of Xbox Layoffs - Report|url=https://www.gamespot.com/articles/after-a-decade-rares-everwild-canceled-as-part-of-xbox-layoffs-report/1100-6532912/|website=[[GameSpot]]|date=July 2, 2025|access-date=July 2, 2025}}</ref>{{efn|Reported by [[Video Game Chronicle|VGC]] and [[Jason Schreier]].}}
+|-
+| ''[[Perfect Dark (cancelled video game)|Perfect Dark]]''
+| [[First-person shooter|FPS]]
+| [[The Initiative (company)|The Initiative]], [[Crystal Dynamics]]
+| <ref>{{#invoke:cite|web|last=Romano|first=Sal|url=https://www.gematsu.com/2025/07/microsoft-gaming-closes-the-initiative-cancels-perfect-dark-amid-mass-layoffs|title=Microsoft Gaming closes The Initiative, cancels Perfect Dark amid mass layoffs|work=Gematsu|date=July 2, 2025|access-date=July 2, 2025}}</ref>
+|-
+| ''[[ZeniMax Online Studios#Project Blackbird|Project Blackbird]]''
+| {{Unknown}}
+| [[MMORPG]]
+| [[ZeniMax Online Studios]]
+| <ref>{{#invoke:cite|web|last=Romano|first=Sal|url=https://www.gematsu.com/2025/07/zenimax-online-studios-mmorpg-code-named-blackbird-canceled-amid-microsoft-gaming-layoffs|title=ZeniMax Online Studios MMORPG code-named 'Blackbird' canceled amid Microsoft Gaming layoffs [Update: President Matt Firor steps down]|work=Gematsu|date=July 2, 2025|access-date=November 22, 2025}}</ref>
+|-
+| ''[[Contraband (video game)|Contraband]]''
+| [[Microsoft Windows|WIN]], [[XSX/S]]
+| [[Action-adventure game|Action-adventure]]
+| [[Avalanche Studios Group]]
+| {{dts|August}}
+| <ref>{{#invoke:cite|web|last=Makuch|first=Eddie|title=Microsoft Cancels Another Xbox Game, Just Cause Dev's Contraband - Report|url=https://www.gamespot.com/articles/microsoft-cancels-xbox-game-pass-day-one-release-contraband/1100-6533776/|website=[[GameSpot]]|date=August 7, 2025|access-date=August 8, 2025}}</ref>{{efn|Reported by [[Jason Schreier]] and [[Stephen Totilo]].}}
+|-
+| ''[[Hyper Light Breaker]]''
+| [[Microsoft Windows|WIN]]
+| [[Roguelike]], [[Action-adventure game|Action-adventure]]
+| [[Heart Machine]]
+| [[Arc Games]]
+| {{dts|October}}
+| <ref>{{cite web |last=Wolens |first=Joshua |title=Still in early access, Hyper Light Breaker's ending development and laying off staff: 'This was not our ideal path, but rather the only one available given the circumstances' |url=https://www.pcgamer.com/games/roguelike/still-in-early-access-hyper-light-breakers-ending-development-and-laying-off-staff-this-was-not-our-ideal-path-but-rather-the-only-one-available-given-the-circumstances/ |website=[[PC Gamer]] |date=October 9, 2025 |access-date=April 23, 2026}}</ref>
+|-
+| ''[[Postal (franchise)|Postal]]: Bullet Paradise''
+| [[Microsoft Windows|WIN]], [[MacOS|OSX]], [[Linux|LIN]], [[Nintendo Switch|NS]], [[PS4]], [[PS5]]
+| [[Vampire Survivors–like|Bullet heaven]], [[First-person shooter|FPS]]
+| Goonswarm Games
+| [[Running with Scissors (company)|Running With Scissors]]
+| {{dts|December}}
+| <ref>{{#invoke:cite|web|last=Valentine|first=Rebekah|url=https://www.ign.com/articles/developer-of-new-postal-game-shuts-down-studio-after-game-was-announced-then-canceled-over-gen-ai-allegations|title=Developer of New Postal Game Shuts Down Studio After Game Was Announced, Then Canceled Over Gen AI Allegations|work=[[IGN]]|date=December 5, 2025|access-date=December 6, 2025}}</ref>
+|}
+
+==Discontinued games==
+{{Table alignment}}
+{| class="wikitable sortable col-1center" style=width:100%
+! Title
+! class="unsortable" | Platform(s)
+! Genre(s)
+! Developer(s)
+! Publisher(s)
+! Shutdown date
+! class="unsortable" | {{refh}}
+|-
+| ''[[Alchemy Stars]]''{{efn|name=offline-version|An offline version of the game is accessible for existing owners.}}
+| [[iOS]], [[Android (operating system)|DROID]]
+| [[Tactical role-playing game|Tactical RPG]], [[Strategy video game|Strategy]]
+| Tourdog Studio
+| [[Level Infinite]]
+| {{dts|2025|1|24}}
+| <ref>{{cite web |url=https://www.gamerbraves.com/farewell-to-alchemy-stars-shutting-down-in-2025-with-offline-edition-incoming/ |title=Farewell to Alchemy Stars – Shutting Down in 2025 with Offline Edition Incoming |author=Bud |date=2024-12-06 |website=GamerBraves |access-date=2024-12-07 |archive-date=2025-09-03 |archive-url=https://web.archive.org/web/20250903121124/https://www.gamerbraves.com/farewell-to-alchemy-stars-shutting-down-in-2025-with-offline-edition-incoming/ |url-status=live }}</ref>
+|-
+| {{sort|Simpsons|''[[The Simpsons: Tapped Out]]''}}
+| [[iOS]], [[Android (operating system)|DROID]]
+| [[City-building game|City-building]]
+| Electronic Arts
+| [[EA Mobile]]
+| {{dts|2025|1|24}}
+| <ref>{{cite web |url=https://www.theverge.com/2024/9/26/24255307/the-simpsons-tapped-out-taps-out |title=The Simpsons: Tapped Out taps out |author=Liszewski, Andrew |date=2024-09-26 |website=GamerBraves |access-date=2024-09-26 |url-status=live }}</ref>
+|-
+| {{sort|Elder Scrolls: Legends|''[[The Elder Scrolls: Legends]]''}}
+| [[Microsoft Windows|WIN]], [[MacOS|OSX]], [[iOS]], [[Android (operating system)|DROID]]
+| [[Digital collectible card game|DCCG]]
+| Dire Wolf Digital, Sparkypants Studios
+| [[Bethesda Softworks]]
+| {{dts|2025|1|30}}
+| <ref>{{Cite news |last=Chalk |first=Andy |date=2025-01-30 |title=As Elder Scrolls: Legends shuts down, a mod delivers the perfect dedication to the rampers, aggros, mids, late gamers, invaders, ropers, comboers, and everyone else who loved it: 'Whoever you are: You are Legends' |url=https://www.pcgamer.com/games/card-games/elder-scrolls-legends-card-game-shuts-down-january-30-send-off/ |access-date=2025-01-31 |work=[[PC Gamer]] |language=en |archive-date=July 14, 2025 |archive-url=https://web.archive.org/web/20250714051152/https://www.pcgamer.com/games/card-games/elder-scrolls-legends-card-game-shuts-down-january-30-send-off/ |url-status=live }}</ref>
+|-
+| ''[[EA Sports UFC 3]]''
+| [[PS4]], [[XBO]]
+| [[Fighting game|Fighting]], [[Sports video game|Sports]]
+| [[EA Vancouver]]
+| [[EA Sports]]
+| {{dts|2025|2|17}}
+| <ref>{{Cite web |last=Bošnjak |first=Dominik |title=EA Has Shut Down Yet Another Game |url=https://gamerant.com/es-sports-ufc-3-shutdown-sunset-removed-delisted-multiplayer/ |website=Game Rant |date=February 17, 2025 |access-date=October 5, 2025}}</ref>
+|-
+| ''[[Hood: Outlaws & Legends]]''
+| [[Microsoft Windows|WIN]], [[PS4]], [[PS5]], [[XBO]], [[XSX/S]]
+| [[Action game|Action]]
+| [[Sumo Newcastle]]
+| [[Focus Home Interactive]]
+| {{dts|2025|2|18}}
+| <ref>{{cite web |last=Carter |first=Justin |title=Hood: Outlaws and Legends is shutting down in February 2025 |url=https://www.gamedeveloper.com/business/hood-outlaws-and-legends-is-shutting-down-in-february-2025 |website=[[Game Developer (website)|Game Developer]] |date=September 24, 2025 |access-date=December 15, 2025}}</ref>
+|-
+| ''[[Dungeons & Dragons: Dark Alliance]]''{{efn|name=offline-version|An offline version of the game is accessible for existing owners.}}
+| [[Microsoft Windows|WIN]], [[PS4]], [[PS5]], [[XBO]], [[XSX/S]]
+| [[Action role-playing game|Action RPG]]
+| [[Tuque Games]]
+| [[Wizards of the Coast]]
+| {{dts|2025|2|24}}
+| <ref>{{cite web |last=Dinsdale |first=Ryan |title=Dungeons & Dragons: Dark Alliance Going Offline After 3 Years |url=https://www.ign.com/articles/dungeons-dragons-dark-alliance-going-offline-after-3-years |website=[[IGN]] |date=December 17, 2024 |access-date=June 25, 2025 |archive-date=10 February 2025 |archive-url=https://web.archive.org/web/20250210094551/https://www.ign.com/articles/dungeons-dragons-dark-alliance-going-offline-after-3-years |url-status=live }}</ref>
+|-
+|''[[ArcheAge]]''
+|[[Microsoft Windows|WIN]]
+|[[MMORPG]]
+| colspan="2" |XLGames
+|{{dts|2025|3|5}}
+| <ref>{{cite web |last= Bang |first=Seungeon |date=5 December 2025 |title= '아키에이지' 12년 만에 서비스 종료한다 |url=https://www.thisisgame.com/articles/201989 |website= ThisIsGame |publisher= |access-date= 10 April 2026}}</ref>
+|-
+| ''[[NCAA Football 14]]''
+| [[PS3]], [[Xbox 360|X360]]
+| [[Sports video game|Sports]]
+| [[EA Tiburon]]
+| [[EA Sports]]
+| {{dts|2025|3|13}}
+| <ref>{{cite web |last=Becotte |first=Chase |title=NCAA Football 14 Servers Shutting Down in 2025 |url=https://www.operationsports.com/ncaa-football-14-servers-shutting-down-in-2025/ |website=Operation Sports |date=January 7, 2025 |access-date=December 15, 2025}}</ref>
+|-
+| ''[[Shroud (gamer)|Spectre Divide]]''
+| [[Microsoft Windows|WIN]], [[PS5]], [[XSX/S]]
+| [[First-person shooter|FPS]]
+| colspan="2" | [[Shroud (gamer)|Mountaintop Studios]]
+| {{dts|2025|4|17}}
+| <ref>{{#invoke:cite|web|last=Reilly|first=Luke|url=https://www.ign.com/articles/free-to-play-shooter-spectre-divide-shutting-down-weeks-after-console-launch|title=Free-to-Play Shooter Spectre Divide Shutting Down Weeks After Console Launch|work=[[IGN]]|date=March 13, 2025|access-date=June 28, 2025}}</ref>
+|-
+| ''[[Ember Sword]]''
+| [[Microsoft Windows|WIN]], [[MacOS|OSX]]
+| [[MMORPG]], [[Sandbox game|Sandbox]]
+| colspan="2" | Bright Star Studios
+| {{dts|2025|5|21}}
+| <ref>{{cite news |last1=Allsop |first1=Ken |title=After raising over $200 million in pledges, one blockchain MMORPG is suddenly shut down |url=https://www.pcgamesn.com/ember-sword/shut-down-crypto-mmorpg |access-date=August 1, 2025 |work=[[PCGamesN]] |date=May 24, 2025 |archive-date=May 26, 2025 |archive-url=https://web.archive.org/web/20250526010911/https://www.pcgamesn.com/ember-sword/shut-down-crypto-mmorpg |url-status=live }}</ref>
+|-
+|''[[MapleStory 2]]''
+|[[Microsoft Windows|WIN]]
+|[[MMORPG]]
+| colspan="2" |[[Nexon]]
+| {{dts|2025|5|29}}
+| <ref>{{cite web |last= Bang |first=Seungeon |date=20 February 2025 |title= 넥슨 '메이플스토리 2', 10년 만에 서비스 종료 |url=https://www.thisisgame.com/articles/206619 |website= ThisIsGame |publisher= |access-date= 13 April 2026}}</ref>
+|-
+| ''[[War of the Visions: Final Fantasy Brave Exvius]]'' (WW)
+| [[iOS]], [[Android (operating system)|DROID]]
+| [[Tactical role-playing game|Tactical RPG]]
+| [[Square Enix]], Gumi Inc
+| [[Square Enix]]
+| {{dts|2025|5|29}}
+| <ref>{{#invoke:cite|web |last=McEvoy |first=Sophie |title=Square Enix to shut down War of Visions: Final Fantasy Brave Exvius in May 2025 |url=https://www.gamesindustry.biz/square-enix-to-shut-down-war-of-visions-final-fantasy-brave-exvius-in-may-2025 |website=[[GamesIndustry.biz]] |date=March 28, 2025 |access-date=March 28, 2025}}</ref>
+|-
+| ''[[Dauntless (video game)|Dauntless]]''
+| [[Microsoft Windows|WIN]], [[Nintendo Switch|NS]], [[PS5]], [[XBO]], [[XSX/S]]
+| [[Action role-playing game|Action RPG]]
+| colspan="2" | [[Phoenix Labs]]
+| rowspan="2" | {{dts|2025|5|30}}
+| <ref>{{#invoke:cite|web|url=https://www.eurogamer.net/free-to-play-monster-hunter-like-dauntless-is-shutting-down-following-mass-studio-layoffs|title=Free-to-play Monster Hunter-like Dauntless is shutting down following mass studio layoffs|last=Wales|first=Matt|website=[[Eurogamer]]|date=February 24, 2025|access-date=February 24, 2025}}</ref>
+|-
+| ''[[MultiVersus]]''
+| [[Microsoft Windows|WIN]], [[PS4]], [[PS5]], [[XBO]], [[XSX/S]]
+| [[Fighting game|Fighting]]
+| [[Warner Bros. Games|Player First Games]]
+| [[Warner Bros. Games]]
+| <ref>{{#invoke:cite|web |title=MultiVersus: Update |url=https://multiversus.com/en/news/multiversus-update |website=[[MultiVersus]] |date=January 31, 2025 |archive-url=https://web.archive.org/web/20250602155720/https://multiversus.com/en/news/multiversus-update |archive-date=June 2, 2025 |access-date=March 21, 2025 |url-status=dead}}</ref>
+|-
+| ''[[XDefiant]]''{{efn|Also no longer available for download and player registration closed the same day.}}
+| [[Microsoft Windows|WIN]], [[PS5]], [[XSX/S]]
+| [[First-person shooter|FPS]]
+| [[Ubisoft|Ubisoft San Francisco]] 
+| [[Ubisoft]] 
+| {{dts|2025|6|3}}
+| <ref>{{Cite press release|url=https://www.ubisoft.com/xdefiant-our-message-to-players|title=XDefiant: Our Message to Players|work=[[Ubisoft]]|date=December 3, 2024|archive-url=https://web.archive.org/web/20250528161113/https://www.ubisoft.com/xdefiant-our-message-to-players|archive-date=May 28, 2025|access-date=December 4, 2024|url-status=dead}}</ref>
+|-
+|''Defense Derby''
+|[[iOS]], [[Android (operating system)|DROID]]
+|[[Tower defense]]
+|Rising Wings
+|[[Krafton]]
+| {{dts|2025|6|13}}
+| <ref>{{cite web |last= Kim |first=Seungju |date= 29 April 2025 |title= 크래프톤, '디펜스 더비' 서비스 종료 결정 |url=https://www.thisisgame.com/articles/210985 |website=ThisIsGame |publisher= |access-date=13 April 2026}}</ref>
+|-
+| ''[[Madden NFL 21]]''
+| [[Microsoft Windows|WIN]], [[PS4]], [[PS5]], [[XBO]], [[XSX/S]], [[Google Stadia|Stadia]]
+| [[Sports video game|Sports]]
+| [[EA Tiburon]]
+| [[EA Sports]]
+| rowspan="2" | {{dts|2025|6|30}}
+| <ref name="madden-shutdown">{{cite web |last=Brayton |first=Khris |title=EA Sports to Shut Down Madden NFL 21 & 22 Servers in 2025 |url=https://www.yardbarker.com/video_games/articles/ea_sports_to_shut_down_madden_nfl_21_22_servers_in_2025/s1_17458_42155623 |website=[[Yardbarker]] |date=May 5, 2025|access-date=December 15, 2025}}</ref>
+|-
+| ''[[Resident Evil Re:Verse]]''
+| [[Microsoft Windows|WIN]], [[PS4]], [[PS5]], [[XBO]], [[XSX/S]]
+| [[Third-person shooter|TPS]], [[Horror game|Horror]]
+| colspan="2" | [[Capcom]]
+| <ref>{{#invoke:cite|web |last=Romano |first=Sal |url=https://www.gematsu.com/2025/02/resident-evil-reverse-to-end-service-on-june-30 |title=Resident Evil Re:Verse to end service on June 30 |website=Gematsu |date=February 6, 2025 |access-date=February 6, 2025 |language=en-US}}</ref>
+|-
+| ''[[Block N Load]]''
+| [[Microsoft Windows|WIN]]
+| [[First-person shooter|FPS]], [[Sandbox game|Sandbox]]
+| [[Jagex]], Artplant
+| [[Jagex]]
+| {{dts|2025|8|1}}
+| <ref name="BlockNLoad-shutdown" />
+|-
+|''Gran Saga''
+|[[Microsoft Windows|WIN]], [[iOS]], [[Android (operating system)|DROID]]
+|[[MMORPG]]
+| colspan="2" |Npixel
+|{{dts|2025|8|28}}
+|<ref>{{Cite news |last=Kim |first=Seungjun |date=2025-05-21 |title=엔픽셀, 서비스 4년 만에 '그랑사가' 서비스 종료...신작 개발 집중 |url=https://www.thisisgame.com/articles/212350 |access-date=2026-11-15 |work=ThisIsGame}}</ref>
+|-
+| ''[[Blacklight: Retribution]]''
+| [[PS4]]
+| [[First-person shooter|FPS]]
+| [[Zombie Studios]], [[Hardsuit Labs]]
+| [[Perfect World Entertainment]]
+| {{dts|2025|8|31}}
+| <ref>{{Cite web |last=Dalton |first=Cooper |title=PS4 Console Exclusive Game is Shutting Down Forever on August 31 |url=https://gamerant.com/blacklight-retribution-shutting-down-when-august-2025/ |website=Game Rant |date=August 4, 2025 |access-date=October 6, 2025}}</ref>
+|-
+| ''[[Skyforge]]''
+| [[Microsoft Windows|WIN]]
+| [[MMORPG]]
+| [[Allods Team]], [[Obsidian Entertainment]]
+| My.com
+| {{dts|2025|9|3}}
+| <ref name="skyforge-shutdown">{{cite web |last=Bošnjak |first=Dominik |title=PS4 Game Is Shutting Down Forever on October 29 |url=https://gamerant.com/upcoming-game-shutdowns-skyforge-f2p-mmorpg-obsidian/ |website=Game Rant |date=August 2, 2025|access-date=December 14, 2025}}</ref>
+|-
+| ''[[Star Wars: Hunters]]''
+| [[Microsoft Windows|WIN]], [[Nintendo Switch|NS]], [[iOS]], [[Android (operating system)|DROID]]
+| [[Action game|Action]]
+| [[Zynga]], [[NaturalMotion]]
+| [[Zynga]]
+| {{dts|2025|10|1}}
+| <ref>{{#invoke:cite|web|url=https://www.gematsu.com/2025/03/star-wars-hunters-to-end-service-on-october-1|title=Star Wars: Hunters to end service on October 1|last=Romano|first=Sal|website=Gematsu|date=March 14, 2025|access-date=March 14, 2025}}</ref>
+|-
+| ''[[NHL 21]]''
+| [[PS4]], [[XBO]]
+| [[Sports video game|Sports]]
+| [[EA Vancouver]]
+| [[EA Sports]]
+| {{dts|2025|10|6}}
+| <ref name="EA-october-shutdown">{{Cite web |last=Fischer |first=Tyler |title=EA Shutting Down Four Games Forever in October |url=https://comicbook.com/gaming/news/ea-electronic-arts-games-delistings/ |website=[[ComicBook.com]]|date=August 1, 2025 |access-date=September 7, 2025}}</ref>
+|-
+| ''[[Need for Speed Rivals]]''
+| [[Microsoft Windows|WIN]], [[PS3]], [[PS4]], [[Xbox 360|X360]], [[XBO]] 
+| [[Racing video game|Racing]]
+| [[Ghost Games]], [[Criterion Games]]
+| [[Electronic Arts]]
+| {{dts|2025|10|7}}
+| <ref name="EA-october-shutdown" />
+|-
+| ''[[KartRider: Drift]]''
+| [[Microsoft Windows|WIN]], [[PS4]], [[XBO]], [[iOS]], [[Android (operating system)|DROID]]
+| [[Racing video game|Racing]]
+| Nitro Studio
+| [[Nexon]]
+| {{dts|2025|10|16}}
+| <ref>{{cite web |last= Han |first= Jihun |date=24 October 2025 |title=엔진 잃은 넥슨 자회사 '니트로 스튜디오', 결국 파산 |url= https://www.thisisgame.com/articles/405486 |website=ThisIsGame |publisher= |access-date=14 April 2026}}</ref>
+|-
+| ''[[Madden NFL 22]]''
+| [[Microsoft Windows|WIN]], [[PS4]], [[PS5]], [[XBO]], [[XSX/S]], [[Google Stadia|Stadia]]
+| [[Sports video game|Sports]]
+| [[EA Tiburon]]
+| [[EA Sports]]
+| {{dts|2025|10|20}}
+| <ref name="EA-october-shutdown" />
+|-
+| ''[[Skyforge]]''
+| [[Nintendo Switch|NS]], [[PS4]], [[XBO]]
+| [[MMORPG]]
+| [[Allods Team]], [[Obsidian Entertainment]]
+| My.com
+| {{dts|2025|10|29}}
+| <ref name="skyforge-shutdown" />
+|-
+| ''[[Rust (video game)|Rust]]''
+| [[PS4]], [[XBO]]
+| [[Survival game|Survival]]
+| [[Facepunch Studios]], [[Double Eleven (company)|Double Eleven]]
+| [[Facepunch Studios]]
+| rowspan="2" | {{dts|2025|10|30}}
+| <ref>{{cite web |last=Sharp |first=Jamie |title=Popular PS4 survival game will kill its platinum trophy soon |url=https://www.truetrophies.com/news/rust-ps4-shutting-down |website=TrueTrophies |date=May 9, 2025|access-date=December 15, 2025}}</ref>
+|-
+| ''[[FIFA 23]]''
+| [[Microsoft Windows|WIN]], [[Nintendo Switch|NS]], [[PS4]], [[PS5]], [[XBO]], [[XSX/S]], [[Google Stadia|Stadia]]
+| [[Sports video game|Sports]]
+| [[EA Vancouver]], <br /> [[Electronic Arts#Company structure|EA Romania]]
+| [[EA Sports]]
+| <ref name="EA-october-shutdown" />
+|-
+| ''[[Final Fantasy Brave Exvius]]'' (JP)
+| [[iOS]], [[Android (operating system)|DROID]], [[Amazon Fire]]
+| [[Role-playing video game|RPG]]
+| Alim
+| [[Square Enix]]
+| {{dts|2025|10|31}} 
+| <ref>{{cite web |last1=Stenbuck |first1=Kite |title=Final Fantasy: Brave Exvius Japanese version will shut down on October 31 |url=https://www.rpgsite.net/news/18256-final-fantasy-brave-exvius-japanese-version-will-shut-down-on-october-31 |website=RPG Site |date=August 25, 2025 |access-date=November 20, 2025}}</ref>
+|}
+
+==Video game-based film and television releases==
+{{table alignment}}
+{| class="wikitable sortable col-1center"
+|-
+! Title
+! Release / premiere date
+! Type
+! Distributor(s)
+! Franchise(s)
+! Original game publisher(s)
+! class="unsortable" | {{Refh}}
+|-
+| ''Grisaia: Phantom Trigger the Animation''
+| {{dts|2025|1|2}}
+| rowspan="4"| Anime television series
+| rowspan="4"| [[Tokyo MX]] {{small|(Japan)}}
+| {{sort|Fruit of Grisaia|''[[The Fruit of Grisaia]]''}}
+| [[Frontwing]]
+| <ref>{{#invoke:cite|web|last=Cayanan|first=Joanna|title=Grisaia: Phantom Trigger Anime's Creditless Opening Reveals January 1 TV Premiere, Opening, Ending Songs & Artists|url=https://www.animenewsnetwork.com/news/2024-12-02/grisaia-phantom-trigger-anime-creditless-opening-reveals-january-1-tv-premiere-opening-ending-songs-/.218479|website=[[Anime News Network]]|date=December 1, 2024|access-date=December 2, 2024}}</ref>
+|-
+| ''Promise of Wizard''
+| {{dts|2025|1|6}}
+| ''[[Promise of Wizard]]''
+| Coly
+| <ref>{{#invoke:cite|web|last=Tai|first=Anita|title=Mahō Tsukai no Yakusoku - Promise of Wizard Anime's New Video Unveils Opening Song, January 6 Debut|url=https://www.animenewsnetwork.com/news/2024-11-09/maho-tsukai-no-yakusoku-promise-of-wizard-anime-new-video-unveils-opening-song-january-6-debut/.217694|website=[[Anime News Network]]|date=November 9, 2024|access-date=November 14, 2024}}</ref>
+|-
+| ''Tasokare Hotel''
+| {{dts|2025|1|8}}
+| ''[[Tasokare Hotel]]''
+| SEEC
+| <ref>{{#invoke:cite|web|title=Tasokare Hotel Anime's Trailer Reveals Ending Song, January 8 TV Debut|url=https://www.animenewsnetwork.com/news/2024-12-10/tasokare-hotel-anime-trailer-reveals-ending-song-january-8-tv-debut/.218824|first=Rafael Antonio|last=Pineda|website=[[Anime News Network]]|date=December 10, 2024|access-date=January 5, 2025}}</ref>
+|-
+| ''Farmagia''
+| {{dts|2025|1|10}}
+| ''[[Farmagia]]''
+| [[Marvelous (company)|Marvelous]]
+| <ref>{{#invoke:cite|web|last=Mateo|first=Alex|title=Farmagia Anime's 1st Video Reveals Cast, Staff, Theme Songs, January 10 Debut|url=https://www.animenewsnetwork.com/news/2024-11-14/farmagia-anime-1st-promo-video-reveals-cast-staff-theme-songs-january-10-premiere/.217866|website=[[Anime News Network]]|date=November 14, 2024|access-date=November 14, 2024}}</ref>
+|-
+| ''[[Colorful Stage! The Movie: A Miku Who Can't Sing]]''
+| {{dts|2025|1|17}}
+| Anime film
+| [[Shochiku]]
+| ''[[Hatsune Miku: Colorful Stage!]]''
+| [[Sega]]
+| <ref>{{#invoke:cite|web|title=Project Sekai: Colorful Stage feat. Hatsune Miku Smartphone Game Gets Anime Film|url=https://www.animenewsnetwork.com/news/2024-07-29/project-sekai-colorful-stage-feat-hatsune-miku-smartphone-game-gets-anime-film/.213694|last=Mateo|first=Alex|website=[[Anime News Network]]|date=July 29, 2024|access-date=July 29, 2024}}</ref>
+|-
+| ''[[Devil May Cry (TV series)|Devil May Cry]]''
+| {{dts|2025|4|3}}
+| Adult animated television series
+| [[Netflix]]
+| ''[[Devil May Cry]]''
+| [[Capcom]]
+| <ref>{{#invoke:cite|web|url=https://www.eurogamer.net/devil-may-crys-animated-netflix-series-gets-april-release-date-and-a-limp-bizkit-opener|title=Devil May Cry's animated Netflix series gets April release date, Limp Bizkit opener|last=Wales|first=Matt|website=[[Eurogamer]]|date=January 30, 2025|access-date=January 30, 2025}}</ref>
+|-
+| ''[[A Minecraft Movie]]''
+| {{dts|2025|4|4}}
+| Feature film
+| [[Warner Bros. Pictures]]
+| ''[[Minecraft (franchise)|Minecraft]]''
+| [[Mojang Studios]]
+| <ref>{{#invoke:cite|web|last=Evans|first=Greg|url=https://deadline.com/2024/09/minecraft-movie-trailer-1236077567/|title='A Minecraft Movie' Teaser: Roll Up For A Magical Mystery Tour|website=[[Deadline Hollywood]]|date=September 4, 2024|access-date=September 4, 2024}}</ref>
+|-
+| ''[[Guilty Gear Strive: Dual Rulers]]''
+| {{dts|2025|4|5}}
+| rowspan="2"| Anime television series
+| rowspan="2"| Tokyo MX {{small|(Japan)}}
+| ''[[Guilty Gear Strive]]''
+| [[Arc System Works]]
+| <ref>{{#invoke:cite|web |last=Hodgkins |first=Crystalyn |url=https://www.animenewsnetwork.com/news/2025-02-14/nowlu-performs-ending-theme-for-guilty-gear-strive-dual-rulers-anime/.221216 |title=Nowlu Performs Ending Theme for Guilty Gear Strive: Dual Rulers Anime |work=[[Anime News Network]] |date=February 14, 2025 |access-date=July 23, 2025 |quote=The anime will debut in Japan on April 5 at 10:30 p.m. on Tokyo MX.}}</ref>
+|-
+| ''Summer Pockets''
+| {{dts|2025|4|7}}
+| ''[[Summer Pockets]]''
+| [[Visual Arts]]
+| <ref>{{#invoke:cite|web |last=Pineda |first=Rafael Antonio |title=Summer Pockets Anime Premieres on TV on April 7 |url=https://www.animenewsnetwork.com/daily-briefs/2025-02-27/summer-pockets-anime-premieres-on-tv-on-april-7/.221752 |website=[[Anime News Network]] |date=February 27, 2025 |access-date=May 9, 2025}}</ref>
+|-
+| ''[[Home Sweet Home Rebirth]]''
+| {{dts|2025|4|11}}
+| rowspan="2" | Feature film
+| [[Vertical (film company)|Vertical]]
+| ''[[Home Sweet Home (2017 video game)|Home Sweet Home]]''
+| [[Yggdrazil Group]]
+| <ref>{{#invoke:cite|web|last=Wiseman|first=Andreas|title=''Home Sweet Home: Rebirth'': Video Game Adaptation With Michele Morrone, William Moseley, Yaya Urassaya Sperbund & Alexander Lee Sells To North America, UK, Germany, Asia, More; First Look|url=https://deadline.com/2025/02/home-sweet-home-rebirth-michele-morrone-william-moseley-deals-1236289124/|website=[[Deadline Hollywood]]|date=February 14, 2025|access-date=February 27, 2025}}</ref><ref>{{#invoke:cite|web |last1=Squires |first1=John |title=Friday, April 11 – These 8 New Horror Movies Released This Week |url=https://bloody-disgusting.com/movie/3863893/friday-april-11-these-8-new-horror-movies-released-this-week/ |website=[[Bloody Disgusting]] |date=April 11, 2025 |access-date=May 9, 2025}}</ref>
+|-
+| ''[[Until Dawn (film)|Until Dawn]]''
+| {{dts|2025|04|25}}
+| [[Sony Pictures Releasing]]
+| ''[[Until Dawn]]''
+| [[Sony Interactive Entertainment]]
+| <ref>{{#invoke:cite|web |last=Gajewski |first=Ryan |date=October 15, 2024 |title='Until Dawn' Video Game Movie Lands 2025 Release From Sony |url=https://www.hollywoodreporter.com/movies/movie-news/until-dawn-release-sony-video-game-1236032731/|url-status=live |access-date=October 15, 2024 |website=[[The Hollywood Reporter]]}}</ref>
+|-
+| ''Kamitsubaki City Under Construction''
+| {{dts|2025|7|3}}
+| rowspan="4"| Anime television series
+| [[TBS Television (Japan)|TBS Television]] {{small|(Japan)}}
+| ''[[Kamitsubaki City Under Construction]]''
+| Kamitsubaki Studio
+| <ref>{{#invoke:cite|web |last=Cayanan |first=Joanna |title=Kamitsubaki City Under Construction TV Anime's New Video Reveals More Cast & Staff, July 3 Debut |url=https://www.animenewsnetwork.com/news/2025-03-22/kamitsubaki-city-under-construction-tv-anime-new-video-reveals-more-cast-and-staff-july-3-debut/.222691 |website=[[Anime News Network]] |date=March 22, 2025 |access-date=May 9, 2025}}</ref>
+|-
+| ''[[Arknights (TV series)|Arknights: Rise from Ember]]''
+| {{dts|2025|07|04}}
+| rowspan="2" | Tokyo MX {{small|(Japan)}}
+| ''[[Arknights]]''
+| Hypergryph <small>(China)</small><br />Yostar <small>(worldwide)</small>
+| <ref>{{#invoke:cite|web|url=https://www.animenewsnetwork.com/news/2025-04-26/arknights-rise-from-ember-tv-anime-trailer-unveils-cast-staff-theme-songs-july-4-debut/.223940|title= Arknights: Rise from Ember TV Anime's Trailer Unveils Cast, Staff, Theme Songs, July 4 Debut |last=Tai|first= Anita|work=[[Anime News Network]]|date=April 26, 2025}}</ref>
+|-
+| ''9-Nine: Ruler's Crown''
+| {{dts|2025|07|05}}
+| ''[[9-Nine]]''
+| [[Palette (company)|Palette]]
+| <ref>{{#invoke:cite|web|last=Cayanan|first=Joanna|title=Palette's 9-nine- Ruler's Crown TV Anime's 2nd Promo Video Unveils Opening Song, July 5 Debut|url=https://www.animenewsnetwork.com/news/2025-06-15/palette-9-nine-ruler-crown-tv-anime-2nd-promo-video-unveils-opening-song-july-5-debut/.225603|website=[[Anime News Network]]|date=June 15, 2025|access-date=June 15, 2025}}</ref>
+|-
+| ''Nukitashi the Animation''
+| {{dts|2025|07|19}}
+| [[AT-X (TV network)|AT-X]] {{small|(Japan)}}
+| ''[[Nukitashi]]''
+| Qruppo
+| <ref>{{#invoke:cite|web |last1=Cayanan |first1=Joanna |title=Nukitashi The Animation Reveals July 18 TV Debut With 3 Versions |url=https://www.animenewsnetwork.com/news/2025-06-22/nukitashi-the-animation-reveals-july-18-tv-debut-with-3-versions/.225884 |website=[[Anime News Network]] |access-date=June 23, 2025 |date=June 22, 2025}}</ref>
+|-
+| ''As One''
+| {{dts|2025|8|22}}
+| Anime film
+| Gaga Corporation
+| ''[[Starwing Paradox]]''
+| [[Square Enix]]
+| <ref>{{#invoke:cite|web|last=Pineda|first=Rafael Antonio|title=Starwing Paradox Prequel Anime Film 'As One' Reveals More Staff, August 22 Debut in Teaser|url=https://www.animenewsnetwork.com/news/2025-05-07/starwing-paradox-prequel-anime-film-as-one-reveals-more-staff-august-22-debut-in-teaser/.224250|website=[[Anime News Network]]|date=May 7, 2025|access-date=May 29, 2025}}</ref>
+|-
+| ''[[Exit 8 (film)|Exit 8]]''
+| {{dts|2025|8|29}}
+| Feature film
+| [[Toho]]
+| {{sort|Exit 8|''[[The Exit 8]]''}}
+| Kotake Create
+| <ref>{{#invoke:cite|web | url = https://www.eurogamer.net/cult-japanese-horror-game-the-exit-8-gets-first-film-trailer | title = Cult Japanese horror game The Exit 8 gets first film trailer | first = Ed | last = Nightengale | date = March 28, 2025 | accessdate = March 28, 2025 | work = [[Eurogamer]] }}</ref>
+|-
+| ''Gnosia''
+| {{dts|2025|10|12}}
+| Anime television series
+| Tokyo MX {{small|(Japan)}}
+| ''[[Gnosia]]''
+| Petit Depotto
+| <ref>{{#invoke:cite|web|last=Hodgkins|first=Crystalyn|title=Gnosia TV Anime's Promo Video Reveals Theme Songs, October 11 Debut|url=https://www.animenewsnetwork.com/news/2025-09-13/gnosia-tv-anime-promo-video-reveals-theme-songs-october-11-debut/.228757|website=[[Anime News Network]]|date=September 13, 2025|access-date=September 13, 2025}}</ref>
+|-
+| ''[[Splinter Cell: Deathwatch]]''
+| {{dts|2025|10|14}}
+| Adult animated television series
+| Netflix
+| ''[[Tom Clancy's Splinter Cell]]''
+| [[Ubisoft]]
+| <ref>{{#invoke:cite|web|last=Alexa|first=L'Wren|title=Netflix Announces Annecy 2025 Activities|url=https://www.awn.com/news/netflix-announces-annecy-2025-activities|website=[[Animation World Network]]|date=April 23, 2025|access-date=April 25, 2025}}</ref><ref>{{#invoke:cite|web|last=Marnell|first=Blair|title=Splinter Cell: Deathwatch Trailer Puts Sam Fisher Back In Action|url=https://www.gamespot.com/articles/splinter-cell-deathwatch-trailer-puts-sam-fisher-back-in-action/1100-6534204/|website=[[GameSpot]]|date=August 22, 2025|access-date=August 22, 2025}}</ref>
+|-
+| ''[[Monster Strike (TV series)|Monster Strike: Deadverse Reloaded]]''
+| {{dts|2025|10|21}}
+| rowspan="2"| Anime television series
+| Tokyo MX {{small|(Japan)}}
+| ''[[Monster Strike]]''
+| [[Mixi]]
+| <ref>{{#invoke:cite|web|last=Loo|first=Egan|title=Monster Strike Mobile Game's 1st TV Anime to Premiere in October|url=https://www.animenewsnetwork.com/news/2025-07-13/monster-strike-mobile-game-1st-tv-anime-to-premiere-in-october/.226595 |website=[[Anime News Network]]|date=July 13, 2025|access-date=July 13, 2025}}</ref><ref>{{#invoke:cite|web|last=Hodgkins|first=Crystalyn|title=Monster Strike: Deadverse Reloaded TV Anime Reveals October 21 Debut, Full Staff, New Visual|url=https://www.animenewsnetwork.com/news/2025-09-04/monster-strike-deadverse-reloaded-tv-anime-reveals-october-21-debut-full-staff-new-visual/.228424|website=[[Anime News Network]]|date=September 4, 2025|access-date=September 4, 2025}}</ref>
+|-
+| ''[[Disney Twisted-Wonderland#Anime adaptation|Disney Twisted-Wonderland the Animation]]''
+| {{dts|2025|10|29}}
+| [[Disney+]]
+| ''[[Disney Twisted-Wonderland]]''
+| [[Aniplex]]
+| <ref>{{#invoke:cite|web|last=Cayanan|first=Joanna|title=Disney Twisted-Wonderland Anime Reveals 1st Season's October 29 Debut|url=https://www.animenewsnetwork.com/news/2025-08-05/disney-twisted-wonderland-anime-reveals-1st-season-october-29-debut/.227370|website=[[Anime News Network]]|date=August 5, 2025|access-date=August 5, 2025}}</ref>
+|-
+| ''[[Five Nights at Freddy's 2 (film)|Five Nights at Freddy's 2]]''
+| {{dts|2025|12|5}}
+| Feature film
+| [[Universal Pictures]]
+| ''[[Five Nights at Freddy's]]''
+| [[Scott Cawthon]]
+| <ref>{{#invoke:cite|web |last=Couch |first=Aaron |date=April 10, 2024 |title='Five Nights at Freddy's' Sequel in the Works at Universal, Blumhouse |url=https://www.hollywoodreporter.com/movies/movie-news/five-nights-at-freddys-sequel-1235871387/ |access-date=May 10, 2024 |website=The Hollywood Reporter |language=en-US}}</ref><ref>{{#invoke:cite|web |last1=Grobar |first1=Matt |title=Universal Dates 'Five Nights At Freddy's 2', 'Woman In The Yard' & 'Drop'; 'The Black Phone', 'M3GAN' Sequels Pushed |url=https://deadline.com/2024/05/five-nights-at-freddys-2-sets-release-date-m3gan-sequel-pushed-1235919529/ |website=[[Deadline Hollywood]] |access-date=May 17, 2024 |date=May 16, 2024}}</ref>
+|}
+
+==Notes==
+{{reflist|group=Note}}
+{{notelist}}
+
+==References==
+<references />
+{{History of video games|chronology}}
+
+[[Category:2025 in video gaming]]
+[[Category:Video games by year]]

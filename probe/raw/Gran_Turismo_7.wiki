@@ -1,0 +1,358 @@
+{{Short description|2022 sim racing video game}}
+{{Use mdy dates|date=June 2020}}
+{{Infobox video game
+| title = Gran Turismo 7
+| image = Gran Turismo 7 cover art.jpg
+| caption = Digital cover art featuring the [[Porsche Vision Gran Turismo|2022 Porsche Vision Gran Turismo]] (top) and the [[Mazda RX-Vision|2020 Mazda RX-Vision GT3 Concept]] (bottom)
+| director = [[Kazunori Yamauchi]]<ref name="7HGQN" />
+| programmer = {{Unbulleted list|Shuichi Takano|Takahito Tejima|Riso Suzuki}}
+| composer = {{ubl|[[Masahiro Andoh]]|[[Daiki Kasho]]}}
+| developer = [[Polyphony Digital]]
+| publisher = [[Sony Interactive Entertainment]]
+| series = ''[[Gran Turismo (series)|Gran Turismo]]''
+| platforms = {{Unbulleted list|[[PlayStation 4]]|[[PlayStation 5]]}} 
+| released = March 4, 2022
+| genre = [[Sim racing]]
+| modes = [[Single-player video game|Single-player]], [[Multiplayer video game|multiplayer]]
+}}
+
+{{nihongo foot|'''''Gran Turismo 7'''''|グランツーリスモ7|Guran Tsūrisumo 7|lead=yes|group=lower-alpha}} is a 2022 [[sim racing]] video game developed by [[Polyphony Digital]] and published by [[Sony Interactive Entertainment]]. It is the eighth main installment and the thirteenth overall in the ''[[Gran Turismo (series)|Gran Turismo]]'' series, following ''[[Gran Turismo Sport]]'' (2017).<ref name=":0" /> The game was released for the [[PlayStation 4]] and [[PlayStation 5]]. ''Gran Turismo 7'' features [[Virtual reality game|virtual reality]] (VR) support with [[PlayStation VR2]] through a free in-game update.
+
+''Gran Turismo 7'' received generally positive reviews from critics, with praise for its [[Video game graphics|graphics]] and gameplay. However, player reception was more negative at the initial release, with criticism of its use of [[microtransactions]] and focus on [[Grinding (video games)|grinding]]. The game was subject to intense [[review bombing]] on [[Metacritic]], receiving the lowest Metascore for a Sony-published title.<ref>{{Cite web |last=Barker |first=Sammy |date=2022-03-19 |title=Gran Turismo 7 PS5, PS4 User Score the Lowest in PlayStation Exclusive History |url=https://www.pushsquare.com/news/2022/03/gran-turismo-7-ps5-ps4-user-score-the-lowest-in-playstation-exclusive-history |access-date=2026-06-30 |website=Push Square |language=en-GB}}</ref>
+
+On March 25, 2022, Kazunori Yamauchi issued an update via the official PlayStation Blog, apologizing for the recent controversy and outlining a compensation plan. Players who owned the game prior to the announcement could receive a gift of 1 million in-game credits (Cr.). Additionally, a major update is scheduled for early April, which will increase the number of events and overhaul the reward system to create a more balanced gameplay experience. As of 2026, the game has sold 12.7 million copies.
+
+== Gameplay ==
+''Gran Turismo 7'' features the return of the single player campaign, GT Simulation Mode.<ref name="WIvjF" /><ref name="iGHNh" /> Other returning features are the return of traditional racing tracks and vehicles, Special Events, Championships, Driving School, Tuning Parts Shop, Used Cars dealership, and GT Auto while still retaining the new GT Sport Mode, Brand Central, and Discover (now labelled Showcase) that were introduced in ''[[Gran Turismo Sport]]''.<ref name=":0" /> The player needs to progress through tasks ("Menu Books") from the GT Café to unlock features like multiplayer, and all tracks and cars.<ref name="HqUmT" /><ref name="uDHf6" />
+
+The game features the return of dynamic time and weather effects, which previously appeared in ''[[Gran Turismo 5]]'' and ''[[Gran Turismo 6]]''.<ref name="no7Mc" /> Despite the game including a single player campaign, like with ''Gran Turismo Sport'', the game requires a constant internet connection and a [[PlayStation Network]] account in order for players to be able to save their progress. The series creator [[Kazunori Yamauchi]] explains that this decision was made to prevent cheating. Arcade mode is fully playable offline.<ref name="7A82L" />
+
+For the PlayStation 5 version, the game takes advantage of the console's increased processing power, dedicated [[ray-tracing hardware]], custom [[solid-state drive]] storage, Tempest Engine, and [[DualSense]] controller to support features such as advanced [[haptic technology]] feedback, adaptive triggers, real-time [[Ray tracing (graphics)|ray tracing]] effects, [[3D spatial audio]], and reduced loading times.<ref name="KLFWl" /><ref name="9f5pV" /><ref name="5fT8l" /><ref name="GOiXF" /> The PlayStation 5 version of ''Gran Turismo 7'' also runs at [[4K resolution]] and 60 [[frames per second]] with support for [[high dynamic range]], a significant improvement to performance on original PlayStation 4 consoles which run in [[1080p]].<ref name="I2YdO" /> In addition, drivers from ''Gran Turismo''{{'}}s [[esports]] competition, the [[Gran Turismo World Series]] (previously the [[Fédération Internationale de l'Automobile|FIA]]-Certified Gran Turismo Championships utilizing ''Gran Turismo Sport''), appear as AI opponents and License Test coaches.<ref>{{cite web |title=Who are the opponent drivers in GT7? |url=https://www.overtake.gg/top-lists-galleries/top-list/gran-turismo-7-who-are-the-opponent-drivers/ |website=OverTake.gg |date=26 March 2022 |access-date=3 August 2022 |archive-date=September 30, 2022 |archive-url=https://web.archive.org/web/20220930220243/https://www.overtake.gg/top-lists-galleries/top-list/gran-turismo-7-who-are-the-opponent-drivers/ |url-status=live }}</ref>
+
+As of the current version of the game, 1.72, ''Gran Turismo 7'' features 580 cars<ref>{{Cite web | title=Gran Turismo 7 Car List | url=https://www.gran-turismo.com/us/gt7/carlist/ | access-date=2026-09-03 | website=www.gran-turismo.com}}</ref> and 42 track environments with 122 layouts.<ref>{{Cite web | title=Gran Turismo 7 Tracks List | url=https://www.gran-turismo.com/us/gt7/tracklist/ | access-date=2026-08-31 | website=www.gran-turismo.com}}</ref>
+
+== Development ==
+In a July 2019 interview with GTPlanet, a fan website dedicated to the ''Gran Turismo'' series, Yamauchi stated that the next ''Gran Turismo'' title is in active development.<ref name="GTPInterview" /> Yamauchi confirmed that there would be a focus on fine tuning the classic GT experience, and added: "I think the next title that we're going to create will be a combination of the past, present and future – a complete form of ''Gran Turismo''."<ref name="GTPInterview" />
+
+''Gran Turismo 7'' was revealed at Sony's [[PlayStation 5]] (PS5) reveal stream on June 11, 2020.<ref name="GT7" /> Like the previous installments, the game was developed by [[Polyphony Digital]] and published by [[Sony Interactive Entertainment]] for the [[PlayStation 4]] (PS4) and PlayStation 5 (PS5).<ref name=":1" /><ref name="HExq8" /> [[tri-Crescendo]] contributed to development by assisting with background models.<ref>{{Cite web |title=株式会社トライクレッシェンド 製品情報 |url=https://www.tri-crescendo.co.jp/works.html |access-date=2022-12-05 |website=株式会社トライクレッシェンド |language=ja |archive-date=December 5, 2022 |archive-url=https://web.archive.org/web/20221205101037/https://www.tri-crescendo.co.jp/works.html |url-status=live }}</ref> The game was initially scheduled for a release in 2021.<ref name="f0Cdt" /><ref name="GT7Info" /><ref name="nLNBj" /> It was later delayed to 2022 due to the [[impact of the COVID-19 pandemic on the video game industry]] affecting game development.<ref name="ReleasePeriod" /> The game was released for PS4 and PS5 consoles on March 4, 2022.<ref name="ReleaseDate" /><ref name="ReleasePeriod" />
+
+Seven-time [[Formula One]] world driver's champion [[Lewis Hamilton]] reprised his role as the Maestro of the series from ''Gran Turismo Sport''. On the day of the game's release, ''Gran Turismo 7'' was removed from sale in Russia, although Sony had not made a formal decision at the time.<ref name="QvW2z" /> On March 9, four days after its release, PlayStation announced that it would halt sales of its games, including ''Gran Turismo 7'', in Russia in response to the [[Russian invasion of Ukraine]].<ref name="fqPKR" />
+
+Polyphony Digital's [[sound design]] team experimented with over 50 microphone types to capture the best car audio. They recorded cars on [[Chassis dynamometer|hub dynamometers]] at locations in Japan, Europe, and North America. Additional recording took place with the cars driving on closed courses. Microphones were placed at the intake, engine, exhaust, and cabin of each vehicle. Tire noise on various surfaces was also captured. In-game audio playback utilizes [[ambisonics]] for realistic 3D audio.<ref>{{Cite web |last=Greer |first=Jordan |date=February 7, 2024 |title=Recording Gran Turismo 7 Car Sounds: Polyphony Digital Gives Rare Behind-the-Scenes Look |url=https://www.gtplanet.net/recording-gt7-sounds-polyphony-digital-20240207/ |website=GTPlanet |language=en-US}}</ref>
+
+On March 7, [[Columbia Records]] and [[Sony Interactive Entertainment]] released a soundtrack album titled ''Find Your Line (Official Music from Gran Turismo 7)''. The album features songs inspired by the game recorded by a lineup of artists, including [[GoldLink]], [[Bring Me the Horizon]], [[Nothing but Thieves]], [[Idris Elba]], [[Major Lazer]], [[Rosalía]], [[Lil Tjay]], and [[Jawsh 685]].<ref name=RadioTimes>{{cite magazine |last=Julians |first=Joe |date=March 3, 2022 |title=Gran Turismo 7 soundtrack: Full playlist of songs from Find Your Line |url=https://www.radiotimes.com/technology/gaming/gran-turismo-7-soundtrack-full-playlist-of-songs-from-find-your-line/ |magazine=[[Radio Times]] |access-date=May 27, 2022 |archive-date=May 27, 2022 |archive-url=https://web.archive.org/web/20220527214555/https://www.radiotimes.com/technology/gaming/gran-turismo-7-soundtrack-full-playlist-of-songs-from-find-your-line/ |url-status=live }}</ref><ref name=ColumbiaMusic>{{cite web |url=https://www.sonymusic.com/columbia/gran-turismo-7-soundtrack-release/ |title=Find Your Line (Official Music From Gran Turismo 7) Available Now via Columbia Records and Sony Interactive Entertainment |date=March 7, 2022 |website=[[Sony Music]] |access-date=May 27, 2022 |archive-date=May 28, 2022 |archive-url=https://web.archive.org/web/20220528005044/https://www.sonymusic.com/columbia/gran-turismo-7-soundtrack-release/ |url-status=live }}</ref> In June, the FIA announced it had chosen ''[[Assetto Corsa Competizione]]'' as its platform for the 2022 Motorsport Games after mutually agreeing with Polyphony to temporarily suspend their partnership until the game's platform becomes more stable.<ref>{{Cite web |date=2022-06-30 |title='Assetto Corsa' named platform for FIA Motorsports Games |url=https://racer.com/2022/06/30/assetto-corsa-named-platform-for-fia-motorsports-games/ |access-date=2022-12-07 |website=RACER |language=en-US |archive-date=December 7, 2022 |archive-url=https://web.archive.org/web/20221207190727/https://racer.com/2022/06/30/assetto-corsa-named-platform-for-fia-motorsports-games/ |url-status=live }}</ref><ref>{{Cite web |title=FIA clarifies Gran Turismo relationship and future |url=https://www.motorsport.com/gaming/news/fia-clarifies-gran-turismo-relationship-and-future/10342126/ |access-date=2022-12-07 |website=www.motorsport.com |date=July 23, 2022 |language=en |archive-date=December 7, 2022 |archive-url=https://web.archive.org/web/20221207190726/https://www.motorsport.com/gaming/news/fia-clarifies-gran-turismo-relationship-and-future/10342126/ |url-status=live }}</ref>
+
+=== Post-release ===
+Polyphony Digital supports ''Gran Turismo 7'' with patches that add new features and implement bug fixes. One of the first changes revolved around [[#Audience response|rebalancing the game's economy]]. The 1.29 update was released on February 20, 2023, which included the ''PS VR2'' upgrade, and time-limited events that will offer a glimpse of the new AI Sophy.<ref>{{Cite web |date=2023-02-20 |title=Gran Turismo 7 Update 1.29 includes PS VR2 upgrade, a race against superhuman AI, a classic GT track and 5 new cars |url=https://blog.playstation.com/2023/02/20/gran-turismo-7-update-1-29-includes-ps-vr2-upgrade-a-race-against-superhuman-ai-a-classic-gt-track-and-5-new-cars/ |access-date=2023-02-22 |website=PlayStation.Blog |language=en-US |archive-date=February 22, 2023 |archive-url=https://web.archive.org/web/20230222044433/https://blog.playstation.com/2023/02/20/gran-turismo-7-update-1-29-includes-ps-vr2-upgrade-a-race-against-superhuman-ai-a-classic-gt-track-and-5-new-cars/ |url-status=live }}</ref> The new AI would adapt to the level of the player and make use of advanced techniques like drafting.<ref>{{Cite web |date=2023-02-27 |title=AI learns to outsmart humans in video games - and real life |url=https://apnews.com/article/technology-science-sony-corp-microsoft-89a1b6359a3f4343807ab849958d10b8 |access-date=2023-02-27 |website=AP NEWS |language=en |archive-date=February 27, 2023 |archive-url=https://web.archive.org/web/20230227163736/https://apnews.com/article/technology-science-sony-corp-microsoft-89a1b6359a3f4343807ab849958d10b8 |url-status=live }}</ref>
+
+==== Spec updates ====
+On November 2, 2023, the update 1.40, advertised as Spec II, was released, which included four player local split screen mode, and ''Lake Louise'', the first snow-based circuit in the history of the game.<ref>{{Cite web |title=The Gran Turismo 7 Spec II Update: Seven New Cars, a New Track, and a Large Assortment of New Features! - GT7 Updates |url=https://www.gran-turismo.com/us/news/00_5768503.html |access-date=2026-09-03 |website=gran-turismo.com |language=en}}</ref> Since then, towards the late year, Polyphony released big updates advertised as Spec.
+
+On June 25, 2025, the Gran Turismo series reached 100 million sold units.<ref>{{Cite web |title=Gran Turismo Celebrates a Historic Milestone: 100 Million Units Sold Worldwide - General Information |url=https://www.gran-turismo.com/sg/news/00_1836979.html |access-date=2026-09-03 |website=gran-turismo.com |language=en}}</ref> In celebration, Polyphony released the update 1.65, labeled as Spec III, later in that year, on December 4. The update added [[Circuit Gilles Villeneuve]] and [[Yas Marina Circuit]] as new circuits; eight new cars, including [[Ferrari 296 GT3]], and a Power Pack, sold exclusively for the PlayStation 5 version.<ref>{{Cite web |title=The Gran Turismo 7 Spec III Update: Eight New Cars, Two New Tracks, and More! - GT7 Updates |url=https://www.gran-turismo.com/us/news/00_4185758.html |access-date=2026-09-03 |website=gran-turismo.com |language=en}}</ref> The Power Pack, priced at $29.99, includes a 5-million credit bonus and 50 new races, featuring the AI Sophy at version 3.0, including more realistic battles.<ref>{{Cite web |title=Power Pack |url=https://www.gran-turismo.com/us/products/gt7/powerpack/ |access-date=2026-09-03 |website=gran-turismo.com |language=en}}</ref>
+
+On September 3, 2026, during a PlayStation State of Play, [[Kazunori Yamauchi]] announced the Spec IV update, which would come separately as two updates: 1.72, in October, and 1.73, in December. Spec IV is confirmed to add two new circuits: [[Sportsland Sugo]], in 1.72, and Autumn Ring, in 1.73; twelve new cars, including (but not confirmed) [[Citroën 2CV]], [[Honda Stepwgn]] and [[BMW 5 Series (E60)|BMW M5]], and a family mode.<ref>{{Cite web |date=2026-09-03 |title=Gran Turismo 7 Spec IV update launching in two parts later this year |url=https://blog.playstation.com/2026/09/03/gran-turismo-7-spec-iv-update-launching-in-two-parts-later-this-year/ |access-date=2026-09-03 |website=PlayStation.Blog |language=en-US}}</ref><ref>{{Cite web |last=Pallarco |first=Francis |date=2026-09-07 |title=Gran Turismo 7 gets biggest update yet; adds 12 new cars and tracks |url=https://www.autoindustriya.com/auto-industry-news/gran-turismo-7-gets-biggest-update-yet-adds-12-new-cars-and-tracks.html |access-date=2026-09-11 |website=AutoIndustriya |language=en}}</ref> 
+
+=== Partnerships with real-life racing events ===
+''Gran Turismo 7'' continues the series' partnerships with the [[Super Formula Championship]] and the [[Federation Internationale de l'Automobile]] (FIA), the latter for the [[FIA World Endurance Championship|World Endurance Championship]], sim racing, and officially-sanctioned esports championships. The 1.32 update, released on April 27, 2023, continued the series' partnership with the [[Super Formula Championship]], adding the [[Dallara SF23]] shortly after its debut in the [[2023 Super Formula Championship]]; on launch, the game featured the [[Dallara SF19]], a vehicle that had featured previously in the previous title, ''Gran Turismo Sport''.<ref>{{Cite web|url=https://www.gran-turismo.com/us/gt7/news/00_8138205.html|title=Update Details (1.32)|website=gran-turismo.com|date=April 27, 2023|access-date=May 5, 2023|archive-date=May 4, 2023|archive-url=https://web.archive.org/web/20230504075536/https://www.gran-turismo.com/us/gt7/news/00_8138205.html|url-status=live}}</ref> Ahead of the [[2026 24 Hours of Le Mans]], and to accompany the existing [[Toyota GR010 Hybrid]], Polyphony added four [[Le Mans Hypercar|hypercar]]s and a Porsche safety car with a ''Gran Turismo'' livery.<ref>{{cite web |url=https://www.gtplanet.net/gran-turismo-7-hypercar-update-officially-confirmed-arrives-june-11-20260610/ |title=Gran Turismo 7 Hypercar Update Officially Confirmed, Arrives June 11 |date=June 10, 2026 |access-date=June 16, 2026 |last=Evans |first=Andrew |website=GTPlanet.com}}</ref>
+
+== <span class="anchor" id="My First Gran Turismo"></span> ''My First Gran Turismo'' ==
+On 6 December 2024, the [[free-to-play]] ''My First Gran Turismo''{{efn|Known as {{nihongo|'''''Gran Turismo for Beginners'''''|はじめてのグランツーリスモ|Hajimete no Guran Tsūrisumo}} in Japan}} was released for the PlayStation 4 and PlayStation 5. The game is effectively a demo version of ''Gran Turismo 7'' and features 18 cars and three tracks. The cars can be imported into the main game after unlocking them all.<ref>{{cite web |title=My First Gran Turismo |url=https://www.gran-turismo.com/us/products/myfirstgt/ |website=gran-turismo.com |publisher=Sony Interactive Entertainment |access-date=19 July 2025}}</ref> The PlayStation 5 version of the game includes support for PlayStation VR2.<ref>{{Cite web |title=My First Gran Turismo is a Free to Play Intro to the Racing Sim for All Ages, Available This Week |url=https://www.ign.com/articles/my-first-gran-turismo-is-a-free-to-play-intro-to-the-racing-sim-for-all-ages-available-this-week}}</ref>
+
+== Reception ==
+{{Video game reviews
+| MC = PS4: 82/100<ref>{{Cite web |title=Gran Turismo 7 for PlayStation 4 Reviews |url=https://www.metacritic.com/game/gran-turismo-7/critic-reviews/?platform=playstation-4 |access-date=2023-05-02 |website=Metacritic |language=en |archive-date=April 10, 2022 |archive-url=https://web.archive.org/web/20220410033617/https://www.metacritic.com/game/playstation-4/gran-turismo-7 |url-status=live }}</ref><br />PS5: 87/100<ref name="MCPS5"/>
+| OC = 92% recommend<ref>{{Cite web |title=''Gran Turismo 7'' |url=https://opencritic.com/game/12715/gran-turismo-7}}</ref>
+| Destruct = 8.5/10<ref name="Destruct"/>
+| EZA = 8.5/10<ref name="7weht"/>
+| Fam = 38/40<ref name="Famitsu"/>
+| GI = 8.75/10<ref name="GI"/>
+| GameRev = 8.5/10<ref name="EB0k0"/>
+| GSpot = 8/10<ref name="GSpot">{{Cite web|last=Goy|first=Alex|url=https://www.gamespot.com/reviews/gran-turismo-7-review-round-we-go-again/1900-6417837/|title=Gran Turismo 7 Review - Round We Go Again|website=[[GameSpot]]|date=March 7, 2022|access-date=April 20, 2022|archive-date=March 27, 2022|archive-url=https://web.archive.org/web/20220327112456/https://www.gamespot.com/reviews/gran-turismo-7-review-round-we-go-again/1900-6417837/|url-status=live}}</ref>
+| GRadar = 4.5/5<ref name="GRadar" />
+| HCG = 5/5<ref name="ldt5r"/>
+| IGN = 9/10<ref name="IGN"/>
+| PSQ = 9/10<ref name="neO5X"/>
+| SN = 9/10<ref name="lEZgD"/>
+| TG = 4/5<ref name="s4Ln1"/>
+| VB = 4.5/5<ref name="VB">{{Cite web|last=Minotti|first=Mike|url=https://gamesbeat.com/gran-turismo-7-review-a-pleasant-drive/|title=Gran Turismo 7 review — a pleasant drive|website=[[VentureBeat]]|date=March 2, 2022|access-date=April 20, 2022|archive-date=April 20, 2022|archive-url=https://web.archive.org/web/20220420235531/https://venturebeat.com/2022/03/02/gran-turismo-7-review-a-pleasant-drive/|url-status=live}}</ref>
+| VGC = 3/5<ref name="AbOSW"/>
+| VG247 = 5/5<ref name="VZrS5"/>
+| VG = 10/10<ref name="IkFTg"/>
+}}
+
+=== Critical response ===
+''Gran Turismo 7'' received "generally favorable" reviews from critics, according to [[review aggregator]] website [[Metacritic]].<ref name="MCPS5"/> Hands-on of the ''Gran Turismo 7 VR'' support on the ''PS VR2'' was overwhelmingly positive, with one editor describing it as "the best console virtual reality experience to date."<ref>{{Cite web |title=Hands-on: Why Gran Turismo 7 is a must-have PSVR2 title |url=https://www.motorsport.com/gaming/news/hands-on-why-gran-turismo-7-is-a-must-have-psvr2-title/10427283/ |access-date=2023-02-12 |website=www.motorsport.com |date=February 2, 2023 |language=en |archive-date=February 12, 2023 |archive-url=https://web.archive.org/web/20230212204237/https://www.motorsport.com/gaming/news/hands-on-why-gran-turismo-7-is-a-must-have-psvr2-title/10427283/ |url-status=live }}</ref><ref>{{Citation |title=Gran Turismo 7 VR Is Incredible | date=February 2, 2023 |url=https://www.youtube.com/watch?v=fpnvFGObiKQ |language=en |access-date=2023-02-12 |archive-date=February 14, 2023 |archive-url=https://web.archive.org/web/20230214234350/https://www.youtube.com/watch?v=fpnvFGObiKQ |url-status=live }}</ref><ref>{{Cite web |last=Greer |first=Jordan |date=2023-02-02 |title=Gran Turismo 7 in PSVR2: New Footage and Hands-On First Impressions |url=https://www.gtplanet.net/gran-turismo-7-in-psvr2-new-footage-and-hands-on-first-impressions/ |access-date=2023-02-12 |website=GTPlanet |language=en-US |archive-date=February 12, 2023 |archive-url=https://web.archive.org/web/20230212204232/https://www.gtplanet.net/gran-turismo-7-in-psvr2-new-footage-and-hands-on-first-impressions/ |url-status=live }}</ref>
+
+While disliking the monetization, ''[[Ars Technica]]'' praised the implementation of license tests, and said that "Polyphony has struck a good balance here. The threshold for achieving a bronze finish in each test is relatively easy to reach, but getting all golds might be a time-consuming and frustrating experience, depending on your skill."<ref name="MPDc6" />
+
+''[[The Verge]]'' liked the title's [[DualSense]] features, writing "it's the best showcase for the DualSense I've yet to see. The vibrations in the controller do a convincing job of simulating various surfaces, conditions, and degrees of traction... You can even feel the pressure release in anti-lock brake systems."<ref name="Vxyyc" /> ''[[Eurogamer]]'' enjoyed the GT Cafe, singling out the characters as a memorable part of it, and commented: "Of all the many twists and turns... the [[visual novel]] might well be the most surprising yet. What's perhaps more surprising is ''Gran Turismo 7'' lands it remarkably well, giving its campaign an oddball character all of its own."<ref name="r6RTI" />
+
+''[[Polygon (website)|Polygon]]'' felt the visuals were "cutting edge" but criticized how long it took to unlock cars, and stated: "The rate at which you earn credits feels slow, with many desirable cars remaining out of reach long into the game... Just keeping up with the entry requirements of events can necessitate going off-piste to grind for credits."<ref name="fhqUp" /> ''[[Destructoid]]'' liked the amount of ways that were available to tackle courses, feeling it added more variety to the game, and said: "You can do a classic reverse racing situation, as well as dabble in parts of the track... take on time trials, free play lobbies (where you can just drive around and chill), arcade mode, and events."<ref name="Destruct" />
+
+''[[Game Informer]]'' praised the feel of driving, especially the handling of terrain, "elevation changes, weather, driving surface, road bank, vehicle downforce, and countless other factors seamlessly contribute to whether you successfully carry your momentum into a turn or spin out into the grass."<ref name="GI" /> ''[[GamesRadar+]]'' enjoyed the amount of content available, calling it "an absolutely gargantuan game," but criticized the performance, noting hitches and occasional crashes.<ref name="GRadar" /> ''[[IGN]]'' felt ''Gran Turismo 7'' recreated the spirit of prior entries but felt the car selection was limited relative to competitors like ''[[Forza (series)|Forza]]'', and commented: "With a few exceptions, most manufacturers' ranges tend to top out at around 2017. If you're expecting to see quite a few high-profile cars from the last two or three years here, like the latest McLarens or any Tesla built since 2012, you may be disappointed."<ref name="IGN" />
+
+=== Audience response ===
+''Gran Turismo 7'' was the subject of [[review bomb]]ing on Metacritic two weeks after release, following changes made to the game through [[Patch (computing)|patches]].<ref name="GameSpot Review Bombing" /><ref name="zIwFA" /> It received the lowest Metacritic user rating for a game published by Sony.<ref name="OyIUW" /><ref name="KLTL9" /><ref name="PS User Score" /> Criticism focused on its aggressive use of [[microtransaction]]s and the focus on [[Grinding (video games)|grinding]] to unlock in-game currency and content. Players mentioned that updates to the game increased the time needed to grind, as well as reducing the amount of rewards gained, feeling it encouraged spending real-world money on [[microtransactions]].<ref name="GameSpot Review Bombing" /><ref name="PS User Score" /><ref name="IGN Outages" /><ref name="bkYwb" /> The pricing of items was labelled by some as being too expensive,<ref name="IGN Outages" /> as certain cars could cost as much as US$200.<ref name="G8Qry" /><ref name="lGPia" /><ref name="T7u3B" /> The game's 1.07 version update led to a [[downtime]] that lasted 30 hours as a result of [[Server (computing)|server]] maintenance; the [[always-online DRM]] requirement meant players were limited to the game's offline modes.<ref name="IGN Outages" /><ref name="A91e4" /><ref name="bZcxL" />
+
+During the first month of release, Polyphony president Kazunori Yamauchi wrote that while he wished for players to enjoy content without microtransactions, he felt it important that cars reflected the prices of their real-world counterparts to "convey their value and rarity."<ref>{{cite web |last1=Phillips |first1=Tom |title=Gran Turismo 7 fan creates credit-farming exploit |url=https://www.eurogamer.net/articles/2022-03-22-gran-turismo-7-fan-creates-credit-farming-exploit |website=Eurogamer |access-date=March 25, 2022 |date=March 22, 2022 |archive-date=March 24, 2022 |archive-url=https://web.archive.org/web/20220324032352/https://www.eurogamer.net/articles/2022-03-22-gran-turismo-7-fan-creates-credit-farming-exploit |url-status=live }}</ref> His statement drew some criticism.<ref name="OyIUW" /><ref name="PS User Score" /> Several days later, Yamauchi apologized for the outage and the changes made to the in-game economy, and announced Polyphony would implement a series of updates from April 2022 to make progression fairer. As compensation, all players who had bought the game before March 25 would receive one million credits—the equivalent of US$10—of in-game currency, available until the following month.<ref>{{cite web |last1=Robinson |first1=Martin |title=Gran Turismo 7 players get a million free credits and ability to sell cars as Sony addresses troubled launch |url=https://www.eurogamer.net/articles/2022-03-25-gran-turismo-7-players-get-a-million-free-credits-and-will-be-allowed-to-sell-cars-as-sony-addresses-troubled-launch |website=Eurogamer |access-date=March 25, 2022 |date=March 25, 2022 |archive-date=March 31, 2022 |archive-url=https://web.archive.org/web/20220331042008/https://www.eurogamer.net/articles/2022-03-25-gran-turismo-7-players-get-a-million-free-credits-and-will-be-allowed-to-sell-cars-as-sony-addresses-troubled-launch |url-status=live }}</ref><ref>{{cite web |last1=Dinsdale |first1=Ryan |title=Gran Turismo 7: Devs Apologize for Shaky Launch, Promise 'Considerable' Patch, and Give Away 1 Million Credits |url=https://www.ign.com/articles/gran-turismo-7-apologize-shaky-launch-promise-patch-free-credits |website=IGN |access-date=March 25, 2022 |date=March 25, 2022 |archive-date=March 28, 2022 |archive-url=https://web.archive.org/web/20220328051257/https://www.ign.com/articles/gran-turismo-7-apologize-shaky-launch-promise-patch-free-credits |url-status=live }}</ref><ref>{{cite web |last1=Welsh |first1=Oli |title=Gran Turismo 7 players awarded 1M free credits after backlash over downtime and grind |url=https://www.polygon.com/22995971/gran-turismo-7-ps5-updates-free-credits-offline-grind-economy |website=Polygon |access-date=March 25, 2022 |date=March 25, 2022 |archive-date=March 25, 2022 |archive-url=https://web.archive.org/web/20220325195211/https://www.polygon.com/22995971/gran-turismo-7-ps5-updates-free-credits-offline-grind-economy |url-status=live }}</ref>
+
+=== Sales ===
+In Japan, it launched with 139,964 physical units sold in its first week, making it the best-selling game of the week.<ref>{{Cite web |date=2022-03-10 |title=Famitsu Sales: 2/28/22 – 3/6/22 [Update] |url=https://www.gematsu.com/2022/03/famitsu-sales-2-28-22-3-6-22 |url-status=live |access-date=2022-04-28 |website=Gematsu |language=en-US |archive-date=May 4, 2022 |archive-url=https://web.archive.org/web/20220504230750/https://www.gematsu.com/2022/03/famitsu-sales-2-28-22-3-6-22 }}</ref> It sold over 190,000 physical units in Japan during its launch month, making it the second best-selling game of the month in the country (below ''[[Kirby and the Forgotten Land]]'').<ref>{{Cite web |date=13 April 2022 |title=Kirby and the Forgotten Land puts Nintendo back on top |url=https://www.gamesindustry.biz/articles/2022-04-13-kirby-and-the-forgotten-land-puts-nintendo-back-on-top-japan-boxed-monthly-charts |url-status=live |access-date=2022-04-28 |website=[[GamesIndustry.biz]] |archive-date=April 28, 2022 |archive-url=https://web.archive.org/web/20220428202759/https://www.gamesindustry.biz/articles/2022-04-13-kirby-and-the-forgotten-land-puts-nintendo-back-on-top-japan-boxed-monthly-charts }}</ref> By March 26, 2023, 300,682 units of the game had been sold in Japan.<ref>{{cite web |url=https://www.famitsu.com/news/202305/31303939.html |title=23年度はPS5の売上がゲーム市場活性化のカギ、Switchの旧作ソフトが売れ続ける理由は? "2023年春季ゲーム産業セミナー"リポート |trans-title=23年度はPS5の売上がゲーム市場活性化のカギ、Switchの旧作ソフトが売れ続ける理由は? "2023年春季ゲーム産業セミナー"リポート |language=Japanese |date=31 May 2023 |access-date=3 June 2023}}</ref>
+
+In the United States, it set a franchise record with the highest-grossing launch month sales for a ''Gran Turismo'' title, despite ranking number two in its debut month (second only to ''[[Elden Ring]]'').<ref>{{Cite web |last=Piscatella |first=Mat |date=April 25, 2022 |title=US NPD PREMIUM GAMES - Gran Turismo 7 debuted as the #2 best-selling game of March 2022, while also ranking 2nd on PlayStation platforms |url=https://twitter.com/MatPiscatella/status/1518583739554557952 |url-status=live |access-date=2022-04-28 |website=[[Twitter]] |publisher=[[The NPD Group]] |archive-date=April 28, 2022 |archive-url=https://web.archive.org/web/20220428201530/https://twitter.com/MatPiscatella/status/1518583739554557952 }}</ref> It became the 13th best-selling game of 2022 in the US.<ref>{{cite web|url=https://www.gamespot.com/articles/top-10-best-selling-games-of-2022-in-the-us/1100-6510556/|title=Top 10 Best-Selling Games Of 2022 In The US|first=Eddie|last=Makuch|work=[[GameSpot]]|date=13 January 2013|access-date=7 April 2024|archive-date=30 March 2023|archive-url=https://web.archive.org/web/20230330020512/https://www.gamespot.com/articles/top-10-best-selling-games-of-2022-in-the-us/1100-6510556/|url-status=live}}</ref>
+
+In the United Kingdom, ''Gran Turismo 7'' was the best-selling game in its first week of release,<ref name="altFr" /> and remained number one the following week.<ref>{{Cite web |date=20 March 2022 |title=Gran Turismo 7 retains first place as classic Switch games surge |url=https://www.gamesindustry.biz/articles/2022-03-20-gran-turismo-7-retains-first-place-as-classic-switch-games-surge-uk-boxed-charts |url-status=live |access-date=2022-04-28 |website=[[GamesIndustry.biz]] |archive-date=April 28, 2022 |archive-url=https://web.archive.org/web/20220428211427/https://www.gamesindustry.biz/articles/2022-03-20-gran-turismo-7-retains-first-place-as-classic-switch-games-surge-uk-boxed-charts }}</ref> It reached number 1 in Switzerland.<ref>{{Cite web |url=https://gamecharts.ch/games_system.asp?system=Total&week=202209&year=2022 |title=Games Charts - gamecharts.ch |access-date=January 15, 2023 |archive-date=January 15, 2023 |archive-url=https://web.archive.org/web/20230115134748/https://gamecharts.ch/games_system.asp?system=Total&week=202209&year=2022 |url-status=live }}</ref> In Germany, over 200,000 units of the game had been sold by the end of March 2022.<ref>{{cite web |url=https://www.game.de/vom-nuerburgring-bis-nach-san-andreas-die-game-sales-awards-im-maerz/ |title=Vom Nürburgring bis nach San Andreas: Die game Sales Awards im März |language=German |date=14 April 2022 |access-date=14 April 2022 |archive-date=April 14, 2022 |archive-url=https://web.archive.org/web/20220414115658/https://www.game.de/vom-nuerburgring-bis-nach-san-andreas-die-game-sales-awards-im-maerz/ |url-status=live }}</ref> By the end of January 2023, over 400,000 units of the game had been sold in Germany.<ref>{{cite web |url=https://www.game.de/marktdaten/game-sales-awards-januar-2023/ |title=game Sales Awards Januar 2023 |language=German |date=18 February 2023 |access-date=19 February 2023 |archive-date=19 February 2023 |archive-url=https://web.archive.org/web/20230219020000/https://www.game.de/marktdaten/game-sales-awards-januar-2023/ |url-status=live}}</ref>
+
+=== Awards ===
+{| class="wikitable sortable"
+!Year
+!Award
+!Category
+!Recipient(s) and nominees
+!Result
+!{{Refh}}
+|-
+| rowspan="13" |2022
+| rowspan="3" |[[Golden Joystick Awards]]
+|Ultimate Game of the Year
+|''Gran Turismo 7''
+|{{Nominated}}
+! rowspan="3" |<ref>{{Cite web |date=2024-09-04 |title=Golden Joystick Awards Coverage {{!}} GamesRadar+ |url=https://www.gamesradar.com/golden-joystick-awards/ |access-date=2025-01-28 |website=gamesradar |language=en}}</ref>
+|-
+|Best Audio
+|''Gran Turismo 7''
+|{{Nominated}}
+|-
+|PlayStation Game of the Year
+|''Gran Turismo 7''
+|{{Nominated}}
+|-
+|[[Hollywood Music in Media Awards|Hollywood Music in Media Awards (HMMA)]]
+|Best Original Song
+|''Vroom''|''Vroom''
+|{{Nominated}}
+!<ref>{{Cite web |title=2022 HMMA Nominations and Winners |url=https://www.hmmawards.com/2022-hmma-nominations-and-winners/ |access-date=2025-01-28 |website=Hollywood Music In Media Awards |language=en-US |archive-date=August 13, 2025 |archive-url=https://web.archive.org/web/20250813103647/https://www.hmmawards.com/2022-hmma-nominations-and-winners/ |url-status=dead }}</ref>
+|-
+|''[[IGN Nordic]]''
+|Best Racing Game
+|''Gran Turismo 7''
+|{{Won}}
+!<ref>{{Cite web |date=2022-12-07 |title=The Best Racing Game of 2022 |url=https://nordic.ign.com/f1-22/62154/feature/the-best-racing-game-of-2022-nominees |access-date=2025-02-01 |website=IGN Nordic |language=en-se}}</ref>
+|-
+| rowspan="2" |[[The Game Awards 2022]]
+|Best Sports/Racing Game
+|''Gran Turismo 7''
+|{{Won}}
+! rowspan="2" |<ref>{{Cite web |date=2022-12-09 |title=The Game Awards 2022 Winners: The Full List - IGN |url=https://www.ign.com/articles/the-game-awards-2022-winners |access-date=2025-01-28 |archive-url=https://web.archive.org/web/20221209041855/https://www.ign.com/articles/the-game-awards-2022-winners |archive-date=December 9, 2022 }}</ref>
+|-
+|Best Audio Design
+|''Gran Turismo 7''| ''Gran Turismo 7''
+|{{Nominated}}
+|-
+|[[IGN Awards|''IGN'' Awards]]
+|Best Racing Game
+|''Gran Turismo 7''
+|{{Won}}
+!<ref>{{Cite web |author=I. G. N. Staff |date=2022-12-07 |title=The Best Racing Game of 2022 |url=https://www.ign.com/articles/best-racing-game-2022 |access-date=2025-01-28 |website=IGN |language=en}}</ref>
+|-
+|''GM GOTY'' Awards
+|Best Racing Game
+|''Gran Turismo 7''
+|{{Nominated}}
+!<ref>{{Cite web |last=Ashraf |first=Amirul |date=2022-12-28 |title=GM GOTY Awards 2022 - Best Racing Game |url=https://gamermatters.com/gm-goty-awards-2022-best-racing-game/ |access-date=2025-02-01 |website=Gamer Matters |language=en-US}}</ref>
+|-
+|''PS Blog'' Game of the Year
+|Best Sports Game
+|''Gran Turismo 7''
+|{{Won}}
+!<ref>{{Cite web |last=Evans |first=Andrew |date=2022-12-20 |title=Gran Turismo 7 Wins PlayStation Blog's Best Sports Game for 2022 in Public Poll |url=https://www.gtplanet.net/gt7-wins-psblog-best-sports-game-20221220/ |access-date=2025-02-01 |website=GTPlanet |language=en-US}}</ref>
+|-
+|''Traxion.GG'' Awards
+|Best Racing Game
+|''Gran Turismo 7''
+|{{Won}}
+!<ref>{{Cite web |last=Harrison-Lord |first=Thomas |date=2022-12-24 |title=Gran Turismo 7 is 2022's best racing game, Traxion.GG readers decide |url=https://traxion.gg/gran-turismo-7-is-2022s-best-racing-game-traxion-gg-readers-decide/ |access-date=2025-02-01 |website=Traxion.GG |language=en-US}}</ref>
+|-
+| rowspan="2" |''PSU''{{'}}s Game Of The Year Awards
+|Best Racing Game
+|''Gran Turismo 7''
+|{{Runner-up}}
+! rowspan="2" |<ref>{{Cite web |last=Carcasole |first=David |date=2022-12-23 |title=PSU's Game Of The Year 2022 Awards |url=https://www.psu.com/news/psus-game-of-the-year-2022-awards/ |access-date=2025-02-01 |website=PlayStation Universe |language=en-US}}</ref>
+|-
+|Best Sound Design
+|''Gran Turismo 7''
+|{{Runner-up}}
+|-
+| rowspan="8" |2023
+|''Gameranx''
+|Best Racing Game
+|''Gran Turismo 7''
+|{{Won}}
+!<ref>{{Cite web |last=Patrick |first=Dennis |date=2023-01-05 |title=15 BEST Racing Games of 2022 |url=https://gameranx.com/features/id/284398/article/14-new-racing-games-of-2022/ |access-date=2025-02-01 |website=Gameranx |language=en-US}}</ref>
+|-
+| rowspan="2" |Operation Sports 2022 Awards
+|Best Racing Game
+|''Gran Turismo 7''
+|{{Nominated}}
+! rowspan="2" |<ref>{{Cite web |last=Kollars |first=Robert |date=2023-01-09 |title=Operation Sports 2022 Awards: Best Racing Game Goes to F1 22 |url=https://www.operationsports.com/operation-sports-2022-awards-best-racing-game-goes-to-f1-22/ |access-date=2025-02-01 |website=Operation Sports |language=en-US}}</ref>
+|-
+|Best Racing Game (community vote)
+|''Gran Turismo 7''
+|{{Won}}
+|-
+|[[Game Audio Network Guild Awards]]
+|Audio of the Year
+|''Gran Turismo 7''
+|{{Nominated}}
+!<ref>{{Cite web |last=MacCary |first=Julia |date=2023-02-09 |title='Call of Duty: Modern Warfare II' and 'God of War' Among Game Audio Network Guild Nominees (EXCLUSIVE) |url=https://variety.com/2023/artisans/news/game-audio-network-guild-2023-award-nominations-1235516173/ |access-date=2025-01-28 |website=Variety |language=en-US}}</ref>
+|-
+|[[NAVGTR Awards]]
+|Outstanding Song Collection
+|''Gran Turismo 7''|''Gran Turismo 7''
+|{{Nominated}}
+!<ref>{{Cite web |title=Nominees 2022 |url=https://navgtr.org/nominees-2022/ |access-date=2025-01-28 |website=NAVGTR |language=en-US}}</ref>
+|-
+|[[Guild of Music Supervisors Awards]]
+|Best Music Supervision for a Videogame (Synch)
+|''Gran Turismo 7''|''Gran Turismo 7''
+|{{Nominated}}
+!<ref>{{Cite web |last=Verhoeven |first=Beatrice |date=2023-03-06 |title='Elvis,' 'Stranger Things' Win at 13th Annual Guild of Music Supervisors Awards |url=https://www.hollywoodreporter.com/movies/movie-news/guild-of-music-supervisors-awards-2023-winners-1235341234/ |access-date=2025-01-28 |website=The Hollywood Reporter |language=en-US}}</ref>
+|-
+|[[26th Annual D.I.C.E. Awards]]
+|[[D.I.C.E. Award for Racing Game of the Year|Racing Game of the Year]]
+|''Gran Turismo 7''
+|{{Won}}
+!<ref>{{Cite web |date=2023-02-24 |title=DICE Awards 2023 Winners: The Full List - IGN |url=https://www.ign.com/articles/dice-awards-2023-winners-the-full-list |access-date=2025-01-28 |archive-url=https://web.archive.org/web/20230224140851/https://www.ign.com/articles/dice-awards-2023-winners-the-full-list |archive-date=February 24, 2023 }}</ref>
+|-
+|[[The Game Awards 2023]]
+|Best VR/AR Game
+|''Gran Turismo 7''
+|{{Nominated}}
+!<ref>{{Cite web |date=2024-01-05 |title=The Game Awards 2023 Winners: The Full List - IGN |url=https://www.ign.com/articles/the-game-awards-2023-winners-the-full-list |access-date=2025-01-28 |archive-url=https://web.archive.org/web/20240105204045/https://www.ign.com/articles/the-game-awards-2023-winners-the-full-list |archive-date=January 5, 2024 }}</ref>
+|-
+|2024
+|PlayStation Music Awards
+|Creative Sound Award
+|''Gran Turismo 7''
+|{{won}}
+!<ref>{{Cite web |last=Alex |date=2024-12-13 |title=Persona 3 Reload Wins First Place in the PlayStation Music Awards 2024 Spotify Streaming Category |url=https://personacentral.com/ps-music-2024/ |access-date=2025-01-28 |website=Persona Central |language=en-US}}</ref>
+|-
+|2025
+|Algeria Game Awards
+|Best Sport/Racing Game
+|''My First Gran Turismo''
+|{{Nominated}}
+!<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=MrClVdVQrms |title=Algeria Game Awards 2024 حفل جوائز الالعاب الجزائري |date=2025-01-24 |last=Just Play it |access-date=2025-01-28 |via=YouTube}}</ref>
+|}
+
+==Notes==
+{{notelist}}
+
+== References ==
+{{Duplicated citations|reason=DuplicateReferences script detected:
+* https://www.pushsquare.com/news/2022/03/gran-turismo-7-ps5-ps4-user-score-the-lowest-in-playstation-exclusive-history (refs: 3, 77)
+|date=October 2026}}
+
+<references>
+<ref name=":0">{{Cite web|last=Peters|first=Jay|date=2020-06-11|title=Gran Turismo 7 announced for PlayStation 5|url=https://www.theverge.com/2020/6/11/21275346/gran-turismo-7-ps5-sony-playstation-5-polyphony-digital|access-date=2020-06-11|website=The Verge|language=en|archive-date=June 11, 2020|archive-url=https://web.archive.org/web/20200611215435/https://www.theverge.com/2020/6/11/21275346/gran-turismo-7-ps5-sony-playstation-5-polyphony-digital|url-status=live}}</ref>
+<ref name="GTPInterview">{{cite web|url=https://www.gtplanet.net/next-gran-turismo-will-be-a-combination-of-past-present-and-future/|title=Next Gran Turismo Will be a 'Combination of Past, Present, and Future'|last=Evans|first=Andrew|work=GTPlanet|date=July 2, 2019|access-date=July 30, 2020|archive-date=August 6, 2020|archive-url=https://web.archive.org/web/20200806104422/https://www.gtplanet.net/next-gran-turismo-will-be-a-combination-of-past-present-and-future/|url-status=live}}</ref>
+<ref name="GT7">{{Cite web|title='Gran Turismo 7' is coming to PlayStation 5, someday|url=https://www.engadget.com/gran-turismo-7-203958236.html|access-date=2020-06-11|website=Engadget|date=June 11, 2020 |language=en|archive-date=June 11, 2020|archive-url=https://web.archive.org/web/20200611212544/https://www.engadget.com/gran-turismo-7-203958236.html|url-status=live}}</ref>
+<ref name=":1">{{Cite web|date=2021-06-02|title=Hermen Hulst Q&A: What's Next for PlayStation Studios|url=https://blog.playstation.com/2021/06/02/hermen-hulst-qa-whats-next-for-playstation-studios/|access-date=2021-06-02|website=PlayStation.Blog|language=en-US|archive-date=June 3, 2021|archive-url=https://web.archive.org/web/20210603203837/https://blog.playstation.com/2021/06/02/hermen-hulst-qa-whats-next-for-playstation-studios/|url-status=live}}</ref>
+<ref name="GT7Info">{{cite web|url=https://www.ign.com/articles/ps5-gran-turismo-7|title=Gran Turismo 7 Announced for PS5|last=Dornbush|first=Jonathon|work=IGN|date=June 12, 2020|access-date=June 23, 2020|archive-date=June 14, 2020|archive-url=https://web.archive.org/web/20200614082353/https://www.ign.com/articles/ps5-gran-turismo-7|url-status=live}}</ref>
+<ref name="ReleasePeriod">{{cite web|url=https://www.ign.com/articles/gran-turismo-7-delayed-into-2022|title=Gran Turismo 7 Delayed Into 2022|last=Dornbush|first=Jonathan|work=IGN|date=February 23, 2021|access-date=February 23, 2021|archive-date=February 23, 2021|archive-url=https://web.archive.org/web/20210223143012/https://www.ign.com/articles/gran-turismo-7-delayed-into-2022|url-status=live}}</ref>
+<ref name="ReleaseDate">{{cite web|url=https://www.gtplanet.net/gran-turismo-7-launch-20220304-20210909/|title=Gran Turismo 7 Release Date is March 4 2022|last=Evans|first=Andrew|work=GTPlanet|date=September 10, 2021|access-date=September 10, 2021|archive-date=April 21, 2022|archive-url=https://web.archive.org/web/20220421135910/https://www.gtplanet.net/gran-turismo-7-launch-20220304-20210909/|url-status=live}}</ref>
+<ref name="MCPS5">{{cite web |url=https://www.metacritic.com/game/gran-turismo-7/critic-reviews/?platform=playstation-5 |title=Gran Turismo 7 for PlayStation 5 Reviews |publisher=[[Metacritic]] |access-date=March 3, 2022 |archive-date=March 2, 2022 |archive-url=https://web.archive.org/web/20220302124609/https://www.metacritic.com/game/playstation-5/gran-turismo-7 |url-status=live }}</ref>
+<ref name="Destruct">{{Cite web|last=Carter|first=Chris|date=March 2, 2022|url=https://www.destructoid.com/reviews/review-gran-turismo-7/|title=Review: Gran Turismo 7|website=[[Destructoid]]|access-date=March 2, 2022|archive-date=March 14, 2022|archive-url=https://web.archive.org/web/20220314203406/https://www.destructoid.com/reviews/review-gran-turismo-7/|url-status=live}}</ref>
+<ref name="GI">{{Cite magazine|last=Shea|first=Brian|date=March 9, 2022|url=https://www.gameinformer.com/review/gran-turismo-7/earning-its-place-on-the-podium|title=Gran Turismo 7 Review|magazine=[[Game Informer]]|publisher=[[GameStop|GameStop Corp.]]|access-date=April 20, 2022|archive-date=March 17, 2022|url-status=live|archive-url=https://web.archive.org/web/20220317022524/https://www.gameinformer.com/review/gran-turismo-7/earning-its-place-on-the-podium}}</ref>
+<ref name="GRadar">{{Cite web|last=Towell|first=Justin|date=March 2, 2022|url=https://www.gamesradar.com/gran-turismo-7-review/|title=Gran Turismo 7 review: "A simply stunning driving game"|website=[[GamesRadar+]]|access-date=April 20, 2022|archive-date=March 17, 2022|archive-url=https://web.archive.org/web/20220317144248/https://www.gamesradar.com/gran-turismo-7-review/|url-status=live}}</ref>
+<ref name="IGN">{{Cite web|last=Reilly|first=Luke|date=March 2, 2022|url=https://www.ign.com/articles/gran-turismo-7-review|title=Gran Turismo 7 Review|website=[[IGN]]|access-date=March 2, 2022|archive-date=March 17, 2022|archive-url=https://web.archive.org/web/20220317174904/https://www.ign.com/articles/gran-turismo-7-review|url-status=live}}</ref>
+<ref name="GameSpot Review Bombing">{{cite web |last1=Williams |first1=Hayley |title=Gran Turismo 7 Continues To Be Review Bombed On Metacritic |url=https://www.gamespot.com/articles/gran-turismo-7-continues-to-be-review-bombed-on-metacritic/1100-6501763 |website=GameSpot |access-date=March 23, 2022 |date=March 23, 2022 |archive-date=March 22, 2022 |archive-url=https://web.archive.org/web/20220322105835/https://www.gamespot.com/articles/gran-turismo-7-continues-to-be-review-bombed-on-metacritic/1100-6501763/ |url-status=live }}</ref>
+<ref name="PS User Score">{{cite web |last1=Barker |first1=Sammy |title=Gran Turismo 7 PS5, PS4 User Score the Lowest in PlayStation Exclusive History |url=https://www.pushsquare.com/news/2022/03/gran-turismo-7-ps5-ps4-user-score-the-lowest-in-playstation-exclusive-history |website=Push Square |access-date=March 23, 2022 |date=March 20, 2022 |archive-date=March 21, 2022 |archive-url=https://web.archive.org/web/20220321052100/https://www.pushsquare.com/news/2022/03/gran-turismo-7-ps5-ps4-user-score-the-lowest-in-playstation-exclusive-history |url-status=live }}</ref>
+<ref name="IGN Outages">{{cite web |last1=Reilly |first1=Luke |title=Gran Turismo 7 Finally Playable Again After More Than a Day of Server Outages |url=https://www.ign.com/articles/gran-turismo-7-unplayable-for-almost-a-day-as-server-outage-continues |website=IGN |access-date=March 23, 2022 |date=March 18, 2022 |archive-date=March 18, 2022 |archive-url=https://web.archive.org/web/20220318193150/https://www.ign.com/articles/gran-turismo-7-unplayable-for-almost-a-day-as-server-outage-continues |url-status=live }}</ref>
+<ref name="7HGQN">{{cite web|url=https://www.gamesradar.com/au/gran-turismo-7-guide/|title=Gran Turismo 7: Release date, 8K demo, PSVR 2.0 support and everything else we know|last=Towell|first=Justin|work=GamesRadar|date=June 12, 2020|access-date=July 23, 2020|archive-date=July 23, 2020|archive-url=https://web.archive.org/web/20200723232926/https://www.gamesradar.com/au/gran-turismo-7-guide/|url-status=live}}</ref>
+<ref name="WIvjF">{{cite web |url=https://www.ginx.tv/en/gran-turismo/gran-turismo-7-gt-simulation-mode |title=How Gran Turismo 7's GT Simulation Mode works |last=Wolff |first=Kevin |website=ginx.tv |date=2022-03-04 |access-date=March 6, 2022 |archive-date=March 7, 2022 |archive-url=https://web.archive.org/web/20220307112350/https://www.ginx.tv/en/gran-turismo/gran-turismo-7-gt-simulation-mode |url-status=live }}</ref>
+<ref name="iGHNh">{{cite web|url=https://www.eurogamer.net/articles/ps5-exclusive-first-party-confirmed-games-6300|title=PS5 games list: All confirmed launch, exclusive and first-party PS5 games explained|last1=Lynn|first1=Lottie|last2=Reynolds|first2=Matthew|work=Eurogamer|date=August 26, 2020|access-date=August 26, 2020|archive-date=August 20, 2020|archive-url=https://web.archive.org/web/20200820004902/https://www.eurogamer.net/articles/ps5-exclusive-first-party-confirmed-games-6300|url-status=live}}</ref>
+<ref name="HqUmT">{{cite web |url=https://www.gtplanet.net/gt7-how-to-unlock-everything-20220305/ |title=How to Unlock Everything in Gran Turismo 7 |last=Evans |first=Andrew |website=gtplanet.net |date=2022-03-05 |access-date=March 6, 2022 |archive-date=March 8, 2022 |archive-url=https://web.archive.org/web/20220308091121/https://www.gtplanet.net/gt7-how-to-unlock-everything-20220305/ |url-status=live }}</ref>
+<ref name="uDHf6">{{cite web |url=https://traxion.gg/how-to-open-lobbies-and-split-screen-multiplayer-in-gran-turismo-7/ |title=How to access lobbies, Sport Mode and split-screen multiplayer in Gran Turismo 7 |last=Harrison-Lord |first=Thomas |website=traxion.gg |date=2022-03-04 |access-date=March 6, 2022 |archive-date=March 6, 2022 |archive-url=https://web.archive.org/web/20220306180357/https://traxion.gg/how-to-open-lobbies-and-split-screen-multiplayer-in-gran-turismo-7/ |url-status=live }}</ref>
+<ref name="no7Mc">{{cite web|url=https://www.gtplanet.net/gran-turismo-7-features-20210909/|title=Gran Turismo 7's New Features Detailed: Used Cars, Body Upgrades, Improved Livery Editor, Dynamic Weather & Time|last=Evans|first=Andrew|work=GTPlanet|date=September 9, 2021|access-date=September 10, 2021|archive-date=April 13, 2022|archive-url=https://web.archive.org/web/20220413234521/https://www.gtplanet.net/gran-turismo-7-features-20210909/|url-status=live}}</ref>
+<ref name="7A82L">{{Cite web|last=Square|first=Push|date=2022-02-02|title=Gran Turismo 7 Will Require an Online Connection on PS5, PS4 to Prevent Cheating|url=https://www.pushsquare.com/news/2022/02/gran-turismo-7-will-require-an-online-connection-on-ps5-ps4-to-prevent-cheating|access-date=2022-02-04|website=Push Square|language=en-GB|archive-date=March 3, 2022|archive-url=https://web.archive.org/web/20220303101234/https://www.pushsquare.com/news/2022/02/gran-turismo-7-will-require-an-online-connection-on-ps5-ps4-to-prevent-cheating|url-status=live}}</ref>
+<ref name="KLFWl">{{cite web|url=https://www.eurogamer.net/articles/digitalfoundry-2020-playstation-5-ray-tracing-software-analysis|title=PlayStation 5: what to expect from next-gen console ray tracing|last=Battaglia|first=Alex|work=Eurogamer|date=June 17, 2020|access-date=June 18, 2020|archive-date=June 17, 2020|archive-url=https://web.archive.org/web/20200617215206/https://www.eurogamer.net/articles/digitalfoundry-2020-playstation-5-ray-tracing-software-analysis|url-status=live}}</ref>
+<ref name="9f5pV">{{cite web|url=https://screenrant.com/gran-turismo-7-ps5-haptic-feedback-graphics/|title=Gran Turismo 7 PS5 Experience Will Be Closer To Driving A Real Car Than Ever|last=Arguello|first=Toby|work=Screerant|date=June 16, 2020|access-date=July 26, 2020|archive-date=July 1, 2020|archive-url=https://web.archive.org/web/20200701183734/https://screenrant.com/gran-turismo-7-ps5-haptic-feedback-graphics/|url-status=live}}</ref>
+<ref name="5fT8l">{{cite web|url=https://www.gtplanet.net/gt7-dualsense-feel-abs-20200821/|title=Gran Turismo 7 Players Will Be Able to Feel Anti-Lock Brakes With the DualSense Controller|last=Evans|first=Andrew|work=GTPlanet|date=August 21, 2020|access-date=August 26, 2020|archive-date=August 28, 2020|archive-url=https://web.archive.org/web/20200828214655/https://www.gtplanet.net/gt7-dualsense-feel-abs-20200821/|url-status=live}}</ref>
+<ref name="GOiXF">{{cite web|url=https://www.playstationlifestyle.net/2020/08/20/developers-ps5-dualsense-controller/|title=Developers Detail Unique Ways They Are Using the PS5 DualSense Controller's Adaptive Triggers and Haptic Feedback|last=Wood|first=Chandler|work=Playstation Lifestyle|date=August 20, 2020|access-date=August 26, 2020|archive-date=October 30, 2020|archive-url=https://web.archive.org/web/20201030180033/https://www.playstationlifestyle.net/2020/08/20/developers-ps5-dualsense-controller/|url-status=live}}</ref>
+<ref name="I2YdO">{{cite web|url=https://www.pushsquare.com/news/2020/09/gran_turismo_7_on_ps5_inspired_by_franchises_past_present_and_future|title=Gran Turismo 7 on PS5 Inspired by Franchise's Past, Present, and Future|last=Barker|first=Sammy|work=PushSquare|date=September 30, 2020|access-date=September 30, 2020|archive-date=October 2, 2020|archive-url=https://web.archive.org/web/20201002184926/https://www.pushsquare.com/news/2020/09/gran_turismo_7_on_ps5_inspired_by_franchises_past_present_and_future|url-status=live}}</ref>
+<ref name="HExq8">{{cite web|url=https://www.gamespot.com/articles/heres-how-gran-turismo-7-make-use-of-all-the-ps5s-/1100-6478577/|title=Here's How Gran Turismo 7 Make Use Of All The PS5's New Features|last=Barbosa|first=Alessandro|work=Gamespot|date=June 16, 2020|access-date=July 30, 2020|archive-date=August 13, 2020|archive-url=https://web.archive.org/web/20200813094520/https://www.gamespot.com/articles/heres-how-gran-turismo-7-make-use-of-all-the-ps5s-/1100-6478577/|url-status=live}}</ref>
+<ref name="f0Cdt">{{cite web|url=https://www.polygon.com/2020/6/11/21285126/gran-turismo-7-ps5-trailer-release-date-playstation-sony-event|title=Gran Turismo 7 is speeding to PlayStation 5|last=Carpenter|first=Nicole|work=Polygon|date=June 11, 2020|access-date=June 23, 2020|archive-date=June 27, 2020|archive-url=https://web.archive.org/web/20200627093357/https://www.polygon.com/2020/6/11/21285126/gran-turismo-7-ps5-trailer-release-date-playstation-sony-event|url-status=live}}</ref>
+<ref name="nLNBj">{{cite web|url=https://www.theverge.com/2020/11/9/21556505/sony-ps5-horizon-forbidden-west-release-date-ratchet-and-clank-rift-apart-2021|title=Sony clarifies when to expect some of the PS5's biggest 2021 games|last=Statt|first=Nick|work=[[The Verge]]|date=November 9, 2020|access-date=November 9, 2020|archive-date=November 28, 2020|archive-url=https://web.archive.org/web/20201128215331/https://www.theverge.com/2020/11/9/21556505/sony-ps5-horizon-forbidden-west-release-date-ratchet-and-clank-rift-apart-2021|url-status=live}}</ref>
+<ref name="QvW2z">{{cite news|last=Phillips|first=Tom|title=PlayStation quietly pulls Gran Turismo 7 from sale in Russia|url=https://www.eurogamer.net/articles/2022-03-04-playstation-quietly-pulls-gran-turismo-7-from-sale-in-russia|work=Eurogamer|publisher=Gamer Network Limited|date=March 4, 2022|access-date=March 9, 2022|archive-date=March 17, 2022|archive-url=https://web.archive.org/web/20220317024132/https://www.eurogamer.net/articles/2022-03-04-playstation-quietly-pulls-gran-turismo-7-from-sale-in-russia|url-status=live}}</ref>
+<ref name="fqPKR">{{cite news|last=Gach|first=Ethan|title=Sony Halts PlayStation Sales In Russia Due To Ukraine Invasion|url=https://kotaku.com/ps5-playstation-sony-ukraine-russia-invasion-gran-turis-1848630915|work=Kotaku|publisher=G/O Media|date=March 9, 2022|access-date=March 9, 2022|archive-date=March 16, 2022|archive-url=https://web.archive.org/web/20220316195759/https://kotaku.com/ps5-playstation-sony-ukraine-russia-invasion-gran-turis-1848630915|url-status=live}}</ref>
+<ref name="7weht">{{Cite web|last=Bloodworth|first=Daniel|date=March 15, 2022|url=https://easyallies.com/#!/review/gran-turismo-7|title=Review: Gran Turismo 7|website=[[Easy Allies]]|access-date=March 15, 2022|archive-date=September 2, 2017|archive-url=https://archive.today/20170902041336/https://easyallies.com/%23!/review/resident-evil-7-biohazard#!/review/gran-turismo-7|url-status=live}}</ref>
+<ref name="EB0k0">{{Cite web|last=Tamburro|first=Paul|date=March 2, 2022|url=https://www.gamerevolution.com/review/702603-gran-turismo-7-review-ps5-ps4-worth-playing|title=Gran Turismo 7 Review: 'A Premium Racer With an Infectious Love For Cars'|website=[[GameRevolution]]|access-date=March 2, 2022|archive-date=March 16, 2022|archive-url=https://web.archive.org/web/20220316211639/https://www.gamerevolution.com/review/702603-gran-turismo-7-review-ps5-ps4-worth-playing|url-status=live}}</ref>
+<ref name="ldt5r">{{Cite web|last=Wells|first=Cory|date=March 2, 2022|url=https://hardcoregamer.com/reviews/review-gran-turismo-7/419744/|title=Review: Gran Turismo 7|website=Hardcore Gamer|access-date=March 2, 2022|archive-date=March 13, 2022|archive-url=https://web.archive.org/web/20220313024308/https://hardcoregamer.com/reviews/review-gran-turismo-7/419744/|url-status=live}}</ref>
+<ref name="neO5X">{{Cite web|last=Croft|first=Liam|date=March 2, 2022|url=https://www.pushsquare.com/reviews/ps5/gran-turismo-7|title=Gran Turismo 7 Review (PS5)|website=[[Gamer Network#Partnered websites|Push Square]]|access-date=March 2, 2022|archive-date=March 9, 2022|archive-url=https://web.archive.org/web/20220309065936/https://www.pushsquare.com/reviews/ps5/gran-turismo-7|url-status=live}}</ref>
+<ref name="lEZgD">{{Cite web|last=Jarrard|first=Chris|date=March 2, 2022|url=https://www.shacknews.com/article/129091/gran-turismo-7-review-driven-to-success|title=Gran Turismo 7 review: Driven to success|website=[[Shacknews]]|access-date=March 2, 2022|archive-date=March 17, 2022|archive-url=https://web.archive.org/web/20220317220956/https://www.shacknews.com/article/129091/gran-turismo-7-review-driven-to-success|url-status=live}}</ref>
+<ref name="s4Ln1">{{Cite web|last=Channell|first=Mike|date=March 4, 2022|url=https://www.theguardian.com/games/2022/mar/04/gran-turismo-7-review-playstation-ps4-ps5-polyphony-gt7|title=Gran Turismo 7 review – the ultimate racing game is fresh and comfortingly familiar|website=[[The Guardian]]|access-date=March 4, 2022|archive-date=March 18, 2022|archive-url=https://web.archive.org/web/20220318010842/https://www.theguardian.com/games/2022/mar/04/gran-turismo-7-review-playstation-ps4-ps5-polyphony-gt7|url-status=live}}</ref>
+<ref name="AbOSW">{{Cite web|last=Middler|first=Jordan|date=March 2, 2022|url=https://www.videogameschronicle.com/review/gran-turismo-7-2/|title=Review: Gran Turismo 7 buries an excellent racing game underneath dull exposition|publisher=[[Gamer Network#Partnered websites|Video Games Chronicle]]|access-date=April 20, 2022|archive-date=March 9, 2022|archive-url=https://web.archive.org/web/20220309065859/https://www.videogameschronicle.com/review/gran-turismo-7-2/|url-status=live}}</ref>
+<ref name="VZrS5">{{Cite web|last=Hamilton|first=Andi|date=March 2, 2022|url=https://www.vg247.com/gran-turismo-7-review|title=Gran Turismo 7 review: Birthing a new generation of petrolheads|website=[[VG247]]|access-date=March 2, 2022|archive-date=March 17, 2022|archive-url=https://web.archive.org/web/20220317013353/https://www.vg247.com/gran-turismo-7-review|url-status=live}}</ref>
+<ref name="IkFTg">{{Cite web|last=Wise|first=Josh|date=March 4, 2022|url=https://www.videogamer.com/reviews/gran-turismo-7-review/|title=Gran Turismo 7 review|website=VideoGamer.com|access-date=March 4, 2022|archive-date=March 5, 2022|archive-url=https://web.archive.org/web/20220305154444/https://www.videogamer.com/reviews/gran-turismo-7-review/|url-status=live}}</ref>
+<ref name="MPDc6">{{Cite web |last=Gitlin |first=Jonathan M. |date=2022-03-02 |title=Better sound, better graphics, better physics—the Gran Turismo 7 review |url=https://arstechnica.com/gaming/2022/03/gran-turismo-7-reviewed-the-legend-turns-25/ |access-date=2022-03-10 |website=Ars Technica |language=en-us |archive-date=March 10, 2022 |archive-url=https://web.archive.org/web/20220310032254/https://arstechnica.com/gaming/2022/03/gran-turismo-7-reviewed-the-legend-turns-25/ |url-status=live }}</ref>
+<ref name="Vxyyc">{{Cite web |last=Byford |first=Sam |date=2022-03-02 |title=There's still nothing quite like Gran Turismo |url=https://www.theverge.com/22958005/gran-turismo-7-review-ps5-ps4 |access-date=2022-03-10 |website=The Verge |language=en |archive-date=March 10, 2022 |archive-url=https://web.archive.org/web/20220310032253/https://www.theverge.com/22958005/gran-turismo-7-review-ps5-ps4 |url-status=live }}</ref>
+<ref name="r6RTI">{{Cite web |last=Robinson |first=Martin |date=2022-03-02 |title=Gran Turismo 7 review - Sony's flagship series returns to its glory days |url=https://www.eurogamer.net/articles/2022-03-02-gran-turismo-7-review-sonys-flagship-series-returns-to-its-ps2-glory-days |access-date=2022-03-10 |website=Eurogamer |language=en |archive-date=March 10, 2022 |archive-url=https://web.archive.org/web/20220310032254/https://www.eurogamer.net/articles/2022-03-02-gran-turismo-7-review-sonys-flagship-series-returns-to-its-ps2-glory-days |url-status=live }}</ref>
+<ref name="fhqUp">{{Cite web |last=Welsh |first=Oli |date=2022-03-02 |title=Gran Turismo 7 is the granddaddy of racing games — in more ways than one |url=https://www.polygon.com/reviews/22957121/gran-turismo-7-review-ps5 |access-date=2022-03-10 |website=Polygon |language=en-US |archive-date=March 10, 2022 |archive-url=https://web.archive.org/web/20220310032254/https://www.polygon.com/reviews/22957121/gran-turismo-7-review-ps5 |url-status=live }}</ref>
+<ref name="zIwFA">{{cite web |last1=Kennedy |first1=Victoria |title=Gran Turismo 7 review bombed as extended maintenance drags on |url=https://www.eurogamer.net/articles/2022-03-18-gran-turismo-7-is-getting-review-bombed-following-extended-period-of-maintenance |website=Eurogamer |access-date=March 23, 2022 |date=March 18, 2022 |archive-date=March 26, 2022 |archive-url=https://web.archive.org/web/20220326100603/https://www.eurogamer.net/articles/2022-03-18-gran-turismo-7-is-getting-review-bombed-following-extended-period-of-maintenance |url-status=live }}</ref>
+<ref name="OyIUW">{{cite web |last1=Jiang |first1=Sisi |title=Review Bombs Turn Gran Turismo 7 Into Sony's Lowest-Rated Game |url=https://kotaku.com/gt7-gran-turismo-7-metacritic-review-bomb-offline-sony-1848680758 |website=Kotaku |access-date=March 23, 2022 |date=March 21, 2022 |archive-date=March 23, 2022 |archive-url=https://web.archive.org/web/20220323135748/https://kotaku.com/gt7-gran-turismo-7-metacritic-review-bomb-offline-sony-1848680758 |url-status=live }}</ref>
+<ref name="KLTL9">{{cite web |last1=Blake |first1=Vikki |title=Gran Turismo now has the lowest Metacritic user score of any Sony game ever |url=https://www.eurogamer.net/articles/2022-03-20-gran-turismo-now-has-the-lowest-metacritic-user-score-of-any-sony-game-ever |website=Eurogamer |access-date=March 23, 2022 |date=March 22, 2022 |archive-date=March 22, 2022 |archive-url=https://web.archive.org/web/20220322150559/https://www.eurogamer.net/articles/2022-03-20-gran-turismo-now-has-the-lowest-metacritic-user-score-of-any-sony-game-ever |url-status=live }}</ref>
+<ref name="bkYwb">{{cite web |last1=Robinson |first1=Martin |title=Gran Turismo 7's troubled update ramps up the grind |url=https://www.eurogamer.net/articles/2022-03-18-gran-turismo-7s-troubled-update-ramps-up-the-grind |website=Eurogamer |access-date=March 23, 2022 |date=March 18, 2022 |archive-date=March 23, 2022 |archive-url=https://web.archive.org/web/20220323213409/https://www.eurogamer.net/articles/2022-03-18-gran-turismo-7s-troubled-update-ramps-up-the-grind |url-status=live }}</ref>
+<ref name="G8Qry">{{cite web |last1=Robinson |first1=Martin |title=Gran Turismo 7's new microtransactions are pretty grim |url=https://www.eurogamer.net/articles/2022-03-04-gran-turismo-7s-new-microtransactions-are-pretty-grim |website=Eurogamer |access-date=March 23, 2022 |date=March 4, 2022 |archive-date=March 17, 2022 |archive-url=https://web.archive.org/web/20220317024111/https://www.eurogamer.net/articles/2022-03-04-gran-turismo-7s-new-microtransactions-are-pretty-grim |url-status=live }}</ref>
+<ref name="lGPia">{{cite web |last1=Nunneley |first1=Stephany |title=Gran Turismo 7 microtransaction prices reveal some high-performance cars can cost $40 in real money |url=https://www.vg247.com/gran-turismo-7-microtransaction-prices-reveal-some-high-performance-cars-can-cost-40-in-real-mone |website=VG247 |access-date=March 23, 2022 |date=March 5, 2022 }}{{Dead link|date=May 2023 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+<ref name="T7u3B">{{cite web |last1=Vincent |first1=Brittany |title=Gran Turismo 7 microtransactions go live with huge price bump |url=https://www.gamesradar.com/uk/gran-turismo-7-microtransactions-go-live-with-huge-price-bump |website=GamesRadar+ |access-date=March 23, 2022 |date=March 4, 2022 |archive-date=March 23, 2022 |archive-url=https://web.archive.org/web/20220323204631/https://www.gamesradar.com/uk/gran-turismo-7-microtransactions-go-live-with-huge-price-bump/ |url-status=live }}</ref>
+<ref name="A91e4">{{cite web |last1=Sawyer |first1=Will |title=Is Gran Turismo 7 down? |url=https://www.gamesradar.com/uk/gran-turismo-7-server-status-down |website=GamesRadar+ |access-date=March 23, 2022 |date=March 18, 2022 |archive-date=March 22, 2022 |archive-url=https://web.archive.org/web/20220322153947/https://www.gamesradar.com/uk/gran-turismo-7-server-status-down/ |url-status=live }}</ref>
+<ref name="bZcxL">{{cite web |last1=Warren |first1=Tom |title=Gran Turismo 7 is back online after a 30-hour outage |url=https://www.theverge.com/2022/3/18/22984770/gran-turismo-7-down-outage-back-online |website=The Verge |access-date=March 23, 2022 |date=March 18, 2022 |archive-date=March 23, 2022 |archive-url=https://web.archive.org/web/20220323181024/https://www.theverge.com/2022/3/18/22984770/gran-turismo-7-down-outage-back-online |url-status=live }}</ref>
+<ref name="altFr">{{cite web |title=UK Sales Charts: WWE 2K22 Can't Pin Down Gran Turismo 7 for Number One |date=March 15, 2022 |url=https://www.pushsquare.com/news/2022/03/uk-sales-charts-wwe-2k22-cant-pin-down-gran-turismo-7-for-number-one |access-date=15 March 2022 |archive-date=March 18, 2022 |archive-url=https://web.archive.org/web/20220318043139/https://www.pushsquare.com/news/2022/03/uk-sales-charts-wwe-2k22-cant-pin-down-gran-turismo-7-for-number-one |url-status=live }}</ref>
+<ref name="Famitsu">{{Cite web |last=Romano |first=Sal |date=2022-03-23 |title=Famitsu Review Scores: Issue 1738 |url=https://www.gematsu.com/2022/03/famitsu-review-scores-issue-1738 |url-status=live |archive-url=https://web.archive.org/web/20220323075358/https://www.gematsu.com/2022/03/famitsu-review-scores-issue-1738 |archive-date=2022-03-23 |access-date=2023-03-31 |website=Gematsu |language=en-US}}</ref>
+</references>
+
+== External links ==
+* {{Official website}}
+
+{{Gran Turismo series}}
+
+[[Category:2022 video games]]
+[[Category:Esports games]]
+[[Category:The Game Awards winners]]
+[[Category:Gran Turismo (series) games]]
+[[Category:Multiplayer and single-player video games]]
+[[Category:PlayStation 4 games]]
+[[Category:PlayStation 4 Pro enhanced games]]
+[[Category:PlayStation 5 games]]
+[[Category:PlayStation 5 Pro enhanced games]]
+[[Category:PlayStation VR2 games]]
+[[Category:Racing video games]]
+[[Category:Racing simulators]]
+[[Category:Sony Interactive Entertainment games]]
+[[Category:Sequel video games]]
+[[Category:Video games developed in Japan]]
+[[Category:Video games postponed due to the COVID-19 pandemic]]
+[[Category:Video games set in Arizona]]
+[[Category:Video games set in Australia]]
+[[Category:Video games set in Austria]]
+[[Category:Video games set in Barcelona]]
+[[Category:Video games set in Belgium]]
+[[Category:Video games set in California]]
+[[Category:Sports video games set in Canada]]
+[[Category:Video games set in Colorado]]
+[[Category:Video games set in Croatia]]
+[[Category:Video games set in Miami]]
+[[Category:Video games set in Daytona Beach, Florida]]
+[[Category:Video games set in England]]
+[[Category:Sports video games set in France]]
+[[Category:Video games set in Georgia (U.S. state)]]
+[[Category:Sports video games set in Germany]]
+[[Category:Sports video games set in Italy]]
+[[Category:Sports video games set in Japan]]
+[[Category:Video games set in Nevada]]
+[[Category:Video games set in New York (state)]]
+[[Category:Video games set in São Paulo]]
+[[Category:Video games set in Switzerland]]
+[[Category:Video games set in Texas]]
+[[Category:Video games set in the United Arab Emirates]]

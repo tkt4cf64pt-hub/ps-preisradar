@@ -1,0 +1,1399 @@
+{{Short description|none}}
+<!-- "none" is preferred when the title is sufficiently descriptive; see [[WP:SDNONE]] -->
+{{Year nav topic|2026|video games}}
+{{Use mdy dates|date=September 2025}}
+
+In the [[video game industry]], 2026 continues trends resulting from the [[2022–2026 video game industry layoffs|large-scale layoffs from previous years]], as well as impacts on hardware and consoles due to limitations on [[2025–present global memory supply shortage|computer memory availability]]. These impacts are expected to delay releases of new console hardware, and have pushed on AAA developers to consider optimizing games for less powerful hardware.
+
+Major corporate changes include [[Microsoft]] significantly restructuring their [[Xbox (division)|Xbox division]], trimming several studios to focus on core intellectual properties for Xbox and Windows, as well as [[Sony Interactive Entertainment]] backing away from physical media and cross platform releases for its first-party single-player games. A consortium including the Saudi Arabia [[Public Investment Fund]] wholly acquired [[Electronic Arts]], leading to additional studio closures and job cuts. [[Paramount Skydance]] merged with [[Warner Bros. Discovery]], merging and reducing staffing of their combined games divisions. 
+
+The year also saw the release of ''[[Grand Theft Auto VI]]'' in November, thirteen years after the previous entry, earning {{USD|3.79 billion}} in day-one sales.<ref>{{cite web | url = https://variety.com/2026/gaming/news/gta-6-sales-3-79-billion-1236954198/ | title = 'GTA 6' Hits Massive $3.79 Billion in First-Day Sales | first = Jennifer | last = Maas | date = November 20, 2026 | accessdate = November 20, 2026 | work = [[Variety (magazine)|Variety]] }}</ref> Many high profile games shifted release dates to earlier in the year or into 2027 to avoid competing with ''GTA VI''. The year also saw significant advancements in [[generative AI]], allowing for games to be created through [[vibe coding]], or even through decompiling and recompiling of executables, leading to concerns regarding copyrights, video game clones, and flooding of digital storefronts with "[[AI slop]]".
+
+{{-}}
+
+<!-- ==Financial performance== -->
+
+==Top-rated games==
+===Critically acclaimed games===
+The following table lists the top-rated games released in 2026 based on [[Metacritic]], which generally considers [[Expansion pack|expansions]] as separate entities. The original versions of these games were released in 2026.
+<!-- please don't add titles until at least a week after release or game has more than 50 reviews on MC, so that inclusion is based on a stable score rather one that wildly swings as reviews come out-->
+
+{| class="wikitable sortable" style="text-align:center" 
+|+2026 releases scoring 90/100 or higher on Metacritic<ref>{{cite web |title=Best Games This Year |url=https://www.metacritic.com/browse/game/all/all/2026/ |website=[[Metacritic]] |access-date=February 9, 2026 |language=en |archive-date=May 22, 2026 |archive-url=https://web.archive.org/web/20260522114631/https://www.metacritic.com/browse/game/all/all/2026/ |url-status=live }}</ref>
+|-
+! Title
+! Developer(s)
+! Publisher(s)
+! Release
+! class="unsortable" | Platform(s)
+! Average score
+|-
+|''[[Grand Theft Auto VI]]''
+| colspan="2" |[[Rockstar Games]]
+|November 19, 2026
+|[[PlayStation 5|PS5]], [[Xbox Series X and Series S|XBX/S]]
+|99
+|-
+| ''[[The Legend of Zelda: Ocarina of Time (2026 video game)|The Legend of Zelda: Ocarina of Time]]''
+| [[Nintendo EPD]]
+| [[Nintendo]]
+| {{dts|November 5, 2026}}
+| [[Nintendo Switch 2|NS2]]
+| 95
+|-
+| ''[[The Witcher 3: Wild Hunt - Remastered]]''
+| [[CD Projekt Red]], Yigsoft
+| [[CD Projekt Red]]
+| {{dts|September 29, 2026}}
+| [[Windows|WIN]], [[Nintendo Switch 2|NS2]], [[PlayStation 5|PS5]], [[Xbox Series X and Series S|XBX/S]]
+| 92
+|-
+| ''[[Big Walk]]''
+| [[House House]]
+| [[Panic Inc.|Panic]]
+| {{dts|August 4, 2026}}
+| [[Windows|WIN]], [[macOS|OSX]], [[Nintendo Switch 2|NS2]], [[PS5]]
+| 91
+|-
+| ''[[Doom: The Dark Ages|Doom: The Dark Ages – Revelations]]''
+| [[id Software]]
+| [[Bethesda Softworks]]
+| {{dts|July 6, 2026}}
+| [[Windows|WIN]], [[PS5]], [[Xbox Series X/S|XBX/S]]
+| 91
+|-
+| ''[[Queen's Domain]]''
+| Freshly Baked Games
+| Future Friends Game
+| {{dts|October 30, 2026}}
+| [[Windows|WIN]], [[Nintendo Switch 2|NS2]], [[PlayStation 5|PS5]], [[Xbox Series X/S|XBX/S]]
+| 91
+|-
+| ''[[Forza Horizon 6]]''
+| [[Playground Games]]
+| [[Xbox Game Studios]]
+| {{dts|May 19, 2026}}
+| [[Windows|WIN]], [[Xbox Series X/S|XBX/S]]
+| 90
+|-
+| ''[[Mina the Hollower]]''
+| colspan="2" | [[Yacht Club Games]]
+| {{dts|May 29, 2026}}
+| [[Windows|WIN]], [[Nintendo Switch|NS]], [[Nintendo Switch 2|NS2]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| 90
+|-
+| ''[[Trails in the Sky 2nd Chapter]]''
+| [[Nihon Falcom]]
+| [[GungHo Online Entertainment]]
+| {{dts|September 17, 2026}}
+| [[Windows|WIN]], [[Nintendo Switch|NS]], [[Nintendo Switch 2|NS2]], [[PlayStation 5|PS5]]
+| 90
+|}
+
+===Major awards===
+
+{|class="wikitable" style="border:none; margin:0; width:100%; font-size: 90%;"
+! colspan="2" style="width:16%;"| Category
+! style="width:14%;" | 44th [[Golden Joystick Awards]]<br />{{small|November 11, 2026}}<ref>{{cite web |url=https://www.polygon.com/golden-joystick-awards-2026-all-winners-game-of-the-year/ |title=Here Are All the Golden Joystick Awards 2006 Winners |last=Rowe |first=Willa |publisher=[[Polygon (website)|Polygon]] |date= November 11, 2026 |access-date=November 11, 2026}}</ref>
+! style="width:14%;" | [[The Game Awards 2026]]<br />{{small|December 10, 2026}}
+! style="width:14%;" colspan="2" | 30th Annual [[D.I.C.E. Awards]]<br />{{small|February 18, 2027}}
+! style="width:14%;" | 27th Annual [[Game Developers Choice Awards]]<br />{{small|March 2, 2027}}
+! style="width:14%;" | 23rd [[British Academy Games Awards]]<br />{{small|April, 2027}}
+|-
+! colspan="2" | [[List of Game of the Year awards|Game of the Year]]   
+| ''[[Resident Evil Requiem]]''
+|
+| colspan="2" |
+|
+|
+|-
+! rowspan="2" style="width:9%;" | Independent / Debut{{efn-lr|name=combine|Some award presentations combine these categories.}} || Indie 
+| rowspan="2" | ''[[Meccha Chameleon]]''{{efn|Self-published Indie}},<br/>''[[Valheim]]''  || '' '' || rowspan="2" colspan="2" | '' '' || rowspan="2"  | '' '' || rowspan="2" | '' '' 
+|-
+! Debut
+| '' ''
+|-
+! colspan="2" | Mobile
+| rowspan="2" {{n/a}} || '' '' || colspan="2" | '' '' || colspan="2" rowspan="2" {{n/a}}
+|-
+! colspan="2" | [[Virtual reality|VR]] / [[Augmented reality|AR]] 
+| '' '' || colspan="2" | '' ''
+|-
+! rowspan="2" style="width:9%;" | Artistic Achievement{{efn-lr|name=combine|Some award presentations combine these categories.}} || Animation
+| rowspan="2" | ''[[Control Resonant]]'' || rowspan="2" | '' '' || colspan="2" | '' '' || rowspan="2" | '' '' || '' ''
+|-
+! Art Direction
+| colspan="2" | '' '' || '' ''
+|-
+! rowspan="2" style="width:9%;" | Audio{{efn-lr|name=combine|Some award presentations combine these categories.}} || Music
+| ''[[Dispatch (video game)|Dispatch]]''|| '' '' || colspan="2" | '' '' || rowspan="2" | '' '' ||'' ''
+|-
+! Sound Design
+| ''[[Onimusha: Way of the Sword]]'' || '' '' || colspan="2" | '' '' || '' ''
+|-
+! rowspan="2" | Character or Performance{{efn-lr|name=combine}} || Leading Role
+|  Angela Sant'Albano as [[Grace Ashcroft]] <br/><small>''[[Resident Evil Requiem]]''</small> || rowspan="2" | <br/><small> '' ''</small> || rowspan="2" colspan="2" | <br/><small>'' ''</small> || rowspan="2"  colspan="1" {{n/a}} || <br /><small> '' ''</small>
+|-
+! Supporting Role
+| [[Grace Saif]] as Diana<br/><small>''[[Pragmata]]''</small> || <br/><small>'' ''</small>
+|-
+! rowspan="2" style="width:9%;" | Game Design<br />or Direction{{efn-lr|name=combine}} || Game Design 
+| rowspan="2" {{n/a}} || rowspan="2" | '' '' || colspan="2" | '' '' || rowspan="2" | '' '' || rowspan="2" | '' '' 
+|-
+! Game Direction
+|  colspan="2" | '' ''
+|-
+! colspan="2" | Narrative
+| ''[[Dispatch (video game)|Dispatch]]'' || '' '' || colspan="2" | '' '' || '' '' || '' ''
+|-
+! colspan="2" | Technical Achievement
+| colspan="2" {{n/a}} || colspan="2" | '' '' || '' '' || '' ''
+|-
+! colspan="2" | Multiplayer / Online
+| ''[[Meccha Chameleon]]'' || '' '' || colspan="2" | '' '' || colspan="1" {{n/a}} || '' ''
+|-
+! colspan="2" | Action
+| rowspan="11" {{n/a}} || '' '' || colspan="2" | '' '' || colspan="2" rowspan="2" {{n/a}}
+|-
+! colspan="2" | Adventure
+| '' '' || colspan="2" | '' ''
+|-
+! colspan="2" | Family
+| '' '' || colspan="2" | '' '' || colspan="1" {{n/a}} || '' ''
+|-
+! colspan="2" | Fighting
+| '' '' || colspan="2" | '' '' || colspan="2" rowspan="5" {{n/a}}
+|-
+! colspan="2" | Role-Playing
+| '' '' || colspan="2" | '' '' 
+|-
+! rowspan="2" | Sports / Racing{{efn-lr|name=combine}} || Sports
+| rowspan="2" | '' '' || colspan="2" | '' ''
+|-
+! Racing 
+| colspan="2" | '' ''
+|-
+! colspan="2" | Strategy / Simulation
+| '' '' || colspan="2" | '' ''
+|-
+! colspan="2" | Social Impact
+| '' '' || colspan="2" {{n/a}} || '' '' ||'' ''
+|-
+! rowspan="2" colspan="2" | Special Award
+! Game Changer
+! Hall of Fame 
+! Legend Award
+! Lifetime Achievement
+! [[BAFTA Fellowship]]
+|-
+| || [[Shinji Mikami]] || [[Shigeru Miyamoto]] ||  || 
+|}
+
+{{notelist-lr}}
+
+==Major events==
+{{Table alignment}}
+{| class="wikitable"
+! Month
+! Day(s)
+! Event
+|-
+| rowspan="2" | January
+| 13
+| [[Meta Platforms|Meta]] announced the closure of the studios [[Armature Studio]], [[Sanzaru Games]], and [[Twisted Pixel]]. In addition, they announced more than 1,000 jobs would be laid off in their [[Reality Labs]] business.<ref>{{Cite web|url=https://www.gematsu.com/2026/01/meta-shuts-down-armature-studio-sanzaru-games-and-twisted-pixel|title=Meta shuts down Armature Studio, Sanzaru Games, and Twisted Pixel|last=Romano|first=Sal|date=January 13, 2026|website=Gematsu|access-date=January 14, 2026|archive-date=April 10, 2026|archive-url=https://web.archive.org/web/20260410143553/https://www.gematsu.com/2026/01/meta-shuts-down-armature-studio-sanzaru-games-and-twisted-pixel|url-status=live}}</ref><ref name=":3">{{Cite web|url=https://www.bloomberg.com/news/articles/2026-01-13/meta-begins-jobs-cuts-after-shifting-focus-from-metaverse-to-phones|title=Meta Begins Jobs Cuts as It Shifts from Metaverse to AI Devices|last=Wagner|first=Kurt|date=January 13, 2026|website=[[Bloomberg News|Bloomberg]]|access-date=January 14, 2026|url-access=subscription}}</ref>
+|-
+| 21
+| [[Ubisoft]] announced a major restructuring into five creative houses.<ref name="variety houses">{{cite news | url = https://variety.com/2026/gaming/news/prince-of-persia-remake-canceled-ubisoft-reorg-layoffs-1236636684/ | title = Ubisoft Shake-Up: Layoffs, Studio Closures Begin in Major Reorg; Six Games Canceled, Including 'Prince of Persia' Remake | first = Jennifer | last = Maas | date = January 21, 2026 | accessdate = January 21, 2026 | work = [[Variety (magazine)|Variety]] | archive-date = January 21, 2026 | archive-url = https://web.archive.org/web/20260121173747/https://variety.com/2026/gaming/news/prince-of-persia-remake-canceled-ubisoft-reorg-layoffs-1236636684/ | url-status = live }}</ref>
+|-
+| rowspan="3" | February
+| 10–12
+| The [[Academy of Interactive Arts & Sciences]] hosted the 2026 D.I.C.E. Summit and the [[29th Annual D.I.C.E. Awards]] at the [[Aria Resort and Casino]] in [[Las Vegas, Nevada]].<ref name=":2">{{#invoke:cite|web |url=https://web.cvent.com/event/106a63af-3888-4d62-a678-68b13e68528d/summary |title=Home – 2026 D.I.C.E. Summit & 29th Annual D.I.C.E. Awards |access-date=October 25, 2025 |website=interactive.org |publisher=[[Academy of Interactive Arts & Sciences]]}}</ref>
+|-
+| 19
+| [[Sony Interactive Entertainment]] shut down [[Bluepoint Games]].<ref>{{cite web|url=https://www.ign.com/articles/playstation-shuts-down-demons-souls-shadow-of-the-colossus-remake-studio-bluepoint-games|title=PlayStation Shuts Down Demon's Souls, Shadow of the Colossus Remake Studio Bluepoint Games|first=Rebekah|last=Valentine|work=[[IGN]]|date=February 20, 2026|accessdate=September 12, 2026}}</ref>
+|-
+| 20
+| [[Xbox (division)|Microsoft Gaming]]'s [[Phil Spencer (business executive)|Phil Spencer]] and [[Sarah Bond (executive)|Sarah Bond]] left the company, with [[Asha Sharma]] replacing Spencer, and Matt Booty promoted to chief content officer. The division was later rebranded to simply Xbox.<ref>{{Cite web|url=https://www.ign.com/articles/phil-spencer-retiring-sarah-bond-out-matt-booty-promoted-as-microsoft-ai-exec-asha-sharma-named-new-xbox-boss-exclusive|title=Phil Spencer Retiring, Sarah Bond Out, Matt Booty Promoted as Microsoft AI Exec Asha Sharma Named New Xbox Boss – Exclusive|last=McCaffrey|first=Ryan|date=February 20, 2026|website=[[IGN]]|access-date=February 20, 2026|archive-date=March 23, 2026|archive-url=https://web.archive.org/web/20260323001845/https://www.ign.com/articles/phil-spencer-retiring-sarah-bond-out-matt-booty-promoted-as-microsoft-ai-exec-asha-sharma-named-new-xbox-boss-exclusive|url-status=live}}</ref><ref name="VarietyXboxRebrand2026">{{cite web |last1=Spangler |first1=Todd |title=Microsoft Gaming Changes Name to Xbox: 'Our New North Star Will Be Daily Active Players,' Execs Say in Staff Memo |url=https://variety.com/2026/digital/news/microsoft-gaming-changes-name-to-xbox-1236729080/ |website=[[Variety (magazine)|Variety]] |access-date=April 23, 2026 |date=April 23, 2026 |archive-date=April 23, 2026 |archive-url=https://web.archive.org/web/20260423195121/https://variety.com/2026/digital/news/microsoft-gaming-changes-name-to-xbox-1236729080/ |url-status=live }}</ref>
+|-
+| rowspan="2" | March
+| 9–21
+| The [[Game Developers Conference]], branded as "Festival of Gaming", was held in [[San Francisco, California]].<ref name="gibiz 2026">{{cite web | url = https://www.gamesindustry.biz/game-developer-conference-rebrands-as-gdc-festival-of-gaming-the-industry-is-changing-and-so-are-we | title = Game Developer Conference rebrands as GDC Festival of Gaming: "the industry is changing and so are we" | first = Vikki | last = Blake | date = September 25, 2025 | accessdate = September 28, 2025 | work = [[GamesIndustry.biz]] | archive-date = September 28, 2025 | archive-url = https://web.archive.org/web/20250928024019/https://www.gamesindustry.biz/game-developer-conference-rebrands-as-gdc-festival-of-gaming-the-industry-is-changing-and-so-are-we | url-status = live }}</ref>
+|-
+| 24
+| [[Epic Games]] announced plans to lay off more than 1,000 employees in part due to reduced ''[[Fortnite]]'' engagement.<ref>{{Cite web |last=McEvoy |first=Sophie |date=2026-03-24 |title=Epic Games lays off over 1,000 employees following "downturn in Fortnite engagement" |url=https://www.gamesindustry.biz/epic-games-lays-off-over-1000-employees-following-downturn-in-fortnite-engagement |access-date=2026-03-25 |website=GamesIndustry.biz |language=en |archive-date=March 24, 2026 |archive-url=https://web.archive.org/web/20260324151914/https://www.gamesindustry.biz/epic-games-lays-off-over-1000-employees-following-downturn-in-fortnite-engagement |url-status=live }}</ref>
+|-
+| rowspan="1" | May
+| 21
+| Following Sony issuing a $765 million impairment loss for [[Bungie]], the studio announced it would be ending live support for ''[[Destiny 2]]'' in June 2026, although the game remains playable.<ref>{{Cite web|url=https://www.theverge.com/games/935536/bungie-destiny-2-final-update-date|title=Bungie gives up on Destiny|first=Jay|last=Peters|date=May 21, 2026|website=The Verge|access-date=May 21, 2026|archive-date=May 21, 2026|archive-url=https://web.archive.org/web/20260521180815/https://www.theverge.com/games/935536/bungie-destiny-2-final-update-date|url-status=live}}</ref><ref>{{Cite web|url=https://www.ign.com/articles/bungie-walks-away-from-destiny-2-final-content-update-coming-in-june|title=Bungie Walks Away From Destiny 2, Final Content Update Coming in June|first=Wesley|last=Yin-Poole|date=May 21, 2026|website=IGN|access-date=May 21, 2026|archive-date=May 21, 2026|archive-url=https://web.archive.org/web/20260521180817/https://www.ign.com/articles/bungie-walks-away-from-destiny-2-final-content-update-coming-in-june|url-status=live}}</ref> Most of the ''Destiny''{{'s}} team and some from ''Marathon'' were laid off the following month as Sony restructured the studio.<ref>{{cite web |last=Argüello |first=Diego |url=https://www.gamedeveloper.com/business/sony-is-laying-off-most-of-the-destiny-team-and-some-marathon-devs |title=Update: At least 292 Bungie employees are being laid off by Sony |publisher=Game Developer |date=25 June 2026 |access-date=August 2, 2026 |archive-date=July 29, 2026 |archive-url=https://web.archive.org/web/20260729134443/https://www.gamedeveloper.com/business/sony-is-laying-off-most-of-the-destiny-team-and-some-marathon-devs |url-status=live }}</ref>
+|-
+| rowspan="2" | June
+| 5–8
+| [[Summer Game Fest]] 2026 was held at the [[Dolby Theatre]] in [[Los Angeles]].<ref>{{Cite web |last=Robinson |first=Andy |date=October 14, 2025 |title=Summer Game Fest confirms 2026 date and venue change |url=https://www.videogameschronicle.com/news/summer-game-fest-confirms-2026-date-and-venue-change/ |access-date=November 25, 2025 |website=VGC |archive-date=November 8, 2025 |archive-url=https://web.archive.org/web/20251108163131/https://www.videogameschronicle.com/news/summer-game-fest-confirms-2026-date-and-venue-change/ |url-status=live }}</ref>
+|-
+| 16
+| The [[European Commission]] declined to take any direct action following the [[Stop Killing Games]] initiative related to discontinuation of online games, but recommends developing voluntary practices with publishers and consumer groups.<ref>{{cite web | title=EU rules out mandate to keep video games playable, seeks voluntary code | work=Reuters | date=June 16, 2026 | url=https://www.reuters.com/legal/litigation/eu-rules-out-mandate-keep-video-games-playable-seeks-voluntary-code-2026-06-16/ }}</ref>
+|-
+| rowspan="3" | July 
+| 1
+| Sony announced it would cease physical disc production for new PlayStation games in January 2028,<ref>{{cite web | title=Physical disc production ending in January 2028 for new games releasing on PlayStation consoles | date=July 2026 | url=https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/ | access-date=July 1, 2026 | archive-date=July 1, 2026 | archive-url=https://web.archive.org/web/20260701131153/https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/ | url-status=live }}</ref> and would close the [[PlayStation 3]] and [[PlayStation Vita]] digital storefronts by July 2027.<ref>{{Cite web|url=https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/|title=An update on PlayStation Store for PS3 and PS Vita|date=July 1, 2026|access-date=July 1, 2026|archive-date=July 1, 2026|archive-url=https://web.archive.org/web/20260701130020/https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/|url-status=live}}</ref>
+|-
+| rowspan="2" | 6
+| Following [[Asha Sharma]]'s announcement of a major reset of the Xbox division at Microsoft in June 2026, including pulling back towards console exclusivity and improving the financial performance for both Xbox and [[Xbox Game Studios]], Microsoft announced it was laying off 1,600 Xbox employees now and another 1,600 over the next year. Further, within Xbox Game Studios, [[Double Fine]] and [[Compulsion Games]] were reverted to independent studios, while [[Undead Labs]] and [[Ninja Theory]] were sold off, and [[Arkane Studios]]'s fate was in negotiations.<ref>{{Cite web|url=https://www.gamesindustry.biz/xbox-reportedly-planning-more-layoffs-as-ceo-calls-for-xbox-reset|title=Xbox reportedly planning more layoffs as CEO calls for "Xbox reset"|first=Vikki|last=Blake|date=June 10, 2026|website=GamesIndustry.biz|access-date=June 16, 2026|archive-date=June 16, 2026|archive-url=https://web.archive.org/web/20260616201001/https://www.gamesindustry.biz/xbox-reportedly-planning-more-layoffs-as-ceo-calls-for-xbox-reset|url-status=live}}</ref><ref>{{Cite web|url=https://www.videogameschronicle.com/news/xbox-confirms-plans-to-cut-5-studios-and-thousands-of-jobs/|title=Xbox confirms plans to cut 5 studios and thousands of jobs|first=Andy|last=Robinson|date=July 6, 2026|website=VGC|access-date=July 6, 2026|archive-date=July 6, 2026|archive-url=https://web.archive.org/web/20260706134524/https://www.videogameschronicle.com/news/xbox-confirms-plans-to-cut-5-studios-and-thousands-of-jobs/|url-status=live}}</ref>
+|-
+| To comply with European [[right to repair]] laws, Nintendo announced the discontinuation of the [[Nintendo Switch]] and the release of a revised [[Nintendo Switch 2]] with a user-replaceable battery. The latter was scheduled for mid-2026, while all original Nintendo Switch hardware will cease production in February 2027.<ref>{{cite web | url = https://www.eurogamer.net/nintendo-switch-2-replaceable-batteries-revision-plans-detailed | title = Nintendo has detailed rollout plans for Switch 2 product revisions in Europe with replaceable batteries, and Switch 1 consoles are being discontinued | first = Fran | last = Ruiz | date = July 6, 2026 | accessdate = July 6, 2026 | work = [[Eurogamer]] | archive-date = July 6, 2026 | archive-url = https://web.archive.org/web/20260706153649/https://www.eurogamer.net/nintendo-switch-2-replaceable-batteries-revision-plans-detailed | url-status = live }}</ref>
+|-
+| rowspan="2" | August
+| 4
+| [[Electronic Arts]] closed its $55 billion [[leveraged buyout of Electronic Arts|leveraged buyout]] by a group of investors led by the [[Public Investment Fund]].<ref>{{cite news | url = https://www.bbc.com/news/articles/cjejyl34345o | title = Saudi-led group completes $55bn purchase of gaming giant EA | first = Laura | last = Cress | date = August 4, 2026 | accessdate = August 4, 2026 | work = [[BBC News]] | archive-date = August 5, 2026 | archive-url = https://web.archive.org/web/20260805010813/https://www.bbc.com/news/articles/cjejyl34345o | url-status = live }}</ref> 
+|-
+| 26–30
+| [[Gamescom]] 2026 was held in [[Cologne]], Germany.<ref>{{cite web |last=Taylor-Hill |first=Grant |title=Gamescom 2026 Dates, Location, and Ticket Sales—When is Gamescom 2026 Happening? |url=https://insider-gaming.com/gamescom-2026-dates-location-and-ticket-sales-when-is-gamescom/ |website=Insider Gaming |date=August 30, 2025 |access-date=September 3, 2025 |archive-date=September 4, 2025 |archive-url=https://web.archive.org/web/20250904155010/https://insider-gaming.com/gamescom-2026-dates-location-and-ticket-sales-when-is-gamescom/ |url-status=live }}</ref>
+|-
+| rowspan="2" | September
+| 12–13
+| [[Blizzard Entertainment]] held [[BlizzCon]] 2026 at [[Anaheim Convention Center]] in [[Anaheim, California]].<ref>{{cite web |last1=Koch |first1=Cameron |title=BlizzCon Skips 2025 But Will Return In 2026 After Two Years Off |url=https://www.gamespot.com/articles/blizzcon-skips-2025-but-will-return-in-2026-after-two-years-off/1100-6530016/ |website=[[GameSpot]] |date=March 11, 2025 |access-date=November 9, 2025 |archive-date=October 20, 2025 |archive-url=https://web.archive.org/web/20251020155246/https://www.gamespot.com/articles/blizzcon-skips-2025-but-will-return-in-2026-after-two-years-off/1100-6530016/ |url-status=live }}</ref>
+|-
+| 17–20
+| The [[Tokyo Game Show]] was held at the [[Makuhari Messe]] in [[Chiba (city)|Chiba]], Japan.<ref>{{Cite web|last=Romano|first=Sal|title=TGS 2025 concludes with 263,101 visitors; TGS 2026 set for September 17 to 21|url=https://www.gematsu.com/2025/09/tgs-2025-concludes-with-263101-visitors-tgs-2026-set-for-september-17-to-21|website=Gematsu|date=September 28, 2025|access-date=September 28, 2025|archive-date=September 29, 2025|archive-url=https://web.archive.org/web/20250929022659/https://www.gematsu.com/2025/09/tgs-2025-concludes-with-263101-visitors-tgs-2026-set-for-september-17-to-21|url-status=live}}</ref> Planned activity for the 21st was cancelled due to the anticipated arrival of [[Typhoon Dujuan (2026)|Typhoon Dujuan]].<ref>{{Cite web|last=Barker|first=Sammy|title=Longest-Ever Tokyo Game Show Curtailed Due to Typhoon Warning in Japan|url=https://www.pushsquare.com/news/2026/09/longest-ever-tokyo-game-show-curtailed-due-to-typhoon-warning-in-japan|website=Push Square|date=September 20, 2026|access-date=September 20, 2026|archive-date=September 20, 2026|archive-url=https://web.archive.org/web/20260920011507/https://www.pushsquare.com/news/2026/09/longest-ever-tokyo-game-show-curtailed-due-to-typhoon-warning-in-japan|url-status=live}}</ref>
+|-
+| rowspan="2" | October
+| 6
+| [[Paramount Skydance]] completed [[Acquisition of Warner Bros. Discovery by Paramount Skydance|its acquisition]] of [[Warner Bros. Discovery]] for $110 billion, becoming [[Skydance Corporation]].<ref>{{cite news | url = https://www.nytimes.com/2026/10/06/business/media/paramount-warner-bros-discovery-skydance.html | title= Paramount Closes Deal for Warner Bros. Discovery, Creating Media Behemoth | first = Benjamin | last = Mullin | date = October 6, 2026 | accessdate = October 6, 2026 | work = [[The New York Times]] }}</ref> This included merging of [[Warner Bros. Games]] and its studios with [[Paramount Games Studio]],<ref>{{cite web | url = https://variety.com/2026/gaming/news/skydance-games-experiences-products-leadership-1236903948/ | title = Skydance Sets Leadership Across Games, Experiences, Consumer Products and HR | first = Jennifer | last = Maas | date = October 6, 2026 | accessdate = October 6, 2026 | work = [[Variety (magazine)|Variety]] }}</ref> which lead to an unspecified number of layoffs in the following month.<ref>{{cite web | url = https://www.pcgamer.com/gaming-industry/a-month-after-paramount-acquired-warner-bros-discovery-its-merged-game-division-is-laying-people-off/ | title = A month after Paramount acquired Warner Bros. Discovery, its merged game division is laying people off | first=  Andy | last = Chalk | date = November 9, 2026 | accessdate = November 9, 2026 | work = [[PC Gamer]] }}</ref>
+|-
+| 21
+| [[Electronic Arts]] laid off 400 people and shut down [[BioWare]].<ref name="bioware-shutdown">{{cite web |last=Blake |first=Vikki |title=BioWare is closing after 30 years |url=https://www.gamesindustry.biz/bioware-is-closing-after-30-years |website=[[GamesIndustry.biz]] |date=October 21, 2026 |access-date=October 21, 2026}}</ref>
+|-
+| rowspan="1" |November
+|17
+|The 2026 [[Esports Awards]] was held in [[Miami]], Florida.<ref>{{Cite news |last=Stubbs |first=Mike |date=September 29, 2026 |title=Thunderpick joins the Esports Awards as a Presenting Partner |url=https://www.forbes.com/sites/mikestubbs/2026/09/29/thunderpick-joins-the-esports-awards-as-a-presenting-partner/ |access-date=2026-10-08 |work=Forbes |language=en}}</ref>
+|-
+| rowspan="1" | December
+| 10
+| [[The Game Awards 2026]] is scheduled to be held at the [[Peacock Theater]] in Los Angeles.<ref>{{cite web |last1=Cripe |first1=Michael |title=The Game Awards 2026 Sets December Premiere Date as Fans Expect Big Things from the New Year |url=https://www.ign.com/articles/the-game-awards-2026-sets-december-premiere-date-as-fans-expect-big-things-from-the-new-year |website=[[IGN]] |date=February 2, 2026 |access-date=February 3, 2026 |archive-date=February 2, 2026 |archive-url=https://web.archive.org/web/20260202195444/https://www.ign.com/articles/the-game-awards-2026-sets-december-premiere-date-as-fans-expect-big-things-from-the-new-year |url-status=live }}</ref>
+|}
+
+==Notable deaths==
+* February 10 – [[Shutaro Iida]] (a.k.a. Curry the Kid), 52, one of the main programmers of various ''[[Castlevania]]'' titles and the creative director of ''[[Bloodstained: Ritual of the Night]]'' and its upcoming prequel — ''[[Bloodstained: The Scarlet Engagement]]''.<ref>{{cite web |last=Romano |first=Sal |title=Bloodstained: The Scarlet Engagement creative director Shutaro Ida dies at age 52 |url=https://www.gematsu.com/2026/02/bloodstained-the-scarlet-engagement-creative-director-shutaro-ida-dies-at-age-52 |website=Gematsu |date=February 16, 2026 |access-date=February 16, 2026 |archive-date=February 16, 2026 |archive-url=https://web.archive.org/web/20260216043951/https://www.gematsu.com/2026/02/bloodstained-the-scarlet-engagement-creative-director-shutaro-ida-dies-at-age-52 |url-status=live }}</ref>
+* February 13 – {{ill|Hideki Sato|ja|佐藤秀樹 (実業家)}}, 75, Japanese businessman and engineer, recognized as major contributor to most of [[Sega]]'s consoles.<ref>{{cite web |last=Robinson |first=Andy |title=Hideki Sato, designer of all Sega's consoles, has died |url=https://www.videogameschronicle.com/news/hideki-sato-designer-of-segas-consoles-dies-age-75/ |website=[[Video Games Chronicle]] |date=February 15, 2026 |access-date=February 15, 2026 |archive-date=February 15, 2026 |archive-url=https://web.archive.org/web/20260215132943/https://www.videogameschronicle.com/news/hideki-sato-designer-of-segas-consoles-dies-age-75/ |url-status=live }}</ref>
+* February 16 – [[Robert Duvall]], 95, actor, best known for portraying Tom Hagen in ''[[The Godfather (film)|The Godfather]]'' and its [[The Godfather (2006 video game)|video game adaptation]].<ref name="nyt-obit">{{Cite news |last=Haberman |first=Clyde |title=Robert Duvall, 'Godfather' and 'Apocalypse Now' Actor, Dies at 95 |url=https://www.nytimes.com/2026/02/16/movies/robert-duvall-dead.html |date=February 16, 2026 |access-date=February 16, 2026 |work=[[The New York Times]] |language=en-US |issn=0362-4331}}</ref>
+* March 17 – Yoran Heling (a.k.a. Yorhel), creator and maintainer of the [[Visual Novel Database]].<ref>{{cite web |last=Kotzer |first=Zack |title=Visual Novel Database Founder Passes Away |url=https://kotaku.com/visual-novel-database-founder-passes-away-yorhel-vndb-2000680833 |website=[[Kotaku]] |date=March 22, 2026 |access-date=March 22, 2026 |archive-date=March 22, 2026 |archive-url=https://web.archive.org/web/20260322153946/https://kotaku.com/visual-novel-database-founder-passes-away-yorhel-vndb-2000680833 |url-status=live }}</ref>
+* March 19 – Jock Blaney, 76, voice actor who voiced Wolf O'Donnell and Bill Grey in ''[[Star Fox 64]]''.<ref>{{cite web |last=Lane |first=Gavin |title=Jock Blaney, The Voice Of Star Fox 64's Wolf & Bill Grey, Has Died |url=https://www.nintendolife.com/news/2026/04/jock-blaney-the-voice-of-star-fox-64s-wolf-and-bill-grey-has-died |website=Nintendo Life |access-date=May 15, 2026 |date=April 15, 2026 |archive-date=April 26, 2026 |archive-url=https://web.archive.org/web/20260426004028/https://www.nintendolife.com/news/2026/04/jock-blaney-the-voice-of-star-fox-64s-wolf-and-bill-grey-has-died |url-status=live }}</ref>
+* April 2 – [[Yoshihisa Kishimoto]], 64, game developer and creator of the ''[[Kunio-kun]]'' and ''[[Double Dragon]]'' series.<ref>{{cite web |last=McFerran |first=Damien |title=Double Dragon Creator Yoshihisa Kishimoto Has Passed Away |url=https://www.timeextension.com/news/2026/04/double-dragon-creator-yoshihisa-kishimoto-has-passed-away |website=Time Extension |date=April 6, 2026 |access-date=April 6, 2026 |archive-date=April 6, 2026 |archive-url=https://web.archive.org/web/20260406103419/https://www.timeextension.com/news/2026/04/double-dragon-creator-yoshihisa-kishimoto-has-passed-away |url-status=live }}</ref>
+* April 25 – [[Bill Wise]], 61, voice actor who voiced [[Knuckles the Echidna]] in the English dub of ''[[Sonic the Hedgehog: The Movie]]'' (1996).<ref>{{cite web |last=Pineda |first=Rafael Antonio |title=Actor, Voice Actor Bill Wise Dies at 61 |url=https://www.animenewsnetwork.com/news/2026-05-18/actor-voice-actor-bill-wise-dies-at-61/.237465 |website=Anime News Network |date=May 18, 2026 |access-date=May 19, 2026 |language=en |archive-date=May 19, 2026 |archive-url=https://web.archive.org/web/20260519012748/https://www.animenewsnetwork.com/news/2026-05-18/actor-voice-actor-bill-wise-dies-at-61/.237465 |url-status=live }}</ref>
+* May 18 – [[Tom Kane]], 64, voice actor with numerous roles in film, television, and video games including [[Yoda]] in several ''Star Wars'' titles.<ref>{{cite web |last=Shepard |first=Kenneth |title=Tom Kane, Star Wars And Voice Acting Legend, Has Died At 64 |url=https://kotaku.com/tom-kane-yoda-voice-actor-death-died-powerpuff-girls-2000697073 |website=[[Kotaku]] |date=May 18, 2026 |access-date=June 17, 2026 |archive-date=May 19, 2026 |archive-url=https://web.archive.org/web/20260519192602/https://kotaku.com/tom-kane-yoda-voice-actor-death-died-powerpuff-girls-2000697073 |url-status=live }}</ref>
+* June 16
+** [[Daveigh Chase]], 35, voice actress who voiced Kiwako Seto in the English dub of ''[[Let It Die (video game)|Let It Die]]'' and [[Lilo Pelekai]] in ''[[Lilo & Stitch]]'' and several tie-in games based on the movie, such as [[Disney's Lilo & Stitch (Game Boy Advance video game)|''Disney's Lilo & Stitch'' (GBA)]] and ''[[Lilo & Stitch: Trouble in Paradise]]''.<ref>{{cite web |last=Evans |first=Greg |title=Daveigh Chase Dead: 'The Ring', 'Lilo & Stitch' Actor Was 35 – Report |url=https://deadline.com/2026/06/daveigh-chase-dead-1236958364/ |website=[[Deadline Hollywood]] |date=June 17, 2026 |access-date=June 18, 2026 |archive-date=June 17, 2026 |archive-url=https://web.archive.org/web/20260617181231/https://deadline.com/2026/06/daveigh-chase-dead-1236958364/ |url-status=live }}</ref>
+** [[Bobby Prince]], 81, composer for several id Software games including ''[[Doom (video game)|Doom]]'', ''[[Wolfenstein 3D]]'' and ''[[Duke Nukem]]'' games.<ref>{{cite web |last=Holt |first=Kris |title=Doom composer Bobby Prince has died |url=https://www.engadget.com/2198098/doom-composer-bobby-prince-has-died/ |website=[[Engadget]] |date=June 19, 2026 |access-date=June 19, 2026 |archive-date=June 19, 2026 |archive-url=https://web.archive.org/web/20260619164512/https://www.engadget.com/2198098/doom-composer-bobby-prince-has-died/ |url-status=live }}</ref>
+* June 19 – [[Claude Guillemot]], 69, co-founder of [[Ubisoft]].<ref>{{cite web |last=Franzese |first=Tomas |title=Ubisoft co-founder Claude Guillemot dead after plane crash |url=https://www.polygon.com/ubisoft-co-founder-claude-guillemot-died/ |website=[[Polygon (website)|Polygon]] |date=June 20, 2026 |access-date=June 20, 2026 |archive-date=June 20, 2026 |archive-url=https://web.archive.org/web/20260620175457/https://www.polygon.com/ubisoft-co-founder-claude-guillemot-died/ |url-status=live }}</ref>
+* July 22 – İpek Yavuz, 54, co-founder of Turkish indie developer and publisher [[TaleWorlds Entertainment]].<ref>{{Cite web|url=https://www.gamedeveloper.com/business/obituary-taleworlds-co-founder-i-pek-yavuz-has-passed-away|title=Obituary: TaleWorlds Entertainment co-founder İpek Yavuz has passed away|last=Argüello|first=Diego|date=July 28, 2026|website=[[Game Developer (website)|Game Developer]]|access-date=August 17, 2026|archive-date=August 18, 2026|archive-url=https://web.archive.org/web/20260818012852/https://www.gamedeveloper.com/business/obituary-taleworlds-co-founder-i-pek-yavuz-has-passed-away|url-status=live}}</ref><ref>{{Cite web|url=https://www.turkiyetoday.com/culture/ipek-yavuz-co-founder-of-taleworlds-and-mount-blade-creator-dies-at-54-3224640|title=İpek Yavuz, co-founder of TaleWorlds and Mount & Blade creator, dies at 54|date=July 25, 2026|website=[[Türkiye (newspaper)|Türkiye Today]]|access-date=August 17, 2026|archive-date=August 18, 2026|archive-url=https://web.archive.org/web/20260818024311/https://www.turkiyetoday.com/culture/ipek-yavuz-co-founder-of-taleworlds-and-mount-blade-creator-dies-at-54-3224640|url-status=live}}</ref>
+* August 16 − [[Hayden Panettiere]], 36, actress who portrayed Samantha "Sam" Giddings in ''[[Until Dawn]]'' and its remake. She was also the English voice of [[Kairi (Kingdom Hearts)|Kairi]] and [[Xion (Kingdom Hearts)|Xion]] in some of the ''[[Kingdom Hearts]]'' games.<ref>{{cite web |last=Tapp |first=Tom |title=Hayden Panettiere Dead: "Heroes,' 'Nashville' & 'Scream' Star Was 36 |url=https://deadline.com/2026/08/hayden-panettiere-dead-1237042575/ |website=[[Deadline Hollywood]] |date=August 16, 2026 |access-date=August 17, 2026 |archive-date=August 17, 2026 |archive-url=https://web.archive.org/web/20260817144104/https://deadline.com/2026/08/hayden-panettiere-dead-1237042575/ |url-status=live }}</ref>
+* August 25 − [[Tim Curry]], 80, actor who portrayed Colonel {{ILL|Anatoly Cherdenko|lt=Anatoly Cherdenko|ru|Анатолий Черденко}} in ''[[Command & Conquer: Red Alert 3]]'' and the titular role in the ''[[Gabriel Knight]]'' series, along with roles in ''[[Brütal Legend]]'' and ''[[Dragon Age: Origins]]''. <ref>{{cite web |last1=Morris |first1=Chris |title=Tim Curry, 'Rocky Horror Picture Show' Star, Dies at 80 |url=https://variety.com/2026/film/obituaries-people-news/tim-curry-dead-rocky-horror-picture-show-1236843955/ |date=August 26, 2026 |website=[[Variety (magazine)|Variety]] |access-date=August 26, 2026 |archive-date=August 26, 2026 |archive-url=https://web.archive.org/web/20260826154838/https://variety.com/2026/film/obituaries-people-news/tim-curry-dead-rocky-horror-picture-show-1236843955/ |url-status=live }}</ref><ref>{{Cite web|url=https://www.timeextension.com/news/2026/08/hollywood-legend-and-video-game-star-tim-curry-has-passed-away|title=Hollywood Legend And Video Game Star Tim Curry Has Passed Away|last=McFerran|first=Damien|date=August 26, 2026|website=[[Time Extension]]|access-date=August 26, 2026|archive-date=August 26, 2026|archive-url=https://web.archive.org/web/20260826160102/https://www.timeextension.com/news/2026/08/hollywood-legend-and-video-game-star-tim-curry-has-passed-away|url-status=live}}</ref>
+* August 26 − [[Peter Cullen]], 85, the voice of [[Optimus Prime]] in the ''[[Transformers]]'' franchise and [[Eeyore]] in various ''[[Winnie the Pooh]]'' works, including video games.<ref>{{cite web |last=Vlessing |first=Etan |title=Peter Cullen, Voice of Optimus Prime in 'Transformers,' Dies at 85 |url=https://www.hollywoodreporter.com/movies/movie-news/peter-cullen-optimus-prime-transformers-eeyore-1236683075/ |website=[[The Hollywood Reporter]] |date=August 27, 2026 |access-date=August 27, 2026}}</ref>
+* September 27 − [[Pac (wrestler)|Benjamin Satterley]], 40, professional wrestler who appeared as "Neville" in the ''[[WWE 2K]]'' series and "Pac" in ''[[AEW Fight Forever]]''.<ref>{{cite web |last=Dielhenn |first=James |title=AEW, former WWE wrestler Pac dies at age 40 |url=https://www.espn.com/espn/story/_/id/50050182/aew-ex-wwe-wrestler-pac-dead-aged-40 |website=[[ESPN]] |date=September 28, 2026 |access-date=October 8, 2026}}</ref>
+* October 11 – [[Hiroshi Tsuchida]], 54, voice actor with numerous roles in television, and video games including Kazuki in several ''[[Yakuza (franchise)|Yakuza]]'' titles.<ref>{{cite web |last=Cayanan |first=Joanna |title=Screen, Voice Actor Hiroshi Tsuchida Dies at 54 |url=https://www.animenewsnetwork.com/news/2026-10-20/screen-voice-actor-hiroshi-tsuchida-dies-at-54/.243009 |website=[[Anime News Network]] |date=October 20, 2026 |access-date=October 22, 2026}}</ref>
+* October 12 – [[Richard Gray (game designer)|Richard "Levelord" Gray]], 68, map and level designer for several 1990s and 2000s shooters, including ''[[Duke Nukem 3D]]''.<ref>{{cite web |last=Chalk |first=Andy |title=Legendary level designer Richard 'Levelord' Gray has died |url=https://www.pcgamer.com/gaming-industry/legendary-level-designer-richard-levelord-gray-has-died/ |website=[[PC Gamer]] |date=October 13, 2026 |access-date=October 17, 2026}}</ref>
+* October 20 – [[Manuel Otto]], 30, creator of [[:de:Stick Run|Stick Run]].<ref>{{cite news | url = https://www.nbcnews.com/pop-culture/pop-culture-news/manuel-otto-german-video-game-creator-dies-apparently-livestreaming-su-rcna605025 | title = Manuel Otto, German video game creator, dies, apparently livestreaming his suicide | first = Corky | last = Siemaszko | date = October 22, 2026 | accessdate = October 22, 2026 | work = [[NBC News]] }}</ref>
+* October 25 – [[Eric Bauza]], 46, voice actor known for voicing several ''[[Looney Tunes]]'' characters in multiple projects, as well as voicing characters in games such as ''[[Metal Gear Rising: Revengeance]]'', ''[[Lightning Returns: Final Fantasy XIII]]'', and ''[[Batman: Arkham City]]''.<ref>{{Cite web|url=https://www.ign.com/articles/eric-bauza-voice-acting-legend-behind-bugs-bunny-and-daffy-duck-dead-at-46|title=Eric Bauza, Voice Acting Legend Behind Bugs Bunny and Daffy Duck, Dead at 46|last=Cripe|first=Michael|date=October 26, 2026|website=[[IGN]]|access-date=October 26, 2026}}</ref>
+* October 26 – [[Walter Koenig]], 90, actor who reprised his ''[[Star Trek]]'' role of [[Pavel Chekov]] in multiple video games.<ref>{{cite web |last=Pedersen |first=Erik |title=Walter Koenig Dead: 'Star Trek's Original Ensign Chekov Was 90 |url=https://deadline.com/2026/10/walter-koenig-star-trek-chekov-1237176812/ |website=[[Deadline Hollywood]] |date=October 26, 2026 |access-date=October 27, 2026}}</ref>
+* October 28 – [[Patrick Stewart]], 86, thespian and actor who reprised his roles as Captain [[Jean-Luc Picard]] and [[Charles Xavier]] in multiple ''Star Trek'' and ''X-Men'' games, as well as Emperor Uriel Septim VII in ''[[The Elder Scrolls IV: Oblivion]]''.<ref>{{cite web |last=Couch |first=Aaron |title=Patrick Stewart, 'Star Trek' Captain and 'X-Men' Superhero, Dies at 86 |url=https://www.hollywoodreporter.com/movies/movie-news/patrick-stewart-dead-star-trek-x-men-1236742932/ |website=[[The Hollywood Reporter]] |date=October 29, 2026 |access-date=October 29, 2026}}</ref>
+
+==Hardware releases==
+{{Table alignment}}
+{| class="wikitable col-1center"
+! Date
+! Console
+! Manufacturer
+! {{refh}}
+|-
+| June 29
+| [[Steam Machine]]
+| rowspan="2" | [[Valve Corporation]]
+| <ref>{{cite web |last=Peters |first=Jay |title=Valve prices the Steam Machine at $1,049 |url=https://www.theverge.com/news/837022/valve-steam-machine-price-release-date |website=[[The Verge]] |date=June 22, 2026 |access-date=June 22, 2026 |quote=You can register your interest starting today, and the first emails letting people buy one will go out on June 29th. |archive-date=June 22, 2026 |archive-url=https://web.archive.org/web/20260622170109/https://www.theverge.com/news/837022/valve-steam-machine-price-release-date |url-status=live }}</ref>
+|-
+| September 18
+| [[Steam Frame]]
+| <ref>{{cite web |last=Judd |first=William |title=Steam Frame Costs More Than $1000: Price, Release Date, Reservation Queue Confirmed for US, UK and EU |url=https://www.digitalfoundry.net/news/2026/09/steam-frame-costs-more-than-usd1000-price-release-date-reservation-queue-confirmed-for-us-uk-and-eu |website=Digital Foundry |date=September 14, 2026 |access-date=September 15, 2026 |quote=The first purchase emails will go out on September 18th.}}</ref>
+|}
+
+==Games released in 2026==
+{{Main|List of video games released in 2026}}
+
+==Cancelled games==
+{| class="wikitable sortable col-1center" style=width:100%
+! Title
+! class="unsortable" | Platform(s)
+! class="unsortable" | Genre(s)
+! Developer(s)
+! Publisher(s)
+! Month cancelled
+! class="unsortable" | {{refh}}
+|-
+| ''[[Assassin's Creed]] Singularity''
+| [[Windows|WIN]], [[iOS]], [[Android (operating system)|DROID]]
+| [[DCCG]]
+| [[Ubisoft Halifax]]
+| rowspan="6" | [[Ubisoft]]
+| rowspan="5" | {{dts|January}}
+| <ref>{{cite web |last=O'Connor |first=Quinton |title=One Of Those Canceled Assassin's Creed Games Was Blockchain Nonsense That Probably Sounded Good Five Years Ago |url=https://www.thegamer.com/assassins-creed-canceled-unannounced-games-information/ |website=TheGamer |date=February 20, 2026 |access-date=May 25, 2026 |archive-date=July 3, 2026 |archive-url=https://web.archive.org/web/20260703044902/https://www.thegamer.com/assassins-creed-canceled-unannounced-games-information/ |url-status=live }}</ref>{{efn|name=mike-straw|Reported by Mike Straw.}}
+|-
+| ''[[Prince of Persia: The Sands of Time#Cancelled remake|Prince of Persia: The Sands of Time]]''
+| {{Unknown}}
+| [[Action-adventure]]
+| [[Ubisoft Montreal]]
+| <ref name="variety houses"/>
+|-
+| ''Project Aether''
+| colspan="2" {{Unknown}}
+| [[Ubisoft Halifax]]
+| <ref name="ubisoft-cancelled">{{cite web |last=Bošnjak |first=Dominik |title=All newly canceled Ubisoft games revealed in leak |url=https://gamerant.com/ubisoft-canceled-games-2026-list-leak/ |website=[[GameRant]] |access-date=May 25, 2026 |date=February 16, 2026 |archive-date=March 30, 2026 |archive-url=https://web.archive.org/web/20260330165337/https://gamerant.com/ubisoft-canceled-games-2026-list-leak/ |url-status=live }}</ref>{{efn|name=mike-straw}}
+|-
+| ''Project Crest''
+| {{Unknown}}
+| [[Extraction shooter]]
+| [[Ubisoft Stockholm]]
+| <ref name="ubisoft-cancelled"/>{{efn|name=mike-straw}}
+|-
+| ''Project U / Project Pathfinder''
+| [[Windows|WIN]]
+| [[Third-person shooter|TPS]]
+| [[Ubisoft Annecy]]
+| <ref name="ubisoft-cancelled"/>{{efn|name=mike-straw}}
+|-
+| ''Alterra''
+| {{Unknown}}
+| [[Social simulation game|Social sim]]
+| [[Ubisoft Montreal]]
+| rowspan="2" | {{dts|April}}
+| <ref>{{cite web |last=Makuch |first=Eddie |title=Ubisoft Cancels Animal Crossing-Inspired Game – Report |url=https://www.gamespot.com/articles/ubisoft-cancels-animal-crossing-inspired-game-report/1100-6539522/ |website=[[GameSpot]] |date=April 21, 2026 |access-date=April 22, 2026 |archive-date=April 22, 2026 |archive-url=https://web.archive.org/web/20260422064841/https://www.gamespot.com/articles/ubisoft-cancels-animal-crossing-inspired-game-report/1100-6539522/ |url-status=live }}</ref>{{efn|name=mike-straw}}
+|-
+| ''Metro Rivals: New York''
+| [[Windows|WIN]], [[PS5]], [[Xbox Series X/S|XBX/S]]
+| [[Racing video game|Racing]], [[Simulation video game|Simulation]]
+| colspan="2" | [[Dovetail Games]]
+| <ref>{{cite web |author=[[Dovetail Games]] |title=Metro Rivals®: New York – An important update on the future development of Metro Rivals – Steam News |url=https://store.steampowered.com/news/app/3024160/view/533254919076970812? |website=[[Steam (service)|Steam]] |date=April 15, 2026 |access-date=October 10, 2026 |quote=Following a review of our project portfolio and priorities, we have taken the difficult decision to suspend further development of Metro Rivals.}}</ref>
+|-
+| ''Chrono Sword''
+| [[Windows|WIN]], [[Nintendo Switch|NS]], [[PlayStation 4|PS4]], [[PlayStation 5|PS5]], [[Xbox One|XBO]], [[Xbox Series X and Series S|XBX/S]]
+| [[Soulslike]], [[Action role-playing game|Action RPG]]
+| 21c.Ducks
+| CFK
+| rowspan="5" | {{dts|May}}
+| <ref name="chrono-sword">{{cite web |last=Fuller |first=Alex |title=Chrono Sword Steam Sales Discontinued |url=https://rpgamer.com/2026/05/chrono-sword-steam-sales-discontinued/ |website=RPGamer |date=May 26, 2026 |access-date=October 18, 2026 |quote=Due to unavoidable circumstances from the developer, sales of Chrono Sword on Steam will be discontinued as of May 22, 2026.}}</ref>
+|-
+| {{sort|Dungeons & Dragons game|Untitled ''[[List of Dungeons & Dragons video games|Dungeons & Dragons]]'' game}}
+| [[Windows|WIN]]
+| [[Action-adventure]]
+| [[Stig Asmussen|Giant Skull]]
+| [[Wizards of the Coast]]
+| <ref>{{cite web |last=Romano |first=Sal |title=Wizards of the Coast cancels Giant Skull's Dungeons & Dragons action adventure game |url=https://www.gematsu.com/2026/05/wizards-of-the-coast-cancels-giant-skulls-dungeons-dragons-action-adventure-game |website=Gematsu |date=May 19, 2026 |access-date=May 20, 2026 |archive-date=May 20, 2026 |archive-url=https://web.archive.org/web/20260520072952/https://www.gematsu.com/2026/05/wizards-of-the-coast-cancels-giant-skulls-dungeons-dragons-action-adventure-game |url-status=live }}</ref>
+|-
+| {{sort|Lord of the Rings MMO|Untitled ''[[Middle-earth in video games|Lord of the Rings]]'' MMORPG}}
+| {{Unknown}}
+| [[MMORPG]]
+| [[Amazon Games Orange County]]
+| [[Amazon Games]]
+| <ref>{{cite web |last=Makar |first=Connor |title=Amazon has cancelled The Lord of the Rings MMO, but promises it "continues to explore a compelling new game experience" set in Middle-earth |url=https://www.eurogamer.net/amazon-cancelled-lord-of-the-rings-mmo-new-game-experience |website=[[Eurogamer]] |date=May 14, 2026 |access-date=May 20, 2026 |archive-date=May 18, 2026 |archive-url=https://web.archive.org/web/20260518090100/https://www.eurogamer.net/amazon-cancelled-lord-of-the-rings-mmo-new-game-experience |url-status=live }}</ref>
+|- 
+| ''Spellcasters Chronicles''
+| [[Windows|WIN]]
+| [[MOBA]], [[Action game|Action]], [[Strategy video game|Strategy]]
+| colspan="2" | [[Quantic Dream]]
+| <ref name="spellcasters-chronicles-discontinued">{{cite web |last=Yin-Poole |first=Wesley |title=Detroit: Become Human Dev Quantic Dream Kills Live Service Game 3 Months After Early Access Launch, Insists Star Wars Eclipse 'Continues as Planned' |url=https://www.ign.com/articles/detroit-become-human-dev-quantic-dream-kills-live-service-game-3-months-after-early-access-launch-insists-star-wars-eclipse-continues-as-planned |website=[[IGN]] |date=May 20, 2026 |access-date=May 20, 2026 |language=en}}</ref>
+|-
+| ''[[Ubusuna]]''
+| [[PlayStation 4|PS4]]
+| [[Shoot 'em up]]
+| colspan="2" | [[M2 (game developer)|M2]]
+| <ref>{{cite web |last=Romano |first=Sal |title=Ubusuna canceled |url=https://www.gematsu.com/2026/05/ubusuna-canceled |website=Gematsu |date=May 23, 2026 |access-date=May 23, 2026 |archive-date=May 23, 2026 |archive-url=https://web.archive.org/web/20260523160306/https://www.gematsu.com/2026/05/ubusuna-canceled |url-status=live }}</ref>
+|-
+| ''[[Teenage Mutant Ninja Turtles: The Last Ronin#Video game|Teenage Mutant Ninja Turtles: The Last Ronin]]''{{efn|A new version of the game is currently being developed by [[PlatinumGames]], with [[Paramount Games Studio]] as publisher.}}
+| rowspan="2" | [[Windows|WIN]], [[PS5]], [[Xbox Series X/S|XBX/S]]
+| [[Action RPG]]
+| [[Black Forest Games]]
+| [[THQ Nordic]]
+| {{dts|June}}
+| <ref>{{cite web |last=Romano |first=Sal |title=Paramount Games Studio and PlatinumGames announce Teenage Mutant Ninja Turtles: The Last Ronin for consoles, PC |url=https://www.gematsu.com/2026/06/paramount-games-studio-and-platinumgames-announce-teenage-mutant-ninja-turtles-the-last-ronin-for-consoles-pc |website=Gematsu |date=June 5, 2026 |access-date=June 6, 2026 |quote=A Paramount Games Studio representative told Gematsu that the version of the game developed by Black Forest Games and published by THQ Nordic, which was announced in 2023, is no longer in development. |archive-date=June 6, 2026 |archive-url=https://web.archive.org/web/20260606001456/https://www.gematsu.com/2026/06/paramount-games-studio-and-platinumgames-announce-teenage-mutant-ninja-turtles-the-last-ronin-for-consoles-pc |url-status=live }}</ref>
+|-
+| ''[[Armed Fantasia]]''
+| [[Role-playing video game|RPG]]
+| colspan="2" | Wild Bunch Productions
+| rowspan="3" | {{dts|September}}
+| <ref name="digital-bros-games">{{cite web |last=Romano |first=Sal |title=Digital Bros cancels Armed Fantasia: To the End of the Wilderness, Directorate Novitiate |url=https://www.gematsu.com/2026/09/digital-bros-cancels-armed-fantasia-to-the-end-of-the-wilderness-directorate-novitiate |website=Gematsu |date=September 24, 2026 |access-date=September 25, 2026 |quote=505 Games parent company Digital Bros has discontinued development on Armed Fantasia: To the End of the Wilderness, as well as Directorate Novitiate and the sequel to the free-to-play game Battle Island}}</ref>
+|-
+| {{sort|Battle Islands sequel|Untitled ''Battle Islands'' sequel}}
+| {{Unknown}}
+| [[Strategy video game|Strategy]]
+| {{Unknown}}
+| [[505 Games]]
+| <ref name="digital-bros-games" />
+|-
+| ''Directorate Novitiate''
+| [[Windows|WIN]]
+| rowspan="2" | [[Action RPG]]
+| colspan="2" | Nesting Games
+| <ref name="digital-bros-games" />
+|-
+| ''[[Mass Effect: Universe]]''
+| {{Unknown}}
+| [[BioWare]]
+| [[Electronic Arts]]
+| rowspan="2" | {{dts|October}}
+| <ref name="bioware-shutdown" />
+|-
+| ''[[Gang of Dragon]]''{{efn|While there was no official statement regarding the game's cancellation and the Steam page is still online, the studio behind the game was officially shut down, meaning the game's development is effectively ceased.}}
+| [[Windows|WIN]]
+| [[Action-adventure game|Action-adventure]]
+| colspan="2" | [[Nagoshi Studio]]
+| <ref>{{cite web |last=Haddick |first=Alicia |title=Yakuza Spiritual Successor Gang Of Dragon Seemingly Cancelled As Nagoshi Studio Is Closed |url=https://kotaku.com/yakuza-spiritual-successor-gang-of-dragon-seemingly-cancelled-as-nagoshi-studio-is-closed-2000752132 |website=[[Kotaku]] |date=November 2, 2026 |access-date=November 8, 2026 |quote=The November 2nd edition of the government gazette, which reports official business closures and openings among other things, reported the finalized closure of the studio and its operations as of October 31st.}}</ref>
+|-
+| ''[[Ratchet & Clank: Ranger Rumble]]''
+| [[iOS]], [[Android (operating system)|DROID]]
+| rowspan="2" | [[Third-person shooter|TPS]]
+| Oh BiBi, [[Insomniac Games]]
+| rowspan="2" | [[Sony Interactive Entertainment]]
+| rowspan="3" | {{dts|November}}
+| <ref>{{cite web |last=Romano |first=Sal |title=Ratchet & Clank: Ranger Rumble canceled |url=https://www.gematsu.com/2026/11/ratchet-clank-ranger-rumble-canceled |website=Gematsu |date=November 6, 2026 |access-date=November 7, 2026}}</ref>
+|-
+| ''Fairgames''
+| [[Windows|WIN]], [[PS5]]
+| Haven Studios
+| <ref>{{cite web |last=Schreier |first=Jason |title=PlayStation Cancels Online Shooting Title 'Fairgames' |url=https://www.bloomberg.com/news/articles/2026-11-10/playstation-cancels-online-shooting-title-fairgames |website=[[Bloomberg News]] |date=November 10, 2026 |access-date=November 10, 2026 |url-access=subscription}}</ref>
+|-
+| ''[[Nobunaga's Ambition]]: Hishou''
+| [[Nintendo Switch|NS]]
+| [[Turn-based tactics|TBT]]
+| [[Kou Shibusawa]]
+| [[Koei Tecmo]]
+| <ref>{{cite web |last=Romano |first=Sal |title=Nobunaga's Ambition: Hishou for Switch canceled |url=https://www.gematsu.com/2026/11/nobunagas-ambition-hishou-for-switch-canceled |website=Gematsu |date=November 18, 2026 |access-date=November 27, 2026 |quote=Now only planned for PlayStation 5, Switch 2, and PC.}}</ref>
+|}
+
+==Discontinued games==
+Games highlighted in '''bold''' indicate that the full game will be shut down.{{Table alignment}}
+{| class="wikitable sortable col-1center" style="width:100%"
+! Title
+! class="unsortable" | Platform(s)
+! Genre(s)
+! Developer(s)
+! Publisher(s)
+! Shutdown date
+! class="unsortable" | {{refh}}
+|-
+| '''''Startplay'''''
+| [[Windows|WIN]]
+| [[GameMaker]]
+| colspan="2" | Startplay
+| {{dts|January 1, 2026}}
+| <ref>{{Cite web |date=2025-12-14 |title=StartPlay – Service Shutdown & Game Retirement – Steam News |url=https://store.steampowered.com/news/app/3150120/view/509599695238070826 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=February 18, 2026 |archive-url=https://web.archive.org/web/20260218203912/https://store.steampowered.com/news/app/3150120/view/509599695238070826 |url-status=live }}</ref>
+|-
+| ''[[Anthem (video game)|'''Anthem''']]''
+| [[Microsoft Windows|WIN]], [[PS4]], [[XBO]]
+| [[Action RPG]]
+| [[BioWare]]
+| [[Electronic Arts]]
+| {{dts|January 12, 2026}}
+| <ref>{{cite web |last=Valentine |first=Rebekah |title=EA Will Shut Down Anthem in January |url=https://www.ign.com/articles/ea-will-shut-down-anthem-in-january |website=[[IGN]] |date=July 3, 2025 |access-date=September 3, 2025 |archive-date=August 17, 2025 |archive-url=https://web.archive.org/web/20250817014001/https://www.ign.com/articles/ea-will-shut-down-anthem-in-january |url-status=live }}</ref>
+|-
+| '''''Panzer Kliker'''''
+| [[Windows|WIN]]
+| [[Idle game|Idle]]
+| colspan="2" | Peruns Forge
+| {{dts|January 18, 2026}}
+| <ref>{{Cite web |date=2026-01-07 |title=Panzer Kliker – Game over – Steam News |url=https://store.steampowered.com/news/app/3790770/view/516357546076799598 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=March 3, 2026 |archive-url=https://web.archive.org/web/20260303160905/https://store.steampowered.com/news/app/3790770/view/516357546076799598 |url-status=live }}</ref>
+|-
+| '''{{sort|Sims Mobile|''[[The Sims Mobile]]''}}'''
+| [[iOS]], [[Android (operating system)|DROID]]
+| [[Social simulation game|Social sim]]
+| [[Maxis]], [[Firemonkeys Studios]], Slingshot
+| [[Electronic Arts]]
+| {{dts|January 20, 2026}}
+| <ref>{{Cite web|last=Makuch|first=Eddie|title=The Sims Mobile Is Shutting Down For Good, With No Refunds Available|url=https://www.gamespot.com/articles/the-sims-mobile-is-shutting-down-for-good-with-no-refunds-available/1100-6535573/|website=[[GameSpot]]|date=October 20, 2025|access-date=October 21, 2025|archive-date=February 15, 2026|archive-url=https://web.archive.org/web/20260215032702/https://www.gamespot.com/articles/the-sims-mobile-is-shutting-down-for-good-with-no-refunds-available/1100-6535573/|url-status=live}}</ref>
+|-
+| ''[[Beat Saber]]''
+| [[PS4]], [[PS5]]
+| [[Rhythm game|Rhythm]]
+| Beat Games
+| Beat Games, [[Oculus Studios]]
+| {{dts|January 26, 2026}}
+| <ref>{{Cite web |title=END OF SUPPORT FOR PS4/PS5 |url=https://beatsaber.com/faq.html#PS4-PS5 |access-date=2026-04-02 |website=beatsaber.com |language=en}}</ref>
+|-
+| '''''Boundary Warriors'''''
+| rowspan="2" | [[Windows|WIN]]
+| rowspan="2" | [[DCCG]]
+| colspan="2" rowspan="2" | [[NetEase Games]]
+| rowspan="2" | {{dts|January 28, 2026}}
+| <ref>{{Cite web |date=2025-11-28 |title=境界勇士 – 【关服】2026年1月28日关闭服务器公告 – Steam News |url=https://store.steampowered.com/news/app/3652580/view/524235040246202763 |access-date=2026-04-27 |website=store.steampowered.com |language=Chinese |archive-date=April 28, 2026 |archive-url=https://web.archive.org/web/20260428030728/https://store.steampowered.com/news/app/3652580/view/524235040246202763 |url-status=live }}</ref>
+|-
+| '''''Onmyoji:The Card Game'''''
+| <ref>{{Cite web |date=2025-11-30 |title=Onmyoji：the card game – Important Notice: Sunset of Onmyoji:The Card Game on 28 Jan 2026 – Steam News |url=https://store.steampowered.com/news/app/2183390/view/518605540709892594 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=April 27, 2026 |archive-url=https://web.archive.org/web/20260427215255/https://store.steampowered.com/news/app/2183390/view/518605540709892594 |url-status=live }}</ref>
+|-
+| '''''[[NBA Live 19]]'''''
+| [[PS4]], [[Xbox One|XBO]]
+| [[Sports video game|Sports]]
+| [[EA Tiburon]]
+| [[Electronic Arts]]
+| {{dts|January 30, 2026}}
+| <ref>{{Cite web |last=ShawnS |date=2025-10-31 |title=NBA Live 19 loses online features on January 30th |url=https://delistedgames.com/nba-live-19-loses-online-features-on-january-30th/ |access-date=2026-04-02 |website=Delisted Games |language=en-US |archive-date=February 20, 2026 |archive-url=https://web.archive.org/web/20260220101243/https://delistedgames.com/nba-live-19-loses-online-features-on-january-30th/ |url-status=live }}</ref>
+|-
+| '''''Orake Classic'''''
+| [[Windows|WIN]]
+| rowspan="2" | [[MMO]]
+| colspan="2" | PigLion Games
+| {{dts|February 1, 2026}}
+|<ref>{{Cite web |date=2026-02-14 |title=Steam :: Orake Classic :: Orake EOL Update |url=https://store.steampowered.com/news/app/516510/view/739288997583389091 |access-date=2026-04-27 |website=store.steampowered.com |language=en}}</ref>
+|-
+| '''''Blade & Soul Heroes'''''
+| [[Windows|WIN]], [[Android (operating system)|DROID]], [[iOS]]
+| colspan="2" | NCSoft
+| {{dts|February 19, 2026}}
+| <ref>{{Cite web |last=ShawnS |date=2025-12-19 |title=NCSOFT's Blade & Soul Heroes shutting down on February 19th |url=https://delistedgames.com/ncsofts-blade-soul-heroes-shutting-down-on-february-19th/ |access-date=2026-04-24 |website=Delisted Games |language=en-US |archive-date=April 29, 2026 |archive-url=https://web.archive.org/web/20260429011053/https://delistedgames.com/ncsofts-blade-soul-heroes-shutting-down-on-february-19th/ |url-status=live }}</ref>
+|-
+| '''''Super People'''''
+| [[Windows|WIN]]
+| [[Battle royale game|Battle royale]]
+| Wonder Games
+| Wonder People
+| {{dts|February 23, 2026}}
+| <ref>{{Cite web |date=2026-02-09 |title=SUPER PEOPLE – 📢 Final Notice on Early Access Service Termination & Operation Schedule – Steam News |url=https://store.steampowered.com/news/app/1190340/view/525367282147263265 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=February 14, 2026 |archive-url=https://web.archive.org/web/20260214210012/https://store.steampowered.com/news/app/1190340/view/525367282147263265 |url-status=live }}</ref>
+|-
+| '''''[[Supervive]]'''''
+| [[Windows|WIN]]
+| [[Battle royale game|Battle royale]]
+| Theorycraft Games
+| {{vgrelease|KR|[[Nexon]]|WW|[[NetEase]]}}
+| {{dts|February 25, 2026}}
+| <ref>{{Cite web |last=Bergin |first=Lauren |date=17 December 2025 |title=League of Legends' most promising competitor is switching off its servers soon, and it's ruined my day |url=https://www.pcgamesn.com/supervive/shutting-down-announcement |access-date=17 December 2025 |website=PCGamesN |language=en-US |quote=Supervive live service will end on Wednesday February 25, 2026, with the servers going offline and the game being delisted from Steam. |archive-date=May 10, 2026 |archive-url=https://web.archive.org/web/20260510123105/https://www.pcgamesn.com/supervive/shutting-down-announcement |url-status=live }}</ref>
+|-
+| '''''[[Project CARS 3]]'''''
+| [[Windows|WIN]], [[PS4]], [[Xbox One|XBO]]
+| [[Racing video game|Racing]]
+| [[Slightly Mad Studios]]
+| [[Bandai Namco Entertainment]]
+| {{dts|February 26, 2026}}
+| <ref>{{Cite web |last=ShawnS |date=2025-07-24 |title=Project CARS 3 to be delisted on August 24th, online shutdown in February |url=https://delistedgames.com/project-cars-3-to-be-delisted-on-august-24th-online-shutdown-in-february/ |access-date=2026-04-02 |website=Delisted Games |language=en-US |archive-date=March 1, 2026 |archive-url=https://web.archive.org/web/20260301052738/https://delistedgames.com/project-cars-3-to-be-delisted-on-august-24th-online-shutdown-in-february/ |url-status=live }}</ref>
+|-
+| '''''Football Club Manager 26 LIVE'''''
+| [[Windows|WIN]], [[MacOS|OSX]], [[PS5]], [[Xbox Series X/S|XBX/S]],  [[iOS]], [[Android (operating system)|DROID]]
+| [[Sports video game|Sports]]
+| colspan="2" | Halfspace Games
+| {{dts|February 28, 2026}}
+| <ref>{{Cite web |last=ShawnS |date=2026-02-05 |title=Football Club Manager 26 LIVE servers shut down at the end of February |url=https://delistedgames.com/football-club-manager-26-live-servers-shut-down-at-the-end-of-february/ |access-date=2026-04-02 |website=Delisted Games |language=en-US |archive-date=February 10, 2026 |archive-url=https://web.archive.org/web/20260210015446/https://delistedgames.com/football-club-manager-26-live-servers-shut-down-at-the-end-of-february/ |url-status=live }}</ref>
+|-
+| '''''Pandoland'''''
+| [[iOS]], [[Android (operating system)|DROID]]
+| [[Action RPG]]
+| [[Game Freak]], WonderPlanet
+| WonderPlanet
+| {{dts|March 6, 2026}}
+| <ref>{{cite web |last=Muhammad |first=Isa |date=2026-01-05 |title=Game Freak's mobile RPG Pandoland to shut down just 11 months after launch |url=https://www.pocketgamer.biz/game-freaks-mobile-rpg-pandoland-to-shut-down-just-11-months-after-launch/ |website=[[PocketGamer.biz]] |location= |publisher= |access-date=2026-04-01 |archive-date=February 3, 2026 |archive-url=https://web.archive.org/web/20260203223150/https://www.pocketgamer.biz/game-freaks-mobile-rpg-pandoland-to-shut-down-just-11-months-after-launch/ |url-status=live }}</ref>
+|-
+| '''''[[Highguard]]'''''
+| [[Microsoft Windows|WIN]], [[PS5]], [[Xbox Series X/S|XBX/S]]
+| [[Hero shooter]]
+| colspan="2" | Wildlight Entertainment
+| rowspan="4" | {{dts|March 12, 2026}}
+| <ref>{{cite web|last=Romano|first=Sal|url=https://www.gematsu.com/2026/03/highguard-to-end-service-on-march-12|title=Highguard to end service on March 12|work=Gematsu|date=March 3, 2026|access-date=March 3, 2026|archive-date=March 5, 2026|archive-url=https://web.archive.org/web/20260305034053/https://www.gematsu.com/2026/03/highguard-to-end-service-on-march-12|url-status=live}}</ref>
+|-
+| '''''Chronicles of the Celestial Way''''' 
+| rowspan="4" | [[Microsoft Windows|WIN]]
+| [[Action RPG]]
+| colspan="2" | Tiandao
+| <ref>{{Cite web |date=2026-03-05 |title=天道荒本纪 Chronicles of the Celestial Way – Sunset Announcement for Chronicles of the Celestial Way – Steam News |url=https://store.steampowered.com/news/app/3185390/view/502851820603834984 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 26, 2026 |archive-url=https://web.archive.org/web/20260426082919/https://store.steampowered.com/news/app/3185390/view/502851820603834984 |url-status=live }}</ref>
+|-
+| '''''Howlbreath'''''
+| [[MMORPG]]
+| colspan="2" | Howlbreath
+| <ref>{{Cite web |last=ShawnS |date=2025-12-14 |title=Howlbreath shutting down on Steam "in 90 days", game appears to be unavailable to new players |url=https://delistedgames.com/howlbreath-shutting-down-on-steam-in-90-days-game-appears-to-be-unavailable-to-new-players/ |access-date=2026-04-27 |website=Delisted Games |language=en-US |archive-date=March 5, 2026 |archive-url=https://web.archive.org/web/20260305070809/https://delistedgames.com/howlbreath-shutting-down-on-steam-in-90-days-game-appears-to-be-unavailable-to-new-players/ |url-status=live }}</ref>
+|-
+| '''''King Arthur: Legends Rise'''''
+| [[RPG game|RPG]]
+| Kabam Games
+| NetMarble
+| <ref>{{Cite web |date=2025-12-08 |title=King Arthur: Legends Rise – Service Termination Announcement [Updated at 12/12(Wed) 06:00 (UTC)] – Steam News |url=https://store.steampowered.com/news/app/2279730/view/539998273834845914 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=April 28, 2026 |archive-url=https://web.archive.org/web/20260428181446/https://store.steampowered.com/news/app/2279730/view/539998273834845914 |url-status=live }}</ref>
+|-
+| '''''Lightphobe'''''
+| [[Shooter game|Shooter]]
+| colspan="2" | Allan Chew
+| {{dts|March 13, 2026}}
+|<ref>{{Cite web |date=2026-03-05 |title=Lightphobe – Official game server closures – Steam News |url=https://store.steampowered.com/news/app/1218470/view/525369818740687394 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 25, 2026 |archive-url=https://web.archive.org/web/20260425092622/https://store.steampowered.com/news/app/1218470/view/525369818740687394 |url-status=live }}</ref>
+|-
+| '''''[[Dirt 3]]'''''
+| [[Windows|WIN]], [[MacOS|OSX]], [[PS3]], [[Xbox 360|XB360]]
+| rowspan="2" | [[Racing video games|Racing]]
+| [[Codemasters]]
+| [[Codemasters]], [[Feral Interactive]] ([[OSX]])
+| rowspan="3" | {{dts|March 16, 2026}}
+| <ref>{{Cite web |last=Wutz |first=Marco |date=2025-09-12 |title=Classic Codemasters racing games will lose online services |url=https://www.espn.com/gaming/story/_/id/46235990/codemasters-racing-online-services-dirt-3-showdown-grid-2-autosport |access-date=2026-03-18 |website=ESPN.com |language=en |archive-date=October 11, 2025 |archive-url=https://web.archive.org/web/20251011083706/https://www.espn.com/gaming/story/_/id/46235990/codemasters-racing-online-services-dirt-3-showdown-grid-2-autosport |url-status=live }}</ref>
+|-
+| '''''[[Dirt 4]]'''''
+| [[Microsoft Windows|WIN]], [[OSX]], [[Linux|LIN]], [[PS4]], [[Xbox One|XBO]]
+| colspan="2" | [[Codemasters]]
+| <ref>{{Cite web |last=ShawnS |date=2025-11-07 |title=Codemasters' old Dirt and Grid titles lose online services on March 16th, 2026 [UPDATE: It's now Nov. 8th, Dirt 4 and Rally now included] |url=https://delistedgames.com/codemasters-old-dirt-and-grid-titles-lose-online-services-on-march-16th-2026/ |access-date=2026-03-19 |website=Delisted Games |language=en-US |archive-date=April 22, 2026 |archive-url=https://web.archive.org/web/20260422170955/https://delistedgames.com/codemasters-old-dirt-and-grid-titles-lose-online-services-on-march-16th-2026/ |url-status=live }}</ref>
+|-
+| '''''Occupy White Walls'''''
+| [[Windows|WIN]]
+| [[Art game|Art]]
+| colspan="2" | Kultura
+| <ref>{{Cite web |date=2026-02-15 |title=Occupy White Walls – Goodbye, and Thanks for All the Fish – Steam News |url=https://store.steampowered.com/news/app/876160/view/503976001435336921 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=June 5, 2026 |archive-url=https://web.archive.org/web/20260605164543/https://store.steampowered.com/news/app/876160/view/503976001435336921 |url-status=live }}</ref>
+|-
+| {{sort|Finals|''[[The Finals]]''}}
+| [[PS4]]
+| [[First-person shooter|FPS]]
+| colspan="2" | [[Embark Studios]]
+| {{dts|March 18, 2026}}
+| <ref>{{Cite web|last=Romano|first=Sal|title=THE FINALS for PS4 to end service on March 18, 2026|url=https://www.gematsu.com/2025/11/the-finals-for-ps4-to-end-service-on-march-18-2026|website=Gematsu|date=November 18, 2025|access-date=November 23, 2025|archive-date=January 31, 2026|archive-url=https://web.archive.org/web/20260131210805/https://www.gematsu.com/2025/11/the-finals-for-ps4-to-end-service-on-march-18-2026|url-status=dead}}</ref>
+|-
+| '''''[[Real Racing 3]]'''''
+| [[iOS]], [[Android (operating system)|DROID]]
+| [[Racing video game|Racing]]
+| [[Firemonkeys Studios]], [[EA Mobile]]
+| [[Electronic Arts]]
+| {{dts|March 20, 2026}}
+| <ref>{{Cite web |last=Florea |first=Ciprian |date=2025-12-19 |title=Real Racing 3 Is Officially Shutting Down After 13 Years |url=https://www.autoevolution.com/news/real-racing-3-is-officially-shutting-down-after-13-years-262886.html |access-date=2026-04-13 |website=autoevolution |language=en |archive-date=April 14, 2026 |archive-url=https://web.archive.org/web/20260414125556/https://www.autoevolution.com/news/real-racing-3-is-officially-shutting-down-after-13-years-262886.html |url-status=live }}</ref>
+|-
+| '''''PUBG: Blindspot'''''
+| [[Windows|WIN]]
+| [[Tactical shooter]]
+| ARC Team
+| [[PUBG Studios|PUBG Corporation]]
+| {{dts|March 30, 2026}}
+| <ref>{{Cite web |last=ShawnS |date=2026-03-27 |title=PUBG: Blindspot shutting down on March 30th not two months after release |url=https://delistedgames.com/pubg-blindspot-shutting-down-on-march-30th-not-two-months-after-release/ |access-date=2026-03-28 |website=Delisted Games |language=en-US |archive-date=March 28, 2026 |archive-url=https://web.archive.org/web/20260328152821/https://delistedgames.com/pubg-blindspot-shutting-down-on-march-30th-not-two-months-after-release/ |url-status=live }}</ref>
+|-
+| '''''[[WWE 2K24]]'''''
+| [[Windows|WIN]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| rowspan="2"| [[Sports video game|Sports]]
+| [[Visual Concepts]]
+| [[2K (company)|2K]]
+| rowspan="4" | {{dts|March 31, 2026}}
+| <ref>{{Cite web |date=2025-12-08 |title=WWE 2K24: Server Sunset |url=https://support.wwe2k.com/hc/en-us/articles/47204260834323-WWE-2K24-Server-Sunset |access-date=2026-03-19 |website=WWE 2K Support |language=en-US |archive-date=April 24, 2026 |archive-url=https://web.archive.org/web/20260424120453/https://support.wwe2k.com/hc/en-us/articles/47204260834323-WWE-2K24-Server-Sunset |url-status=live }}</ref>
+|-
+| '''''[[WBSC eBaseball: Power Pros]]'''''
+| [[Nintendo Switch|NS]], [[PS4]]
+| [[Konami]], Joymoa
+| {{vgrelease|JP|[[Konami]]|WW|[[2K (company)|2K]]}}
+| <ref>{{Cite web|url=https://www.wbsc.org/en/news/thank-you-to-the-wbsc-ebaseball-power-pros-community|title=Thank You to the WBSC eBASEBALL™: POWER PROS Community|website=World Baseball Softball Confederation|date=January 12, 2026|access-date=March 24, 2026|archive-date=February 25, 2026|archive-url=https://web.archive.org/web/20260225150358/https://www.wbsc.org/en/news/thank-you-to-the-wbsc-ebaseball-power-pros-community|url-status=live}}</ref>
+|-
+| '''''Zombie Army VR'''''
+| [[Microsoft Windows|WIN]], [[PS4]], [[Meta Quest|Quest]]
+| [[First-person shooter|FPS]], [[Survival horror]]
+| Rebellion, Xtended Realities
+| Rebellion
+| <ref>{{Cite web |last=ShawnS |date=2026-02-28 |title=Zombie Army VR losing online co-op at the end of March |url=https://delistedgames.com/zombie-army-vr-losing-online-co-op-at-the-end-of-march/ |access-date=2026-04-02 |website=Delisted Games |language=en-US |archive-date=April 2, 2026 |archive-url=https://web.archive.org/web/20260402140412/https://delistedgames.com/zombie-army-vr-losing-online-co-op-at-the-end-of-march/ |url-status=live }}</ref>
+|-
+| '''''INVERSE'''''
+| rowspan="3" | [[Windows|WIN]]
+| [[Horror game|Horror]] 
+| colspan="2" | MASSVR
+|<ref>{{Cite web |date=2026-02-09 |title=INVERSE – Server Shutdown Announcement – Thank You for Playing – Steam News |url=https://store.steampowered.com/news/app/2385520/view/514108283093517535 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=February 15, 2026 |archive-url=https://web.archive.org/web/20260215221434/https://store.steampowered.com/news/app/2385520/view/514108283093517535 |url-status=live }}</ref>
+|-
+| '''''DuoQ'''''
+| [[FPS game|FPS]], [[Dating sim]] 
+| The Duo Crew
+| USC Games
+| {{dts|April 1, 2026}}
+| <ref>{{cite web |title=DuoQ – Temporary Server Shutdown (3/31 – Mid June) – Steam News |url=https://store.steampowered.com/news/app/3677620/view/514112899232302207 |website=[[Steam (service)|Steam]] |date=March 31, 2026 |access-date=April 24, 2026 |archive-date=April 1, 2026 |archive-url=https://web.archive.org/web/20260401145158/https://store.steampowered.com/news/app/3677620/view/514112899232302207 |url-status=live }}</ref>
+|-
+| '''''Rift Investigations'''''
+| [[RPG game|RPG]]
+| colspan="2" | fp32.ai
+| {{dts|April 4, 2026}}
+| <ref>{{Cite web |date=2026-03-04 |title=Rift Investigations – Rift Investigations is retiring – Steam News |url=https://store.steampowered.com/news/app/4149540/view/508481320139096194 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 28, 2026 |archive-url=https://web.archive.org/web/20260428125430/https://store.steampowered.com/news/app/4149540/view/508481320139096194 |url-status=live }}</ref>
+|-
+| '''''FRENZIES'''''
+| [[Meta Quest|Quest]]
+| [[Shooter game|Shooter]]
+| colspan="2" | nDreams
+| {{dts|April 7, 2026}}
+|<ref>{{Cite web |last=ShawnS |date=2026-03-24 |title=Meta VR shooter, FRENZIES, shutting down on April 7th |url=https://delistedgames.com/meta-vr-shooter-frenzies-shutting-down-on-april-7th/ |access-date=2026-04-24 |website=Delisted Games |language=en-US |archive-date=April 27, 2026 |archive-url=https://web.archive.org/web/20260427004905/https://delistedgames.com/meta-vr-shooter-frenzies-shutting-down-on-april-7th/ |url-status=live }}</ref>
+|-
+| ''[[Genshin Impact]]''
+| [[PS4]]
+| [[Action RPG]]
+| [[miHoYo]]
+| [[HoYoverse]]
+| {{dts|April 8, 2026}}
+| <ref>{{cite web |title=Notice on the Removal and Discontinuation of Updates for Genshin Impact on PS4® |url=https://www.hoyolab.com/article/40408849 |website=[[HoYoLAB]] |date=August 6, 2025 |access-date=September 4, 2025 |language=en |archive-date=August 6, 2025 |archive-url=https://web.archive.org/web/20250806122822/https://www.hoyolab.com/article/40408849 |url-status=live }}</ref>
+|-
+| '''''[[King of Meat]]'''''
+| [[Microsoft Windows|WIN]], [[PS5]], [[Xbox Series X/S|XBX/S]]
+| [[Action game|Action]]
+| Glowmade
+| [[Amazon Games]]
+| {{dts|April 9, 2026}}
+| <ref>{{cite web|last=Romano|first=Sal|url=https://www.gematsu.com/2026/02/king-of-meat-to-end-service-on-april-9-all-purchases-to-be-refunded|title=King of Meat to end service on April 9; all purchases to be refunded|work=Gematsu|date=February 23, 2026|access-date=March 13, 2026|archive-date=March 7, 2026|archive-url=https://web.archive.org/web/20260307151733/https://www.gematsu.com/2026/02/king-of-meat-to-end-service-on-april-9-all-purchases-to-be-refunded|url-status=live}}</ref>
+|-
+| ''[[Fortnite]]: '''[[Fortnite Ballistic|Ballistic]]'''''
+| rowspan="2" | [[Windows|WIN]], [[MacOS|OSX]], [[Nintendo Switch|NS]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]], [[Android (operating system)|DROID]]
+| [[First-person shooter|FPS]]
+| colspan="2" | [[Epic Games]]
+| rowspan="2" | {{dts|April 16, 2026}}
+| <ref name="fortnite-shutdown">{{Cite web |title=Fortnite Is Closing Ballistic, Rocket Racing, and Festival Battle Stage {{!}} Restart |url=https://www.restart.run/articles/fortnite-is-closing-ballistic-rocket-racing-and-festival-battle-stage |access-date=2026-03-25 |website=www.restart.run |language=en |archive-date=April 15, 2026 |archive-url=https://web.archive.org/web/20260415200541/https://www.restart.run/articles/fortnite-is-closing-ballistic-rocket-racing-and-festival-battle-stage |url-status=live }}</ref>
+|-
+| ''[[Fortnite]]: '''[[Fortnite Festival|Battle Stage]]'''''
+| [[Rhythm game|Rhythm]]
+| [[Harmonix]]
+| [[Epic Games]]
+| <ref name="fortnite-shutdown"/>
+|-
+| '''''[[Call of Duty: Warzone Mobile]]'''''
+| [[iOS]], [[Android (operating system)|DROID]] 
+| [[FPS game|FPS]]
+| colspan="2" | [[Activision]]
+| {{dts|April 17, 2026}}
+| <ref>{{Cite web |title=Call of Duty: Warzone Mobile Service Changes |url=https://support.activision.com/warzone-mobile/articles/warzone-mobile-service-changes |access-date=2026-05-08 |website=support.activision.com |language=en |archive-date=August 31, 2025 |archive-url=https://web.archive.org/web/20250831213449/https://support.activision.com/warzone-mobile/articles/warzone-mobile-service-changes |url-status=live }}</ref>
+|-
+| '''''[[Granblue Fantasy Versus|Granblue Fantasy: Versus]]''''' 
+| [[Windows|WIN]], [[PS4]]
+| [[RPG game|RPG]]
+| [[Arc System Works]]
+| Cygames
+| {{dts|April 20, 2026}}
+| <ref>{{Cite web |title=Server Downscaling and Restrictions to Online Features in Granblue Fantasy: Versus – News {{!}} Granblue Fantasy: Versus |url=https://granbluefantasyvs.com/news/2026/01/19/server-downscaling-and-restrictions-to-online-features-in-granblue-fantasy-versus/ |access-date=2026-04-27 |language=en-US |archive-date=February 17, 2026 |archive-url=https://web.archive.org/web/20260217235245/https://granbluefantasyvs.com/news/2026/01/19/server-downscaling-and-restrictions-to-online-features-in-granblue-fantasy-versus/ |url-status=live }}</ref>
+|-
+| '''''R2Beat'''''
+|[[Windows|WIN]]
+| [[Rhythm game|Rhythm]], [[Racing video game|Racing]]
+| colspan="2" | Valofe
+| {{dts|April 23, 2026}}
+| <ref>{{Cite web |last=ShawnS |date=2026-01-23 |title=Already delisted, R2BEAT service shuts down on April 23rd |url=https://delistedgames.com/already-delisted-r2beat-service-shuts-down-on-april-23rd/ |access-date=2026-04-16 |website=Delisted Games |language=en-US |archive-date=April 20, 2026 |archive-url=https://web.archive.org/web/20260420221459/https://delistedgames.com/already-delisted-r2beat-service-shuts-down-on-april-23rd/ |url-status=live }}</ref>
+|-
+| '''''[[Vampire: The Masquerade – Bloodhunt]]'''''
+| [[Microsoft Windows|WIN]], [[PS5]]
+| [[Battle royale game|Battle royale]]
+| colspan="2" | Sharkmob
+| rowspan="3" | {{dts|April 28, 2026}}
+| <ref>{{Cite web|last=Romano|first=Sal|title=Vampire: The Masquerade – Bloodhunt to end service on April 28, 2026|url=https://www.gematsu.com/2025/10/vampire-the-masquerade-bloodhunt-to-end-service-on-april-28-2026|website=Gematsu|date=October 27, 2025|access-date=October 27, 2025|archive-date=February 9, 2026|archive-url=https://web.archive.org/web/20260209122721/https://www.gematsu.com/2025/10/vampire-the-masquerade-bloodhunt-to-end-service-on-april-28-2026|url-status=live}}</ref>
+|-
+| ''[[Dragon Age: Inquisition]]''
+| rowspan="2" | [[PS3]]
+| [[Action role-playing game|Action RPG]]
+| [[BioWare]]
+| rowspan="2"| [[Electronic Arts]]
+| <ref>{{Cite web |last=ShawnS |date=2026-03-17 |title=Dragon Age: Inquisition loses multiplayer services on PlayStation 3 on April 28th |url=https://delistedgames.com/dragon-age-inquisition-loses-multiplayer-services-on-playstation-3-on-april-28th/ |access-date=2026-03-19 |website=Delisted Games |language=en-US |archive-date=March 17, 2026 |archive-url=https://web.archive.org/web/20260317142705/https://delistedgames.com/dragon-age-inquisition-loses-multiplayer-services-on-playstation-3-on-april-28th/ |url-status=live }}</ref>
+|-
+| ''[[Plants vs. Zombies: Garden Warfare]]''
+| [[Third-person shooter|TPS]]
+| [[PopCap Vancouver]]
+| <ref>{{Cite web |last=ShawnS |date=2026-02-28 |title=Plants vs. Zombies Garden Warfare shutting down on PlayStation 3 on April 28th |url=https://delistedgames.com/plants-vs-zombies-garden-warfare-shutting-down-on-playstation-3-on-april-28th/ |access-date=2026-03-19 |website=Delisted Games |language=en-US |archive-date=March 3, 2026 |archive-url=https://web.archive.org/web/20260303064430/https://delistedgames.com/plants-vs-zombies-garden-warfare-shutting-down-on-playstation-3-on-april-28th/ |url-status=live }}</ref>
+|-
+| '''''CounterSide'''''
+| [[IOS|DROID, iOS]], [[Windows|WIN]]
+| [[RPG game|RPG]]
+| colspan="2" | StudiobSide
+| {{dts|April 29, 2026}}
+|<ref>{{Cite web |title=[Dev Notes #46] April 2026 |url=https://counterside.com/ |access-date=2026-04-28 |website=counterside.com |language=ko-KR and en-US |archive-date=April 22, 2026 |archive-url=https://web.archive.org/web/20260422104715/https://counterside.com/ |url-status=live }}</ref>
+|-
+| '''''Dragon Arena'''''
+| rowspan="2" | [[Windows|WIN]]
+| rowspan="2" | [[MOBA]]
+| colspan="2" rowspan="2" | EOAG Games
+| rowspan="6" | {{dts|April 30, 2026}}
+| <ref>{{cite web |title=Dragon Arena – Service Termination Notice – Steam News |url=https://store.steampowered.com/news/app/4371940/view/519744754933564340? |website=[[Steam (service)|Steam]] |date=April 23, 2026 |access-date=April 24, 2026 |archive-date=April 24, 2026 |archive-url=https://web.archive.org/web/20260424174445/https://store.steampowered.com/news/app/4371940/view/519744754933564340 |url-status=live }}</ref>
+|-
+| '''''Raid One: 1 vs 5 Online Boss Battle'''''
+| <ref>{{cite web |title=Raid One : 1 vs 5 Online Boss Battle – Service Termination Notice – Steam News |url=https://store.steampowered.com/news/app/3896480/view/527626054279365315 |website=[[Steam (service)|Steam]] |date=April 23, 2026 |access-date=April 24, 2026 |archive-date=April 24, 2026 |archive-url=https://web.archive.org/web/20260424213433/https://store.steampowered.com/news/app/3896480/view/527626054279365315 |url-status=live }}</ref>
+|-
+| '''''Warhammer 40,000: Warpforge'''''
+| [[IOS|DROID, iOS]], [[Windows|WIN]]
+| [[DCCG]]
+| colspan="2" | Everguild
+| <ref>{{Cite web |date=2026-03-02 |title=Thank You – Warpforge |work=Warpforge |url=https://www.warpforge40k.com/thank-you/ |access-date=2026-04-24 |language=en-GB |archive-date=April 26, 2026 |archive-url=https://web.archive.org/web/20260426182202/https://www.warpforge40k.com/thank-you/ |url-status=live }}</ref>
+|-
+| ''[[Wildgate]]'' ''(China)''
+| rowspan="7" | [[Windows|WIN]]
+| [[Shooter game|Shooter]]
+| Moonshot Games
+| Netease
+| <ref>{{Cite web |title=关于《无主星渊》中国区服务调整公告 / UPCOMING WILDGATE CHINA SERVICE CHANGES |url=https://store.playwildgate.com/#%E5%85%B3%E4%BA%8E%E3%80%8A%E6%97%A0%E4%B8%BB%E6%98%9F%E6%B8%8A%E3%80%8B%E4%B8%AD%E5%9B%BD%E5%8C%BA%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4%E5%85%AC%E5%91%8A-/-upcoming-wildgate-china-service-changes-12128-096780 |access-date=2026-04-24 |website=store.playwildgate.com |language=Chinese, English |archive-date=April 25, 2026 |archive-url=https://web.archive.org/web/20260425195826/https://store.playwildgate.com/#%E5%85%B3%E4%BA%8E%E3%80%8A%E6%97%A0%E4%B8%BB%E6%98%9F%E6%B8%8A%E3%80%8B%E4%B8%AD%E5%9B%BD%E5%8C%BA%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4%E5%85%AC%E5%91%8A-/-upcoming-wildgate-china-service-changes-12128-096780 |url-status=live }}</ref>
+|-
+| ''Striden''
+| rowspan="3" | [[Sandbox game|Sandbox]]
+| 5 Fortress
+| Yahaha Games
+| <ref>{{cite web |title=STRIDEN – Development of Striden Comes to an End – Steam News |url=https://store.steampowered.com/news/app/2052970/view/491595354293143941 |website=[[Steam (service)|Steam]] |date=April 6, 2026 |access-date=April 24, 2026 |archive-date=April 25, 2026 |archive-url=https://web.archive.org/web/20260425100125/https://store.steampowered.com/news/app/2052970/view/491595354293143941 |url-status=live }}</ref>
+|-
+| '''''[[Stormgate]]'''''
+| colspan="2" | Frost Giant Studios
+| <ref>{{Cite web |last=ShawnS |date=2026-04-01 |title=Stormgate loses online features at the end of April, offline mode upcoming |url=https://delistedgames.com/stormgate-loses-online-features-at-the-end-of-april-offline-mode-upcoming/ |access-date=2026-04-24 |website=Delisted Games |language=en-US |archive-date=April 28, 2026 |archive-url=https://web.archive.org/web/20260428180954/https://delistedgames.com/stormgate-loses-online-features-at-the-end-of-april-offline-mode-upcoming/ |url-status=live }}</ref>
+|-
+| '''''Bobcos'''''
+| colspan="2" | Phoave
+| {{dts|May 1, 2026}}
+| <ref>{{Cite web |date=2026-04-16 |title=Bobcos – Bobco's server will be shut down as of May 1st. – Steam News |url=https://store.steampowered.com/news/app/3638890/view/498352021985821015 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 29, 2026 |archive-url=https://web.archive.org/web/20260429221932/https://store.steampowered.com/news/app/3638890/view/498352021985821015 |url-status=live }}</ref>
+|-
+| '''''Faehnor Online'''''
+| [[MMO]]
+| colspan="2" | Wyrd Ark
+| {{dts|May 3, 2026}}
+| <ref>{{Cite web |date=2026-04-26 |title=Faehnor Online – Fermeture – Steam News |url=https://store.steampowered.com/news/app/4314280/view/494974956983026540 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=April 27, 2026 |archive-url=https://web.archive.org/web/20260427053033/https://store.steampowered.com/news/app/4314280/view/494974956983026540 |url-status=live }}</ref>
+|-
+| '''''Tombstone MMO'''''
+| [[MMOPRG]]
+| Well Bucket
+| RedTigerSpread
+| {{dts|May 5, 2026}}
+| <ref>{{Cite web |date=2026-04-27 |title=Tombstone MMO – Tombstone is riding off into the sunset. – Steam News |url=https://store.steampowered.com/news/app/2796800/view/497226756796711856 |access-date=2026-04-28 |website=store.steampowered.com |language=en |archive-date=April 27, 2026 |archive-url=https://web.archive.org/web/20260427152017/https://store.steampowered.com/news/app/2796800/view/497226756796711856 |url-status=live }}</ref>
+|-
+| '''''{{sort|Cube, Save Us|The Cube, Save Us}}'''''
+| [[Third-person shooter|TPS]]
+| colspan="2" | XLGames
+| {{dts|May 8, 2026}}
+| <ref>{{cite web |last=Walker |first=John |title=Sci-Fi Extraction Shooter Lasted Three Weeks Before Announcing Shutdown |url=https://kotaku.com/the-cube-save-us-live-service-closure-extraction-shooter-2000685769 |website=[[Kotaku]] |date=April 8, 2026 |access-date=April 19, 2026 |quote=The Cube, Save Us…will have its end of the story on May 8, 2026. |archive-date=April 9, 2026 |archive-url=https://web.archive.org/web/20260409130847/https://kotaku.com/the-cube-save-us-live-service-closure-extraction-shooter-2000685769 |url-status=live }}</ref>
+|-
+| '''''Ayakashi Rise'''''
+| rowspan="3" | [[Android (operating system)|DROID]], [[iOS]]
+| rowspan="3" | [[Role-playing video game|RPG]]
+| colspan="2" rowspan="3" | Clover Games
+| rowspan="3" | {{dts|May 9, 2026}}
+| <ref name="clover games bankrupt">{{cite web |last=Kim |first=Donghwi "Kobee" |title=Clover Games Files for Bankruptcy and Announces Service Termination |url=https://www.invenglobal.com/articles/20739/clover-games-files-for-bankruptcy-and-announces-service-termination |website=[[:ko:인벤|Inven]]Global |date=April 9, 2026 |access-date=April 21, 2026 |quote=Consequently, all games currently serviced by the company will be shut down on May 9.}}</ref>
+|-
+| '''''Heaven Hells'''''
+| <ref name="clover games bankrupt" />
+|-
+| '''''Lord of Heroes'''''
+| <ref name="clover games bankrupt" />
+|-
+| '''''Push3'''''
+| rowspan="4" | [[Windows|WIN]]
+| [[Puzzle video game|Puzzle]]
+| colspan="2" rowspan="3" | Torii Gate
+| rowspan="3" | {{dts|May 11, 2026}}
+| <ref>{{cite web |author=The Torii Gate Studios' Team |title=Push³ – Important Update: Service Closure Announcement – Steam News |url=https://store.steampowered.com/news/app/3443020/view/678497276169028539 |website=[[Steam (service)|Steam]] |access-date=May 5, 2026 |date=May 4, 2026 |quote=This means that hosted servers and any online features will no longer be accessible after May 11th 2026. |archive-date=July 7, 2026 |archive-url=https://web.archive.org/web/20260707143211/https://store.steampowered.com/news/app/3443020/view/678497276169028539 |url-status=live }}</ref>
+|-
+| '''''Forsaken Island'''''
+| rowspan="2" | [[Survival]]
+| <ref>{{cite web |author=The Torii Gate Studios' Team |title=Forsaken Island – Important Update: Service Closure Announcement – Steam News |url=https://store.steampowered.com/news/app/3460530/view/696511674679559117 |website=[[Steam (service)|Steam]] |access-date=May 5, 2026 |date=May 4, 2026 |quote=This means that hosted servers and any online features will no longer be accessible after May 11th 2026. |archive-date=July 7, 2026 |archive-url=https://web.archive.org/web/20260707143211/https://store.steampowered.com/news/app/3460530/view/696511674679559117 |url-status=live}}</ref>
+|-
+| '''''Stone Age'''''
+| <ref>{{cite web |author=The Torii Gate Studios' Team |title=Stone Age – Important Update: Service Closure Announcement – Steam News |url=https://store.steampowered.com/news/app/3441060/view/662734677473231736? |website=[[Steam (service)|Steam]] |access-date=May 5, 2026 |date=May 4, 2026 |quote=This means that hosted servers and any online features will no longer be accessible after May 11th 2026.}}</ref>
+|-
+| '''''Village Heroes'''''
+| [[MMO]]
+| colspan="2" | CUNX
+| {{dts|May 18, 2026}}
+|<ref>{{Cite web |date=2026-03-18 |title=Village Heroes – Notice of Service Termination for Village Heroes – Steam News |url=https://store.steampowered.com/news/app/2003640/view/533252382395465784 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=May 18, 2026 |archive-url=https://web.archive.org/web/20260518102517/https://store.steampowered.com/news/app/2003640/view/533252382395465784 |url-status=live }}</ref>
+|-
+| '''''Chrono Sword'' (Early access)'''
+| [[Windows|WIN]], [[Nintendo Switch|NS]], [[PlayStation 4|PS4]], [[PlayStation 5|PS5]], [[Xbox One|XBO]], [[Xbox Series X and Series S|XBX/S]]
+| [[Soulslike]], [[Action role-playing game|Action RPG]]
+| 21c.Ducks
+| CFK
+| {{dts|May 22, 2026}}
+| <ref name="chrono-sword" />
+|-
+| [[Warface|'''''Warface: Clutch''''']]
+| rowspan="5" | [[Windows|WIN]]
+| [[First-person shooter|FPS]]
+| [[Crytek Kiev]], Blackwood Games
+| {{vgrelease|CIS|Astrum Entertainment|WW|[[MY.GAMES]]}}
+| {{dts|May 27, 2026}}
+| <ref name="warface-shutdown">{{Cite web|last=Chalk|first=Andy|date=2026-03-11|title=More than 15 years after it was revealed to the world, the game once envisioned as Crytek's big move into the online military shooter scene is finally closing|url=https://www.pcgamer.com/games/fps/more-than-15-years-after-it-was-revealed-to-the-world-the-game-once-envisioned-as-cryteks-big-move-into-the-online-military-shooter-scene-is-finally-closing/|access-date=2026-03-24|website=PC Gamer}}</ref>
+|-
+| '''''Source Wars'''''
+| [[MMO]]
+| colspan="2" | YD Games
+| rowspan="2" |{{dts|May 30, 2026}}
+| <ref>{{Cite web |date=2026-04-09 |title=源战役 – 关于游戏关闭充值及下架通知 – Steam News |url=https://store.steampowered.com/news/app/2996090/view/525372985502075608 |access-date=2026-04-24 |website=store.steampowered.com |language=Chinese |archive-date=April 10, 2026 |archive-url=https://web.archive.org/web/20260410165950/https://store.steampowered.com/news/app/2996090/view/525372985502075608 |url-status=live }}</ref>
+|-
+| '''''Match Gem 99'''''
+| [[Battle royale game|Battle royale]], [[Match-3 video game|Match-3]] 
+| colspan="2" | Minimum Studio Corp
+| <ref>{{Cite web |date=2026-02-02 |title=Match Gem 99 – [Notice] Service Termination & Future Single-Player Update – Steam News |url=https://store.steampowered.com/news/app/2504620/view/506226349467240046 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=March 11, 2026 |archive-url=https://web.archive.org/web/20260311141112/https://store.steampowered.com/news/app/2504620/view/506226349467240046 |url-status=live }}</ref>
+|-
+| '''''Ninja Party'''''
+| [[Beat 'em up]]
+| colspan="2" | Nekki
+| rowspan="2" | {{dts|May 31, 2026}}
+| <ref>{{Cite web |date=2026-03-05 |title=Ninja Party – THE FINAL CHAPTER – Steam News |url=https://store.steampowered.com/news/app/3186180/view/533251118084391407 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 25, 2026 |archive-url=https://web.archive.org/web/20260425155658/https://store.steampowered.com/news/app/3186180/view/533251118084391407 |url-status=live }}</ref>
+|-
+| ''Stagdraft''{{efn|Only affects EU and Singapore servers and going forward the US server will be the main server}}
+| [[Hack and slash]]
+| colspan="2" | SteakSoft
+| <ref>{{Cite web |date=2026-04-30 |title=Stagdraft – We're officially shutting down EU and SGP Server – Steam News |url=https://store.steampowered.com/news/app/2128540/view/532127750939478641 |access-date=2026-05-04 |website=store.steampowered.com |language=en}}</ref>
+|-
+| [[Rec Room (video game)|'''''Rec Room''''']]
+| [[Windows|WIN]], [[MacOS|OSX]], [[Nintendo Switch|NS]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]], [[Android (operating system)|DROID]], [[iOS]]
+| [[Sandbox game|Sandbox]]
+| colspan="2" | Against Gravity
+| rowspan="4" | {{dts|June 1, 2026}}
+| <ref>{{Cite web |date=2026-03-30 |title=School's Out for Rec Room |work= ‎|url=https://blog.recroom.com/posts/schools-out-for-rec-room |access-date=2026-04-02 |language=en-US |archive-date=April 2, 2026 |archive-url=https://web.archive.org/web/20260402163508/https://blog.recroom.com/posts/schools-out-for-rec-room |url-status=live }}</ref>
+|-
+| '''''Mage Noir – Infinity''''' 
+| [[Microsoft Windows|WIN]]
+| [[Digital collectible card game|DCCG]]
+| colspan="2" | Double Combo Games
+| <ref>{{Cite web |date=2026-03-06 |title=Mage Noir – Infinity – Mage Noir – Infinity is coming to an end – Steam News |url=https://store.steampowered.com/news/app/1542140/view/526495718648579058 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 28, 2026 |archive-url=https://web.archive.org/web/20260428192945/https://store.steampowered.com/news/app/1542140/view/526495718648579058 |url-status=live }}</ref>
+|-
+| ''[[Pinball M]]''{{efn|name=Pinball|Only affects updates and new seasonal content}}
+| rowspan="2" | [[PS4]], [[Xbox One|XBO]]
+| rowspan="2" | [[Pinball video game|Pinball]] 
+| colspan="2" rowspan="2" | [[Zen Studios]]
+| <ref name=":0">{{Cite web |date=2026-03-12 |title=Important Pinball Updates |url=https://zenstudios.com/news/important-pinball-updates/ |access-date=2026-04-02 |website=Zen Studios |language=en-US}}</ref>
+|-
+| [[Pinball FX (2023 video game)|''Pinball FX'']]{{efn|name=Pinball}}
+| <ref name=":0" />
+|-
+| '''''Blade & Soul Heroes'''''
+| [[Windows|WIN]], [[Android (operating system)|DROID]], [[iOS]]
+| [[MMO]]
+| colspan="2" | NCSoft
+| {{dts|June 16, 2026}}
+| <ref>{{Cite web |title=Blade & Soul Heroes |url=https://heroes.plaync.com/en-us/board/heroesnotice/view?articleId=69afa843088af7222b91ebda |access-date=2026-04-24 |website=Blade & Soul Heroes |language=en |archive-date=April 22, 2026 |archive-url=https://web.archive.org/web/20260422125310/https://heroes.plaync.com/en-us/board/heroesnotice/view?articleId=69afa843088af7222b91ebda |url-status=live }}</ref>
+|- 
+| '''''Spellcasters Chronicles'' (Early access)''' 
+| [[Windows|WIN]]
+| [[MOBA]], [[Action game|Action]], [[Strategy video game|Strategy]]
+| colspan="2" | [[Quantic Dream]]
+| {{dts|June 19, 2026}}
+| <ref name="spellcasters-chronicles-discontinued"/>
+|-
+| '''''Soccer Clubs'''''
+| [[Windows|WIN]]
+| [[Sports video game|Sports]] 
+| colspan="2" | Beijing Crazy Sports Industry Management Co., Ltd 
+| {{dts|June 21, 2026}}
+|<ref>{{Cite web |date=2026-04-19 |title=Soccer Clubs – Game shutdown announcement – Steam News |url=https://store.steampowered.com/news/app/2187660/view/570409712688824886 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 20, 2026 |archive-url=https://web.archive.org/web/20260420152719/https://store.steampowered.com/news/app/2187660/view/570409712688824886 |url-status=live }}</ref>
+|-
+| ''[[Battlefield Hardline]]''
+| [[PS4]], [[Xbox One|XBO]]
+| [[First-person shooter|FPS]]
+| [[Visceral Games]]
+| [[Electronic Arts]]
+| {{dts|June 22, 2026}}
+| <ref>{{Cite web|last=Makuch|first=Eddie|url=https://www.gamespot.com/articles/one-of-the-most-controversial-battlefield-games-is-shutting-down-on-consoles-soon/1100-6538954/|title=One Of The Most Controversial Battlefield Games Is Shutting Down On Consoles Soon|work=Gamespot|date=March 23, 2026|access-date=March 24, 2026|archive-date=March 24, 2026|archive-url=https://web.archive.org/web/20260324154440/https://www.gamespot.com/articles/one-of-the-most-controversial-battlefield-games-is-shutting-down-on-consoles-soon/1100-6538954/|url-status=live}}</ref>
+|-
+| '''''[[Plants vs. Zombies (video game)#Mobile phone versions|Plants vs. Zombies HD]]'''''
+| [[iOS]]
+| [[Tower defense]]
+| colspan="2" | [[Electronic Arts]]
+| {{dts|June 24, 2026}}
+| <ref>{{Cite web |last=Piletskiy |first=Boris |date=2026-04-05 |title=After 17 years, EA is shutting down Plants vs. Zombies HD |url=https://ixbt.games/en/news/2026/04/05/spustia-17-let-ea-zakryvaet-plants-vs-zombies-hd.html |access-date=2026-04-13 |website=IXBT.games |language=en |archive-date=April 6, 2026 |archive-url=https://web.archive.org/web/20260406004634/https://ixbt.games/en/news/2026/04/05/spustia-17-let-ea-zakryvaet-plants-vs-zombies-hd.html |url-status=live }}</ref>
+|-
+| '''''ASTRA: Knights of Veda'''''
+| rowspan="2" | [[Windows|WIN]], [[Android (operating system)|DROID]], [[iOS]]
+| [[Role-playing game|RPG]]
+| colspan="2" | FLINT
+| {{dts|June 26, 2026}}
+| <ref>{{Cite web |title="ASTRA: Knights of Veda" End of Service Notice |url=https://astra.hybeim.com/en/news/notice/2504 |access-date=2026-04-24 |website=astra.hybeim.com |language=ko}}</ref>
+|-
+| '''''Blade & Soul 2'''''
+| [[MMORPG]]
+| colspan="2" | [[NCSoft]]
+| rowspan="4" | {{dts|June 30, 2026}}
+| <ref>{{Cite web |last=Kim |first=Seungjun |date=2025-12-17 |title=엔씨소프트 '블레이드 & 소울 2' 서비스 종료 "전략적 판단" |url=https://www.thisisgame.com/articles/409691 |access-date=2026-04-13 |website=ThisIsGame |language= |archive-date=December 17, 2025 |archive-url=https://web.archive.org/web/20251217102832/https://www.thisisgame.com/articles/409691 |url-status=live }}</ref>
+|-
+| '''''[[Link! Like! Love Live!]]'''''
+| [[Android (operating system)|DROID]], [[iOS]]
+| [[Rhythm game|Rhythm]]
+| colspan="2" | ODD No.
+| <ref>{{cite web |author= Chihiro |date= 6 April 2026 |title= 「Link！Like！ラブライブ！」，6月30日12：00をもってサービス終了 |url= https://www.4gamer.net/games/682/G068214/20260406033/ |website= [[4Gamer.net]] |location=  |publisher=  |access-date= 15 April 2026 |archive-date= April 7, 2026 |archive-url= https://web.archive.org/web/20260407210919/https://www.4gamer.net/games/682/G068214/20260406033/ |url-status= live }}</ref>
+|-
+| '''''{{sort|Elder Scrolls|[[The Elder Scrolls: Blades]]}}'''''
+| [[Nintendo Switch|NS]], [[iOS]], [[Android (operating system)|DROID]]
+| [[Action RPG]]
+| [[Bethesda Game Studios]]
+| [[Bethesda Softworks]]
+| <ref>{{cite web|last=Wagner|first=Justin|url=https://www.pcgamer.com/games/the-elder-scrolls/elder-scrolls-mobile-spinoff-blades-is-shutting-down-this-summer-after-eight-years-but-at-least-all-its-store-items-are-ultra-cheap-now/|title=Elder Scrolls mobile spinoff Blades is shutting down this summer after eight years, but at least all its store items are ultra-cheap now|work=[[PC Gamer]]|date=March 28, 2026|access-date=March 28, 2026|archive-date=March 28, 2026|archive-url=https://web.archive.org/web/20260328180151/https://www.pcgamer.com/games/the-elder-scrolls/elder-scrolls-mobile-spinoff-blades-is-shutting-down-this-summer-after-eight-years-but-at-least-all-its-store-items-are-ultra-cheap-now/|url-status=live}}</ref>
+|-
+| '''''[[Shadowverse]]'''''
+| [[Windows|WIN]], [[Android (operating system)|DROID]], [[iOS]]
+| [[Digital collectible card game|DCCG]]
+| colspan="2"| Cygames
+| <ref>{{Cite web |title=End of Service for Shadowverse |url=https://shadowverse.com/news/?announce_id=3337 |access-date=2026-03-30 |website=Shadowverse |language=en |archive-date=June 18, 2026 |archive-url=https://web.archive.org/web/20260618064201/https://shadowverse.com/news/?announce_id=3337 |url-status=live }}</ref>
+|-
+| '''''League of Angels – Heaven’s Fury''''' 
+| rowspan="3" |[[Windows|WIN]]
+| [[Action RPG]]
+| Chengdu Dreamcaller Technology
+| Youzu Singapore
+| {{dts|July 7, 2026}}
+| <ref>{{Cite web |title=Notice of Service Ending |url=https://loahf.gtarcade.com/en/news/5360.html |archive-url=https://web.archive.org/web/20260412014806/https://loahf.gtarcade.com/en/news/5360.html |archive-date=2026-04-12 |access-date=2026-04-24 |website=loahf.gtarcade.com}}</ref>
+|-
+| '''''Skyworld: Kingdom Brawl'''''
+| [[Digital collectible card game|DCCG]]
+| colspan="2" | Vertigo
+| {{dts|July 11, 2026}}
+| <ref>{{Cite web |last=Johnson |first=Mike |date=2026-04-03 |title=Skyworld: Kingdom Brawl To Shut Down In July |url=https://www.uploadvr.com/skyworld-kingdom-brawl-to-shut-down-in-july/ |access-date=2026-04-04 |website=UploadVR |language=en |archive-date=April 4, 2026 |archive-url=https://web.archive.org/web/20260404074942/https://www.uploadvr.com/skyworld-kingdom-brawl-to-shut-down-in-july/ |url-status=live }}</ref>
+|-
+| '''''Legend of Heavenly Destiny'''''
+| [[MMO]]
+| colspan="2" | Cygames
+| {{dts|July 12, 2026}}
+| <ref>{{Cite web |date=2026-04-13 |title=天缘传说 – 《天缘传说》停止运营及服务器关闭公告 – Steam News |url=https://store.steampowered.com/news/app/2993680/view/540009684293128437 |access-date=2026-04-24 |website=store.steampowered.com |language=Chinese |archive-date=April 26, 2026 |archive-url=https://web.archive.org/web/20260426040523/https://store.steampowered.com/news/app/2993680/view/540009684293128437 |url-status=live }}</ref>
+|-
+| '''''[[Madden NFL 23]]'''''
+| [[Windows|WIN]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| [[Sports video game|Sports]]
+| [[EA Tiburon]]
+| [[EA Sports]]
+| {{dts|July 13, 2026}}
+| <ref>{{Cite web |date=2026-01-13 |title=EA shutting down servers of another Xbox game in July 2026 |url=https://www.trueachievements.com/news/madden-nfl-23-servers |access-date=2026-03-19 |website=TrueAchievements |language=en-US |archive-date=January 13, 2026 |archive-url=https://web.archive.org/web/20260113123139/https://www.trueachievements.com/news/madden-nfl-23-servers |url-status=live }}</ref>
+|-
+| '''''Eonica Chess Battle'''''
+| rowspan="3" | [[Windows|WIN]]
+| [[Chess]]
+| colspan="2" | StandArts
+| {{dts|July 23, 2026}}
+| <ref>{{Cite web |date=2026-04-24 |title=Eonica Chess Battle – We are shutting down – Steam News |url=https://store.steampowered.com/news/app/1171040/view/503982156237767511 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=April 24, 2026 |archive-url=https://web.archive.org/web/20260424174346/https://store.steampowered.com/news/app/1171040/view/503982156237767511 |url-status=live }}</ref>
+|-
+| '''''Ancible Online'''''
+| [[MMOPRG]]
+| colspan="2" | The Giants Drink
+| {{dts|July 26, 2026}}
+|<ref>{{Cite web |date=2026-04-27 |title=Ancible Online – Shutting down July 26th, 2026* – Steam News |url=https://store.steampowered.com/news/app/3442160/view/536633253534106510 |access-date=2026-04-28 |website=store.steampowered.com |language=en |archive-date=April 30, 2026 |archive-url=https://web.archive.org/web/20260430133531/https://store.steampowered.com/news/app/3442160/view/536633253534106510 |url-status=live }}</ref>
+|-
+| '''''[[Book of Travels]]'''''
+| [[RPG game|RPG]] 
+| colspan="2" | Might and Delight
+| {{dts|July 31, 2026}}
+| <ref>{{Cite web |date=2026-04-15 |title=Book of Travels – The future of Book of Travels – Steam News |url=https://store.steampowered.com/news/app/1152340/view/531002485037337365 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 29, 2026 |archive-url=https://web.archive.org/web/20260429080025/https://store.steampowered.com/news/app/1152340/view/531002485037337365 |url-status=live }}</ref>
+|-
+| ''[[Apex Legends]]''
+| rowspan="2" | [[Nintendo Switch|NS]]
+| [[Battle royale game|Battle royale]], [[Hero shooter]]
+| [[Respawn Entertainment]], [[Iron Galaxy]]
+| [[Electronic Arts]]
+| {{dts|August 4, 2026}}
+| <ref>{{cite web|last=Romano|first=Sal|url=https://www.gematsu.com/2026/01/apex-legends-for-switch-to-end-service-on-august-4|title=Apex Legends for Switch to end service on August 4|work=Gematsu|date=January 30, 2026|access-date=January 31, 2026|archive-date=March 4, 2026|archive-url=https://web.archive.org/web/20260304040948/https://www.gematsu.com/2026/01/apex-legends-for-switch-to-end-service-on-august-4|url-status=live}}</ref>
+|-
+| ''[[Aliens: Fireteam Elite]]''
+| [[Third-person shooter|TPS]]
+| Cold Iron Studios
+| {{vgrelease|WW|Cold Iron Studios|EU|[[Focus Home Interactive]]}}
+| {{dts|August 5, 2026}}
+| <ref>{{Cite web |last=ShawnS |date=2026-03-28 |title=Aliens: Fireteam Elite delisted on Switch, shutting down on the platform on August 5th |url=https://delistedgames.com/aliens-fireteam-elite-delisted-on-switch-shutting-down-on-the-platform-on-august-5th/ |access-date=2026-03-30 |website=Delisted Games |language=en-US |archive-date=March 31, 2026 |archive-url=https://web.archive.org/web/20260331030347/https://delistedgames.com/aliens-fireteam-elite-delisted-on-switch-shutting-down-on-the-platform-on-august-5th/ |url-status=live }}</ref>
+|-
+| '''''[[Tokyo 7th Sisters]]'''''
+| [[Android (operating system)|DROID]], [[iOS]]
+| [[Rhythm game|Rhythm]]
+| colspan="2" | Donuts
+| {{dts|August 12, 2026}}
+| <ref>{{Cite web |title=『Tokyo 7th シスターズ』ゲームアプリサービス終了のお知らせ |url=https://www.donuts.ne.jp/news/2026/0507_7th_info/ |access-date=2026-05-12 |website=株式会社DONUTS |language=ja |archive-date=May 8, 2026 |archive-url=https://web.archive.org/web/20260508091332/https://www.donuts.ne.jp/news/2026/0507_7th_info/ |url-status=live }}</ref>
+|-
+| '''''[[Crazy Arcade]]'''''
+| [[Windows|WIN]]
+| [[Maze video game|Maze]]
+| colspan="2" | [[Nexon]]
+| {{dts|August 13, 2026}}
+| <ref>{{cite web |last=Lee |first=Doohyun "Biit" |title="Goodbye, Crazy Arcade": Leaving Behind 25 Years of Memories |url=https://www.invenglobal.com/articles/22724/goodbye-crazy-arcade-leaving-behind-25-years-of-memories |website=InvenGlobal |date=June 11, 2026 |access-date=June 11, 2026 |quote=Nexon announced on the 11st that service for 'Crazy Arcade' will officially terminate on August 13 at 9:00 AM.}}</ref>
+|-
+| '''''[[WWE 2K Battlegrounds]]'''''
+| rowspan="2"| [[Windows|WIN]], [[Nintendo Switch|NS]], [[PS4]], [[Xbox One|XBO]]
+| rowspan="2"| [[Sports video game|Sports]]
+| rowspan="2"| [[Saber Interactive]]
+| rowspan="2"| [[2K (company)|2K]]
+| rowspan="2"| {{dts|August 20, 2026}}
+| <ref name="2K-shutdown">{{Cite web |last=ShawnS |date=2026-02-27 |title=NBA 2K Playgrounds 2, WWE 2K Battlegrounds to be delisted February 20th, servers shut down July 9th [UPDATE] |url=https://delistedgames.com/nba-2k-playgrounds-2-wwe-2k-battlegrounds-to-be-delisted-february-20th-servers-shut-down-july-9th/ |access-date=2026-03-20 |website=Delisted Games |language=en-US |archive-date=April 11, 2026 |archive-url=https://web.archive.org/web/20260411170243/https://delistedgames.com/nba-2k-playgrounds-2-wwe-2k-battlegrounds-to-be-delisted-february-20th-servers-shut-down-july-9th/ |url-status=live }}</ref>
+|-
+| '''''[[NBA 2K Playgrounds 2]]'''''
+| <ref name="2K-shutdown"/>
+|-
+| [[Warface|'''''Warface: Clutch''''']]
+| [[Nintendo Switch|NS]], [[PS4]], [[Xbox One|XBO]]
+| [[First-person shooter|FPS]]
+| [[Crytek Kiev]], Blackwood Games
+| {{vgrelease|CIS|Astrum Entertainment|WW|[[MY.GAMES]]}}
+| {{dts|August 25, 2026}}
+| <ref name="warface-shutdown"/>
+|-
+| '''''Dong Wu: Odyssey'''''
+| [[Windows|WIN]]
+| [[Roguelike]]
+| Dong Wu Studio
+| SapStaR Games
+| rowspan="3" | {{dts|August 31, 2026}}
+| <ref>{{Cite web |date=2026-02-04 |title=DONG WU: ODYSSEY – Important Notice – Steam News |url=https://store.steampowered.com/news/app/2562400/view/500596849929881236 |access-date=2026-04-27 |website=store.steampowered.com |language=en |archive-date=February 14, 2026 |archive-url=https://web.archive.org/web/20260214155155/https://store.steampowered.com/news/app/2562400/view/500596849929881236 |url-status=live }}</ref>
+|-
+| '''''[[NHL 22]]'''''
+| rowspan="2" | [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| rowspan="2" | [[Sports video game|Sports]]
+| rowspan="2" | [[EA Vancouver]]
+| rowspan="2" | [[EA Sports]]
+| <ref name="NHL Shutdown">{{Cite web |last=ShawnS |date=2026-02-03 |title=NHL 22 and NHL 23 lose online services at the end of August |url=https://delistedgames.com/nhl-22-and-nhl-23-lose-online-services-at-the-end-of-august/ |access-date=2026-03-19 |website=Delisted Games |language=en-US |archive-date=March 4, 2026 |archive-url=https://web.archive.org/web/20260304072508/https://delistedgames.com/nhl-22-and-nhl-23-lose-online-services-at-the-end-of-august/ |url-status=live }}</ref>
+|-
+| '''''[[NHL 23]]'''''
+| <ref name="NHL Shutdown"/>
+|-
+| ''[[Let It Die (video game)|Let It Die]]''
+| [[Microsoft Windows|WIN]], [[PS4]]
+| [[Roguelike]], [[Hack and slash]]
+| [[Supertrick Games]]
+| [[GungHo Online Entertainment]]
+| {{dts|September 1, 2026}}
+| <ref>{{cite web|last=Romano|first=Sal|url=https://www.gematsu.com/2026/03/let-it-die-to-end-service-on-september-1-offline-edition-launches-this-fall|title=LET IT DIE to end service on September 1; Offline Edition launches this fall|work=Gematsu|date=March 4, 2026|access-date=March 4, 2026|archive-date=March 4, 2026|archive-url=https://web.archive.org/web/20260304065411/https://www.gematsu.com/2026/03/let-it-die-to-end-service-on-september-1-offline-edition-launches-this-fall|url-status=live}}</ref>
+|-
+| '''''[[Castlevania: Grimoire of Souls]]'''''
+| [[iOS]]
+| [[Metroidvania]]
+| colspan="2" | [[Konami]]
+| {{dts|September 3, 2026}}
+| <ref>{{cite web |last=Koch |first=Cameron |title=An Exclusive Castlevania Game Is Shutting Down |url=https://www.gamespot.com/articles/an-exclusive-castlevania-game-is-shutting-down/ |website=[[GameSpot]] |date=August 17, 2026 |access-date=August 18, 2026 |quote=... it will also shut down permanently and no longer be playable on September 3. |archive-date=August 19, 2026 |archive-url=https://web.archive.org/web/20260819165515/https://www.gamespot.com/articles/an-exclusive-castlevania-game-is-shutting-down/ |url-status=live }}</ref>
+|-
+| '''''[[Grid Legends]]'''''
+| [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| [[Racing video game|Racing]]
+| [[Codemasters]]
+| [[Electronic Arts]]
+| {{dts|September 11, 2026}}
+| <ref>{{Cite web |last=Khan |first=Zarmena |date=2026-06-12 |title=Acclaimed 2022 EA PS5 Game Shutting Down Already |url=https://www.playstationlifestyle.net/2026/06/12/ea-shutting-down-grid-legends-ps5-ps4/ |access-date=2026-06-13 |website=PlayStation LifeStyle |language=en-US |archive-date=June 16, 2026 |archive-url=https://web.archive.org/web/20260616002856/https://www.playstationlifestyle.net/2026/06/12/ea-shutting-down-grid-legends-ps5-ps4/ |url-status=live }}</ref>
+|-
+| '''''[[Firewall Ultra]]'''''
+| [[PS5]]
+| [[First-person shooter|FPS]]
+| First Contact Entertainment
+| [[Sony Interactive Entertainment]]
+| {{dts|September 17, 2026}}
+| <ref>{{cite web|last=Zwiezen|first=Zack|url=https://kotaku.com/firewall-ultra-shutdown-september-closing-servers-offline-ps5-psvr2-blog-post-2000679977|title=Sony Updates 3-Year-Old Blog Celebrating Game's Launch To Announce It's Shutting Down|work=[[Kotaku]]|date=March 18, 2026|access-date=March 19, 2026|archive-date=March 19, 2026|archive-url=https://web.archive.org/web/20260319024515/https://kotaku.com/firewall-ultra-shutdown-september-closing-servers-offline-ps5-psvr2-blog-post-2000679977|url-status=live}}</ref>
+|-
+| '''''Sociable Soccer 25'''''
+| [[Windows|WIN]], [[PS5]], [[Xbox Series X/S|XBX/S]], [[Nintendo Switch|NS]]
+| [[Sports Games|Sports]]
+| colspan="2" | Tower Studios
+| {{dts|September 28, 2026}}
+| <ref>{{Cite web |date=2026-03-31 |title=Server shutdown possible in September 2026 |url=https://forum.psnprofiles.com/topic/192850-server-shutdown-possible-in-september-2026/ |access-date=2026-04-24 |website=PSNProfiles |language=en-US}}</ref> <ref>{{Cite web |last=ShawnS |date=2026-03-31 |title=Already delisted, Sociable Soccer 25 looks to lose its online features at the end of September |url=https://delistedgames.com/already-delisted-sociable-soccer-25-looks-to-lose-its-online-features-at-the-end-of-september/ |access-date=2026-04-24 |website=Delisted Games |language=en-US |archive-date=April 25, 2026 |archive-url=https://web.archive.org/web/20260425220318/https://delistedgames.com/already-delisted-sociable-soccer-25-looks-to-lose-its-online-features-at-the-end-of-september/ |url-status=live }}</ref>
+|-
+| '''''[[Final Fantasy XIV#Mobile version|Final Fantasy XIV Mobile]]''''' (CN){{efn|Also the global version is no longer in development.}}
+| rowspan="2" | [[Android (operating system)|DROID]], [[iOS]]
+| [[MMORPG]]
+| [[LightSpeed Studios]]
+| [[Square Enix]]
+| rowspan="2" | {{dts|September 30, 2026}}
+| <ref>{{cite web |last=Romano |first=Sal |title=Final Fantasy XIV Mobile to end service on September 30 in China, global version canceled |url=https://www.gematsu.com/2026/07/final-fantasy-xiv-mobile-to-end-service-on-september-30-in-china-global-version-canceled |website=Gematsu |date=July 17, 2026 |access-date=July 17, 2026 |archive-date=July 18, 2026 |archive-url=https://web.archive.org/web/20260718072951/https://www.gematsu.com/2026/07/final-fantasy-xiv-mobile-to-end-service-on-september-30-in-china-global-version-canceled |url-status=live }}</ref>
+|-
+| '''''[[Mario Kart Tour]]'''''
+| [[Kart racing game|Kart racing]]
+| [[Nintendo EPD]]
+| [[Nintendo]]
+| <ref>{{cite web|last=Phillips|first=Tom|url=https://www.ign.com/article/nintendo-confirms-mario-kart-tour-shutdown-after-7-years-no-offline-version-offered|title=Nintendo Confirms Mario Kart Tour Shutdown After 7 Years, No Offline Version Offered|work=[[IGN]]|date=July 8, 2026|access-date=July 8, 2026}}</ref>
+|-
+| ''[[Fortnite]]: '''[[Rocket Racing]]'''''
+| [[Windows|WIN]], [[MacOS|OSX]], [[Nintendo Switch|NS]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]], [[Android (operating system)|DROID]]
+| [[Racing video game|Racing]]
+| [[Psyonix]]
+| [[Epic Games]]
+| {{dts|October 1, 2026}}
+| <ref>{{cite web |last=Ganguly |first=Sharmila |title=Major Fortnite Shutdown Happening In 48 Hours |url=https://screenrant.com/fortnite-rocket-racing-october-2026-shutdown/ |website=[[ScreenRant]] |date=September 29, 2026 |access-date=October 10, 2026 |quote=Epic Games will remove Rocket Racing from Fortnite on October 1}}</ref>
+|-
+| '''''[[Final Fantasy VII: Ever Crisis]]'''''
+| [[Windows|WIN]], [[Android (operating system)|DROID]], [[iOS]]
+| [[Role-playing video game|RPG]]
+| Applibot, [[Square Enix]]
+| Square Enix
+| {{dts|October 6, 2026}}
+| <ref>{{cite web |last=Parrish |first=Ash |title=Final Fantasy 7 Ever Crisis Dies Before The Remake Trilogy Ends |url=https://kotaku.com/final-fantasy-7-ever-crisis-shut-down-square-enix-2000713699 |website=[[Kotaku]] |date=July 8, 2026 |access-date=July 15, 2026 |quote=Players will have a few more months to enjoy the game before Square Enix shuts the servers down on October 6th. |archive-date=July 16, 2026 |archive-url=https://web.archive.org/web/20260716222046/https://kotaku.com/final-fantasy-7-ever-crisis-shut-down-square-enix-2000713699 |url-status=live }}</ref>
+|-
+| '''''[[Star Conflict]]'''''
+| [[Windows|WIN]]
+| [[MMO]]
+| Star Gem
+| Gaijin Network
+| {{dts|October 10, 2026}}
+| <ref>{{Cite web |date=2026-04-16 |title=Star Conflict – Star Conflict shutdown announcement – Steam News |url=https://store.steampowered.com/news/app/212070/view/552395313313218587 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 21, 2026 |archive-url=https://web.archive.org/web/20260421234434/https://store.steampowered.com/news/app/212070/view/552395313313218587 |url-status=live }}</ref>
+|-
+| '''''Looney Tunes: World of Mayhem'''''
+| [[iOS]]
+| rowspan="3" | [[Role-playing video game|RPG]]
+| Aquiris Game Studio
+| [[Scopely]]
+| {{dts|October 15, 2026}}
+| <ref>{{cite web |last=Makuch |first=Eddie |title=A Warner Bros. Looney Tunes Game Is Shutting Down Soon |url=https://www.gamespot.com/articles/a-warner-bros-looney-tunes-game-is-shutting-down-soon/ |website=[[GameSpot]] |date=July 15, 2026 |access-date=August 8, 2026 |quote=The studio said in a blog post that it made the decision to cease operations for the game and close it down on October 15. |archive-date=August 3, 2026 |archive-url=https://web.archive.org/web/20260803074153/https://www.gamespot.com/articles/a-warner-bros-looney-tunes-game-is-shutting-down-soon/ |url-status=live }}</ref>
+|-
+| ''[[Tower of Fantasy]]''
+| [[PS4]]
+| Hotta Studio
+| [[Perfect World (company)|Perfect World]]
+| {{dts|October 20, 2026}}
+|<ref>{{Cite web |last=ShawnS |date=2026-03-13 |title=Anime MMO, Tower of Fantasy, shutting down on PlayStation 4 in October |url=https://delistedgames.com/anime-mmo-tower-of-fantasy-shutting-down-on-playstation-4-in-october/ |access-date=2026-03-19 |website=Delisted Games |language=en-US |archive-date=March 14, 2026 |archive-url=https://web.archive.org/web/20260314145245/https://delistedgames.com/anime-mmo-tower-of-fantasy-shutting-down-on-playstation-4-in-october/ |url-status=live }}</ref>
+|-
+| {{sort|New Denpa Men|'''''[[The New Denpa Men]]'''''}}
+| [[Nintendo Switch|NS]], [[Nintendo Switch 2|NS2]], [[Android (operating system)|DROID]], [[iOS]]
+| colspan="2" | [[Genius Sonority]]
+| {{dts|December 6, 2026}}
+| <ref>{{cite web |last=Romano |first=Sal |title=The New Denpa Men to end service on December 6 |url=https://www.gematsu.com/2026/10/the-new-denpa-men-to-end-service-on-december-6 |website=Gematsu |date=October 5, 2026 |access-date=October 5, 2026}}</ref>
+|-
+| '''''[[NBA 2K25]]'''''
+| [[Windows|WIN]], [[Nintendo Switch|NS]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| [[Sports video game|Sports]]
+| [[Visual Concepts]]
+| [[2K (company)|2K]]
+| {{dts|December 31, 2026}}
+| <ref>{{Cite web |last=n64ra |date=2025-06-11 |title=NBA 2K25 losing online servers December 31st, 2026 |url=https://delistedgames.com/nba-2k25-losing-online-servers-december-31st-2026/ |access-date=2026-03-19 |website=Delisted Games |language=en-US |archive-date=January 7, 2026 |archive-url=https://web.archive.org/web/20260107075707/https://delistedgames.com/nba-2k25-losing-online-servers-december-31st-2026/ |url-status=live }}</ref>
+|-
+| '''''Kingdomfall'''''
+| rowspan="2" | [[Windows|WIN]]
+| [[Fantasy game|Fantasy]]
+| colspan="2" | Labrintine
+| rowspan="2" | {{dts|2026}}
+| <ref>{{Cite web |date=2026-03-29 |title=Kingdomfall – Store delisting to potential future complete reboot – Steam News |url=https://store.steampowered.com/news/app/1030350/view/505105699978608884 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 29, 2026 |archive-url=https://web.archive.org/web/20260429013116/https://store.steampowered.com/news/app/1030350/view/505105699978608884 |url-status=live }}</ref>
+|-
+| '''''Sky Clash: Lords of Clans 3D'''''
+| [[Tower defense]]
+| Abolutist
+| AIVIK
+| <ref>{{Cite web |date=2026-03-20 |title=Sky Clash: Lords of Clans 3D – Important update – Steam News |url=https://store.steampowered.com/news/app/630140/view/493845885655975213 |access-date=2026-04-24 |website=store.steampowered.com |language=en |archive-date=April 27, 2026 |archive-url=https://web.archive.org/web/20260427174049/https://store.steampowered.com/news/app/630140/view/493845885655975213 |url-status=live }}</ref>
+|}
+
+==Video game-based film and television releases==
+{{Table alignment}}
+{| class="wikitable sortable col-1center"
+|-
+! Title
+! Release / premiere date
+! Type
+! Distributor
+! Franchise
+! Original game publisher
+! class="unsortable" | {{refh}}
+|-
+| ''[[Return to Silent Hill]]''
+| {{dts|January 23, 2026}}
+| Live-action feature film
+| [[Cineverse]]
+| ''[[Silent Hill]]''
+| [[Konami]]
+| <ref>{{cite web |author1=Wiseman, Andreas |author2=Hayes, Dade |author3=Goldsmith, Jill |title=Cineverse Sets U.S. Release Dates For Horror Reboots 'Silent Night, Deadly Night' & 'Return To Silent Hill' |url=https://deadline.com/2025/06/silent-night-deadly-night-return-silent-hill-release-dates-1236436030/ |website=[[Deadline Hollywood]] |date=June 18, 2025 |access-date=May 15, 2026 |quote=Based on the popular video game series by Konami, Return to Silent Hill will be released January 23 |archive-date=June 30, 2025 |archive-url=https://web.archive.org/web/20250630060659/https://deadline.com/2025/06/silent-night-deadly-night-return-silent-hill-release-dates-1236436030/ |url-status=live }}</ref>
+|-
+| ''[[Sonic the Hedgehog Presents: The Chaotix Casefiles]]''
+| {{dts|January 27, 2026}}
+| Podcast series
+| [[Realm Media]]
+| ''[[Sonic the Hedgehog]]''
+| [[Sega]]
+| <ref>{{cite web|last=Mateo|first=Alex|title=Sonic the Hedgehog Franchise Gets New Chaotix Audio Drama|url=https://www.animenewsnetwork.com/news/2026-01-20/sonic-the-hedgehog-franchise-gets-new-chaotix-audio-drama/.233282|website=[[Anime News Network]]|date=January 20, 2026|access-date=January 20, 2026|quote=Sonic the Hedgehog Presents: The Chaotix Casefiles launches on January 27|archive-date=January 20, 2026|archive-url=https://web.archive.org/web/20260120183843/https://www.animenewsnetwork.com/news/2026-01-20/sonic-the-hedgehog-franchise-gets-new-chaotix-audio-drama/.233282|url-status=live}}</ref>
+|-
+| ''[[Backyard Sports: The Animated Special]]''
+| {{dts|January 29, 2026}}
+| Animated television special
+| [[YouTube]]
+| ''[[Backyard Sports]]''
+| Playground Productions
+| <ref>{{cite web |last=Campione |first=Katie |title=Backyard Sports Animated Special Arrives On YouTube, Reviving Beloved '90s Video Game Franchise |url=https://www.yahoo.com/entertainment/tv/articles/backyard-sports-animated-special-arrives-153000910.html |website=Yahoo Entertainment |date=January 29, 2026 |access-date=February 7, 2026 |quote= ... the first-ever Backyard Sports animated special goes live on January 29}}</ref>
+|-
+| ''[[Iron Lung (film)|Iron Lung]]''
+| {{dts|January 30, 2026}}
+| rowspan="2" | Live-action feature film
+| [[Markiplier|Markiplier Studios]]
+| ''[[Iron Lung (video game)|Iron Lung]]''
+| [[David Szymanski]]
+| <ref>{{cite web|last=Wiseman|first=Andreas|url=https://deadline.com/2026/01/markiplier-iron-lung-adds-european-countries-release-date-1236694309/|title=Markiplier's Sci-Fi Horror Film 'Iron Lung' Adds International Territories To Release Plan Following U.S. Buzz|work=[[Deadline Hollywood|Deadline]]|date=January 23, 2026|access-date=January 31, 2026|archive-date=January 23, 2026|archive-url=https://web.archive.org/web/20260123195018/https://deadline.com/2026/01/markiplier-iron-lung-adds-european-countries-release-date-1236694309/|url-status=live}}</ref>
+|-
+| {{sort|Mortuary Assistant|''[[The Mortuary Assistant (film)|The Mortuary Assistant]]''}}
+| {{dts|February 13, 2026}}
+| [[Shudder (streaming service)|Shudder]]
+| {{sort|Mortuary Assistant|''[[The Mortuary Assistant]]''}}
+| [[DreadXP]]
+| <ref>{{cite web |last=Ntim |first=Zac |title='The Mortuary Assistant' Adaptation, Starring Willa Holland & Paul Sparks, Lands Release Date & First Trailer |url=https://deadline.com/2026/01/the-mortuary-assistant-release-date-first-trailer-1236685087/ |website=[[Deadline Hollywood]] |date=January 16, 2026 |quote=Epic Pictures and Dread will release The Mortuary Assistant, the big-screen adaptation of the popular video game, in cinemas on February 13 |access-date=February 3, 2026 |archive-date=January 28, 2026 |archive-url=https://web.archive.org/web/20260128051720/https://deadline.com/2026/01/the-mortuary-assistant-release-date-first-trailer-1236685087/ |url-status=live }}</ref>
+|-
+| {{sort|Super Mario Galaxy Movie|''[[The Super Mario Galaxy Movie]]''}}
+| {{dts|April 1, 2026}}
+| Computer-animated feature film
+| [[Universal Pictures]]
+| ''[[Mario (franchise)|Mario]]''
+| [[Nintendo]]
+| <ref>{{cite web |last=Phillips |first=Tom |title=The Super Mario Galaxy Movie Nintendo Direct: Everything Announced |url=https://www.ign.com/articles/the-super-mario-galaxy-movie-nintendo-direct-everything-announced |website=[[IGN]] |access-date=January 25, 2026 |date=January 25, 2026 |quote=The Super Mario Galaxy Movie will now land in theaters on April 1 |archive-date=January 29, 2026 |archive-url=https://web.archive.org/web/20260129224836/https://www.ign.com/articles/the-super-mario-galaxy-movie-nintendo-direct-everything-announced |url-status=live }}</ref>
+|-
+| ''[[Needy Streamer Overload#Anime adaptation|Needy Girl Overdose]]''
+| {{dts|April 5, 2026}}
+| Anime television series
+| [[Aniplex of America]]
+| ''[[Needy Streamer Overload]]''
+| WSS Playground
+| <ref>{{cite web |last=Wilson |first=Molly |title=Crunchyroll's Next Psychological Hit Series Is The Perfect Escape for Chronically Online Fans |url=https://www.cbr.com/needy-girl-overdose-new-crunchyroll-psychological-anime/ |website=[[Comic Book Resources|CBR]] |date=April 3, 2026 |access-date=April 9, 2026 |quote=... premiering on April 5, 2026 |archive-date=April 4, 2026 |archive-url=https://web.archive.org/web/20260404045313/https://www.cbr.com/needy-girl-overdose-new-crunchyroll-psychological-anime/ |url-status=live }}</ref>
+|-
+| ''[[Mortal Kombat II (film)|Mortal Kombat II]]''
+| {{dts|May 8, 2026}}
+| Live-action feature film
+| [[Warner Bros. Pictures]]
+| ''[[Mortal Kombat]]''
+| [[Midway Games]]
+| <ref>{{Cite web|last=D'Alessandro|first=Anthony|title=''Mortal Kombat II'' Rumbling Earlier This Summer|url=https://deadline.com/2025/10/mortal-kombat-ii-opening-date-1236501771/|website=[[Deadline Hollywood]]|date=October 21, 2025|access-date=October 30, 2025|quote=New Line’s anticipated Mortal Kombat II, which originally was set to open this weekend, is now going a week earlier on May 8, 2026 after its previously announced release date of May 15|archive-date=May 8, 2026|archive-url=https://web.archive.org/web/20260508235416/https://deadline.com/2025/10/mortal-kombat-ii-opening-date-1236501771/|url-status=live}}</ref>
+|-
+| ''[[Among Us (TV series)|Among Us]]''
+| {{dts|June 5, 2026}}
+| Adult animated television series
+| [[Paramount+]]
+| ''[[Among Us]]''
+| [[Innersloth]]
+| <ref>{{cite web |last=Petski |first=Denise |title='Among Us' Animated Series Based On Game Drops All Episodes; Trailer |url=https://deadline.com/2026/06/among-us-animated-series-game-release-date-trailer-1236941920/ |website=[[Deadline Hollywood]] |date=June 5, 2026 |access-date=June 6, 2026 |archive-date=June 7, 2026 |archive-url=https://web.archive.org/web/20260607022639/https://deadline.com/2026/06/among-us-animated-series-game-release-date-trailer-1236941920/ |url-status=live }}</ref>
+|-
+| ''[[1999! Arcane Incident Department]]''
+| {{dts|August 2, 2026}}
+| Anime television series
+| Youtube
+| ''[[Reverse: 1999]]''
+| Bluepoch
+|<ref>{{Cite news |title=Reverse: 1999 {{!}} Collab Version Coming Jul.23rd (@Reverse1999_GL) on X |url=https://x.com/Reverse1999_GL/status/2075562108398252524 |access-date=2026-07-11 |work=X (formerly Twitter) |language=en-US}}</ref>
+|-
+| ''[[Sekiro: No Defeat]]'' (JP)
+| {{dts|September 4, 2026}}
+| Anime film
+| [[:ja:アニメック (映画配給会社)|Animec]]
+| ''[[Sekiro: Shadows Die Twice]]''
+| {{vgrelease|JP|[[FromSoftware]]|WW|[[Activision]]}}
+| <ref>{{cite web|last=Hodgkins|first=Crystalyn|title=Sekiro: No Defeat Anime's Theatrical Version Screens in Japan for 3 Weeks Starting on September 4|url=https://www.animenewsnetwork.com/news/2026-05-08/sekiro-no-defeat-anime-theatrical-version-screens-in-japan-for-3-weeks-starting-on-september-4/.237185|website=[[Anime News Network]]|date=May 8, 2026|access-date=September 25, 2026}}</ref>
+|-
+| ''[[Golden Axe#Film and TV projects|Golden Axe]]''
+| {{dts|September 16, 2026}}
+| Adult animated television series
+| Paramount+
+| ''[[Golden Axe]]''
+| Sega
+| <ref>{{cite web |last=Scullion |first=Chris |title=The first trailer for Paramount's Golden Axe cartoon contains magic, meta humour and a release date |url=https://www.videogameschronicle.com/news/the-first-trailer-for-paramounts-golden-axe-cartoon-contains-magic-meta-humour-and-a-release-date/ |website=[[Video Games Chronicle]] |date=August 20, 2026 |access-date=August 20, 2026 |quote=... it will start streaming on Paramount+ on September 16. |archive-date=August 20, 2026 |archive-url=https://web.archive.org/web/20260820223629/https://www.videogameschronicle.com/news/the-first-trailer-for-paramounts-golden-axe-cartoon-contains-magic-meta-humour-and-a-release-date/ |url-status=live }}</ref>
+|-
+| ''[[Resident Evil (2026 film)|Resident Evil]]''
+| {{dts|September 18, 2026}}
+| Live-action feature film
+| [[Sony Pictures Releasing]]
+| ''[[Resident Evil]]''
+| [[Capcom]]
+| <ref>{{cite web|last=D'Alessandro|first=Anthony|title=Sony Boards Zach Cregger's 'Resident Evil', Sets Fall 2026 Release Date|url=https://deadline.com/2025/03/resident-evil-zach-cregger-sony-release-date-1236313985/|website=[[Deadline Hollywood]]|date=March 7, 2025|access-date=March 7, 2025|quote=A theatrical release date of September 18, 2026 has been set|archive-date=March 7, 2025|archive-url=https://web.archive.org/web/20250307192623/https://deadline.com/2025/03/resident-evil-zach-cregger-sony-release-date-1236313985/|url-status=live}}</ref>
+|-
+| ''[[Suikoden: The Anime]]''
+| {{dts|October 3, 2026}}
+| Anime television series
+| [[NBCUniversal Entertainment Japan]]
+| ''[[Suikoden]]''
+| Konami
+| <ref>{{cite web |last=Komatsu |first=Mikikazu |title=Suikoden: The Anime 3rd Trailer Unveils October 3 Premiere Date, Ending Song |url=https://www.crunchyroll.com/news/latest/2026/9/18/suikoden-the-anime-3rd-trailer-october-3-premiere-date-ending-song |website=[[Crunchyroll News]] |date=September 18, 2026 |access-date=September 25, 2026}}</ref>
+|-
+| ''[[Street Fighter (2026 film)|Street Fighter]]''
+| {{dts|October 16, 2026}}
+| Live-action feature film
+| [[Paramount Pictures]]
+| ''[[Street Fighter]]''
+| Capcom
+| <ref>{{Cite web |last=Kroll |first=Justin |title=Paramount Sets Three Year Distribution Deal With Legendary |url=https://deadline.com/2025/09/paramount-legendary-1236507782/ |date=September 4, 2025 |access-date=September 5, 2025 |website=[[Deadline Hollywood]] |language=en-US |quote=Filmed for Imax, Street Fighter will be released in theaters on October 16, 2026 |archive-date=September 4, 2025 |archive-url=https://web.archive.org/web/20250904190947/https://deadline.com/2025/09/paramount-legendary-1236507782/ |url-status=live }}</ref>
+|-
+| ''[[Cyberpunk: Edgerunners 2]]''
+| {{dts|October 20, 2026}}
+| Anime television series
+| [[Netflix]]
+| ''[[Cyberpunk 2077]]''
+| [[CD Projekt]]
+| <ref>{{cite web|last=Pineda|first=Rafael Antonio|url=https://www.animenewsnetwork.com/news/2026-08-20/cyberpunk-edgerunners-2-anime-new-teaser-reveals-october-20-netflix-debut/.240770|title=Cyberpunk Edgerunners 2 Anime's New Teaser Reveals October 20 Netflix Debut|work=[[Anime News Network]]|date=August 20, 2026|access-date=August 20, 2026|archive-date=August 21, 2026|archive-url=https://web.archive.org/web/20260821010534/https://www.animenewsnetwork.com/news/2026-08-20/cyberpunk-edgerunners-2-anime-new-teaser-reveals-october-20-netflix-debut/.240770|url-status=live}}</ref>
+|-
+| ''[[Witch on the Holy Night#Anime film|Witch on the Holy Night]]'' (JP)
+| {{dts|November 20, 2026}}
+| Anime film
+| [[Aniplex]], [[Toho]]
+| ''[[Witch on the Holy Night]]''
+| [[Type-Moon]]
+| <ref>{{cite web|last=Hazra|first=Adriana|url=https://www.animenewsnetwork.com/news/2026-07-07/witch-on-the-holy-night-anime-film-announces-november-20-premiere/.239361|title=Witch on the Holy Night Anime Film Announces November 20 Premiere|work=[[Anime News Network]]|date=July 7, 2026|access-date=July 7, 2026|archive-date=July 7, 2026|archive-url=https://web.archive.org/web/20260707121512/https://www.animenewsnetwork.com/news/2026-07-07/witch-on-the-holy-night-anime-film-announces-november-20-premiere/.239361|url-status=live}}</ref>
+|-
+| {{sort|Angry Birds Movie 3|''[[The Angry Birds Movie 3]]''}}
+| {{dts|December 23, 2026}}
+| Computer-animated feature film
+| Paramount Pictures
+| ''[[Angry Birds]]''
+| [[Rovio Entertainment]]
+| <ref>{{cite web|last=D'Alessandro|first=Anthony|url=https://deadline.com/2025/09/angry-birds-movie-3-mrbeast-salish-matter-release-date-1236548205/|title='Angry Birds Movie 3' Adds MrBeast, Salish Matter & More; Release Now Christmas Season 2026|website=[[Deadline Hollywood]]|date=September 18, 2025|access-date=September 24, 2025|quote=The threequel, from director John Rice, flies into theaters on Wednesday, Dec. 23, 2026|archive-date=January 1, 2026|archive-url=https://web.archive.org/web/20260101113602/https://deadline.com/2025/09/angry-birds-movie-3-mrbeast-salish-matter-release-date-1236548205/|url-status=live}}</ref>
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+{{History of video games|chronology}}
+
+[[Category:2026 in video gaming]]
+[[Category:Video games by year]]

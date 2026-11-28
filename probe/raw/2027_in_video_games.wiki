@@ -1,0 +1,259 @@
+{{Short description|none}}
+<!-- "none" is preferred when the title is sufficiently descriptive; see [[WP:SDNONE]] -->
+{{Year nav topic|2027|video games}}
+{{Use mdy dates|date=July 2026}}
+
+In the [[video game industry]], '''2027''' is expected to feature new hardware and game releases, the discontinuation of several games and services, and numerous film and television adaptations of video game franchises. [[Nintendo]] is scheduled to end production of all [[Nintendo Switch]] hardware in Europe in February, while [[Reality Labs]] plans to release the [[Meta VR Glasses]] in the second quarter of the year, and [[Sony Interactive Entertainment|Sony]] is scheduled to close the [[PlayStation Store]] for [[PlayStation 3]] and [[PlayStation Vita]] in July.
+
+{{-}}
+<!-- ==Financial performance==
+
+==Top-rated games==
+===Critically acclaimed games===
+The following table lists the top-rated games released in 2027 based on [[Metacritic]], which generally considers [[Expansion pack|expansions]] as separate entities. The original versions of these games were released in 2027.  
+
+{| class="wikitable sortable" style="text-align:center" 
+|+2027 releases scoring 90/100 or higher on Metacritic<ref>{{cite web |title=Best Games This Year |url=https://www.metacritic.com/browse/game/all/all/2026/ |website=[[Metacritic]] |access-date=February 9, 2026 |language=en}}</ref>
+|-
+! Title
+! Developer(s)
+! Publisher(s)
+! Release
+! class="unsortable" | Platform(s)
+! Average score
+|} 
+-->
+==Major events==
+{{Table alignment}}
+{| class="wikitable"
+! Date
+! Event
+! {{refh}}
+|-
+| February
+| [[Nintendo]] will end production of all [[Nintendo Switch]] hardware in Europe, including the [[Nintendo Switch Lite]] and [[Nintendo Switch OLED Model|OLED Model]].
+| <ref>{{cite web | url = https://www.eurogamer.net/nintendo-switch-2-replaceable-batteries-revision-plans-detailed | title = Nintendo has detailed rollout plans for Switch 2 product revisions in Europe with replaceable batteries, and Switch 1 consoles are being discontinued | first = Fran | last = Ruiz | date = July 6, 2026 | accessdate = July 6, 2026 | work = [[Eurogamer]] | archive-date = July 6, 2026 | archive-url = https://web.archive.org/web/20260706153649/https://www.eurogamer.net/nintendo-switch-2-replaceable-batteries-revision-plans-detailed | url-status = live }}</ref>
+|-
+| July
+| [[Sony Interactive Entertainment|Sony]] is scheduled to close the [[PlayStation Store]] for [[PlayStation 3]] and [[PlayStation Vita]].<ref>{{Cite web|url=https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/|title=An update on PlayStation Store for PS3 and PS Vita|date=July 1, 2026|access-date=July 1, 2026|archive-date=July 1, 2026|archive-url=https://web.archive.org/web/20260701130020/https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/|url-status=live}}</ref>
+|}
+<!-- ==Notable deaths== -->
+
+==Hardware releases==
+
+{{Table alignment}}
+{| class="wikitable col-1center"
+! Date
+! Console
+! Manufacturer
+! {{refh}}
+|-
+| {{abbr|Q|Quarter}}2<!--see [[MOS:SEASON]]-->
+| [[Meta VR Glasses]]
+| [[Reality Labs]]
+| <ref>{{cite web |last=Gibbs |first=Samuel |title=Meta debuts no-camera smart glasses and virtual reality spectacles |url=https://www.theguardian.com/technology/2026/sep/23/meta-smart-vr-glasses |website=[[The Guardian]] |date=September 24, 2026 |access-date=September 24, 2026 |quote=The Meta VR glasses will cost $1,299.99 and will be available from spring 2027 in North America, Europe and Asia.}}</ref>
+|}
+
+==Games released in 2027==
+{{Main|List of video games released in 2027}}
+
+<!-- ==Cancelled games==
+{| class="wikitable sortable col-1center" style=width:100%
+! Title
+! class="unsortable" | Platform(s)
+! class="unsortable" | Genre(s)
+! Developer(s)
+! Publisher(s)
+! Month cancelled
+! class="unsortable" | {{refh}}
+|} -->
+==Discontinued games==
+
+Games highlighted in '''bold''' indicate that the full game will be shut down.{{Table alignment}}
+{| class="wikitable sortable col-1center" style="width:100%"
+! Title
+! class="unsortable" | Platform(s)
+! Genre(s)
+! Developer(s)
+! Publisher(s)
+! Shutdown date
+! class="unsortable" | {{refh}}
+|-
+| '''''[[New World (video game)|New World]]'''''
+| [[Windows|WIN]], [[PS5]], [[Xbox Series X/S|XBX/S]]
+| rowspan="2" | [[MMORPG]]
+| [[Amazon Games Orange County]]
+| [[Amazon Games]]
+| {{dts|January 31, 2027}}
+| <ref>{{cite news |last=Notis |first=Ari |title=Amazon's New World MMO is the latest game to get delisted |url=https://www.polygon.com/new-world-aeternum-shutting-down-delisted-offline/ |work=Polygon |date=January 15, 2026 |access-date=July 15, 2026}}</ref>
+|-
+| {{sort|Kingdom of the Winds: Yeon|'''''[[Nexon#Games|The Kingdom of the Winds: Yeon]]'''''}}
+| [[Windows|WIN]], [[iOS]], [[Android (operating system)|DROID]]
+| Supercat
+| [[Nexon]]
+| {{dts|February 12, 2027}}
+| <ref>{{cite web |last=Yoon |first=Seoho "Ruudi" |title='Nexus: The Kingdom of the Winds: Yeon' to End Service on February 12, 2027 |url=https://www.invenglobal.com/articles/24686/nexus-the-kingdom-of-the-winds-yeon-to-end-service-on-february-12-2027 |website=[[:ko:인벤|Inven]]Global |date=August 12, 2026 |access-date=August 13, 2026}}</ref>
+|-
+| '''''[[Idoly Pride]]'''''
+| [[iOS]], [[Android (operating system)|DROID]]
+| [[Rhythm game|Rhythm]]
+| colspan="2" | QualiArts
+| {{dts|March 1, 2027}}
+| <ref>{{Cite web |last= |first= |date=November 11, 2026 |title=「IDOLY PRIDE」，2027年3月1日をもってサービス終了。オフライン版へアップデート予定 |url=https://www.4gamer.net/games/547/G054739/20261030018/ |access-date=2026-11-11 |website=4Gamer |language=ja}}</ref>
+|-
+| '''''[[PGA Tour 2K23]]'''''
+| [[Windows|WIN]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| [[Sports video game|Sports]]
+| [[HB Studios]]
+| [[2K (company)|2K]]
+| {{dts|March 12, 2027}}
+| <ref>{{cite web |last=Wright |first=Steve |title=PGA Tour 2K23 servers to close in March 2027 |url=https://stevivor.com/news/pga-tour-2k23-servers-to-close-in-march-2027/ |website=Stevivor |date=April 14, 2026 |access-date=July 15, 2026 |quote=PGA Tour 2K23 servers will go offline on 12 March 2027, 2K has today announced.}}</ref>
+|-
+| '''''[[Pokemon Unite]]'''''
+| [[Nintendo Switch|NS]], [[Android (operating system)|DROID]], [[iOS]]
+| [[MOBA]]
+| [[TiMi Studio Group]] 
+| {{vgrelease|CN|[[Tencent Games]]|WW|[[The Pokémon Company]]}}
+| {{dts|March 23, 2027}}
+| <ref>{{cite web |last=Mejia |first=Ozzie |title=Pokemon Unite will end service in March 2027 |url=https://www.shacknews.com/article/151155/pokemon-unite-end-of-service-march-2027 |website=[[Shacknews]] |date=October 26, 2026 |access-date=October 26, 2026|quote=For now, Pokemon Unite service will officially end on March 23, 2027.}}</ref>
+|-
+| '''''[[Madden NFL 24]]'''''
+| [[Windows|WIN]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| [[Sports video game|Sports]]
+| [[EA Tiburon]]
+| [[EA Sports]]
+| {{dts|April 26, 2027}}
+| <ref>{{Cite web |last=ShawnS |date=2026-10-14 |title=Madden NFL 24 loses online services on April 26th, 2027 |url=https://delistedgames.com/madden-nfl-24-loses-online-services-on-april-26th-2027/ |access-date=2026-11-27 |website=Delisted Games |language=en-US}}</ref>
+|-
+| '''''[[Lego 2K Drive]]'''''
+| [[Windows|WIN]], [[Nintendo Switch|NS]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| [[Racing video game|Racing]]
+| [[Visual Concepts]]
+| [[2K (company)|2K]]
+| {{dts|May 31, 2027}}
+| <ref>{{cite web |last=Duckworth |first=Joshua |title=2K Game is Shutting Down on May 19 |url=https://gamerant.com/2k-game-shutting-down-lego-2k-drive/ |website=[[Game Rant]] |date=May 15, 2026 |access-date=July 15, 2026 |quote=Its Servers Will Shut Down on May 31, 2027}}</ref>
+|-
+| ''[[Kingdom Hearts Integrum Masterpiece]]''
+| [[Nintendo Switch|NS]]
+| [[Action RPG]]
+| colspan="2" | [[Square Enix]]
+| {{dts|June 9, 2027}}
+| <ref>{{cite web |last=Marnell |first=Blair |title=Kingdom Hearts Cloud Versions Will Be Unplayable June 9, 2027 |url=https://www.gamespot.com/articles/kingdom-hearts-cloud-versions-shut-down-today-and-youll-have-to-buy-new-versions-to-keep-playing/ |website=[[GameSpot]] |date=June 9, 2026 |access-date=July 15, 2026}}</ref>
+|-
+| '''''[[Exoprimal]]'''''
+|  [[Windows|WIN]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| [[Third-person shooter|TPS]]
+| colspan="2" | [[Capcom]]
+| {{dts|September 29, 2027}}
+| <ref>{{Cite web |last=Gach |first=Ethan |date=November 25, 2026 |title=Capcom’s Live-Service Dino Shooter Is Going Offline Forever Just Four Years Later|url=https://kotaku.com/capcoms-live-service-dino-shooter-is-going-offline-forever-just-four-years-later-2001000218 |access-date=2026-11-25 |website=[[Kotaku]] |language=en}}</ref>
+|-
+| '''''[[NBA 2K26]]'''''
+| [[Windows|WIN]], [[Nintendo Switch|NS]], [[Nintendo Switch 2|NS2]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| rowspan="2" | [[Sports video game|Sports]]
+| [[Visual Concepts]]
+| rowspan="2" | [[2K (company)|2K]]
+| rowspan="2" | {{dts|December 31, 2027}}
+|<ref>{{Cite web |last=Khan |first=Zarmena |date=2026-01-14 |title=Hit 4-Month-Old PS5, PS4 Game Already Has a Shutdown Date |url=https://www.playstationlifestyle.net/2026/01/14/ps5-ps4-game-nba-2k26-shutting-down-2027 |access-date=2026-11-11 |website=PlayStation LifeStyle |language=en-US}}</ref>
+|-
+| '''''[[TopSpin 2K25]]'''''
+| [[Windows|WIN]], [[PS4]], [[PS5]], [[Xbox One|XBO]], [[Xbox Series X/S|XBX/S]]
+| [[Hangar 13]]
+| <ref>{{cite web |last=Cooper |first=Dalton |title=2K Game is Permanently Shutting Down Next Year |url=https://gamerant.com/topspin-2k25-servers-shutdown-date-when/ |website=[[Game Rant]] |date=June 19, 2026 |access-date=July 15, 2026 |quote=2K has confirmed that Top Spin 2K25 will be shutting down on December 31, 2027.}}</ref>
+|}
+
+==Video game-based film and television releases==
+{{Table alignment}}
+{| class="wikitable sortable col-1center" style=width:100%
+|-
+! Title
+! Release / premiere date
+! Type
+! Distributor
+! Franchise
+! Original game publisher
+! class="unsortable" | {{refh}}
+|-
+| ''[[Witch on the Holy Night#Anime film|Witch on the Holy Night]]'' (WW)
+| {{dts|January 29, 2027}}
+| Anime film
+| [[Crunchyroll]], [[Sony Pictures Entertainment]]
+| ''[[Witch on the Holy Night]]''
+| [[Type-Moon]]
+| <ref>{{cite web |last=Cardine |first=Kyle |title=Witch on the Holy Night Anime Movie Releases Worldwide in January 2027 |url=https://www.crunchyroll.com/news/announcements/2026/9/10/witch-on-the-holy-night-anime-movie-worldwide-release-january-2027?srsltid=AfmBOop-yQHtc3wHjo4E2GbF_wz03qU_UpIxGV3puSqv4_cYYQpQXyBe |website=[[Crunchyroll News]] |date=September 10, 2026 |access-date=September 13, 2026 |quote=Witch on the Holy Night will release on January 29 in the United States and Canada}}</ref>
+|-
+| ''[[Sekiro: No Defeat]]'' (WW)
+| {{dts|January 2027}}
+| rowspan="2" | Anime television series
+| Crunchyroll
+| ''[[Sekiro: Shadows Die Twice]]''
+| {{vgrelease|JP|[[FromSoftware]]|WW|[[Activision]]}}
+| <ref>{{cite web |last=Cardine |first=Kyle |title=Sekiro: No Defeat Anime Announces Series Adaptation to Premiere in January 2027 |url=https://www.crunchyroll.com/news/latest/2026/9/24/sekiro-no-defeat-anime-series-january-2027-premiere |website=[[Crunchyroll News]] |date=September 24, 2026 |access-date=September 25, 2026}}</ref>
+|-
+| ''[[Free Fire Daybreak]]''
+| Q1/Q2 2027
+| [[Kadokawa Corporation]]
+| ''[[Free Fire (video game)|Free Fire]]''
+| [[Garena]]
+| <ref>{{Cite web|last=Mateo|first=Alex|title=Garena Free Fire Game's Free Fire Daybreak Anime Previews Story in Trailer|url=https://www.animenewsnetwork.com/news/2026-07-31/garena-free-fire-game-free-fire-daybreak-anime-previews-story-in-trailer/.240160|website=[[Anime News Network]]|date=July 30, 2026|access-date=August 2, 2026|quote=The anime will debut in spring 2027.}}</ref>
+|-
+| ''[[Sonic the Hedgehog 4 (film)|Sonic the Hedgehog 4]]''
+| {{dts|March 19, 2027}}
+| rowspan="3" | Live-action feature film
+| [[Paramount Pictures]]
+| ''[[Sonic the Hedgehog]]''
+| [[Sega]]
+| <ref>{{cite web|last=Vlessing|first=Etan|url=https://www.hollywoodreporter.com/movies/movie-news/sonic-the-hedgehog-4-release-1236114155/|title='Sonic the Hedgehog 4' Set for Spring 2027 Release|work=[[The Hollywood Reporter]]|date=January 21, 2025|access-date=January 21, 2025|archive-date=January 21, 2025|archive-url=https://web.archive.org/web/20250121204221/https://www.hollywoodreporter.com/movies/movie-news/sonic-the-hedgehog-4-release-1236114155/|url-status=live}}</ref>
+|-
+| {{sort|Legend of Zelda|''[[The Legend of Zelda (film)|The Legend of Zelda]]''}}
+| {{dts|April 30, 2027}}
+| [[Sony Pictures Releasing]]
+| ''[[The Legend of Zelda]]''
+| [[Nintendo]]
+| <ref>{{cite web |last=Garner |first=Glenn |title='The Legend of Zelda' Premiere Moves Up A Week |url=https://deadline.com/2026/05/the-legend-of-zelda-premiere-moves-up-week-1236902072/ |website=[[Deadline Hollywood]] |date=May 13, 2026 |access-date=May 14, 2026}}</ref>
+|-
+| {{sort|Minecraft|''[[A Minecraft Movie Squared]]''}}
+| {{dts|July 23, 2027}}
+| [[Warner Bros. Pictures]] 
+| ''[[Minecraft (franchise)|Minecraft]]''
+| [[Mojang Studios]]
+| <ref>{{cite web |last=Cripe |first=Michael |title=Minecraft Live May 2026: Everything Announced |url=https://www.ign.com/articles/minecraft-live-may-2026-everything-announced |website=[[IGN]] |date=May 30, 2026 |access-date=May 30, 2026 |quote=Mojang’s sequel will officially be called A Minecraft Movie Squared.}}</ref>
+|-
+| ''[[Death Stranding Isolations]]''
+| rowspan="5" | {{dts|2027}}
+| rowspan="2" | Anime television series
+| [[Disney+]]
+| ''[[Death Stranding]]''
+| [[Sony Interactive Entertainment]]
+| <ref>{{Cite web|last=Merican|first=Sara|title=Disney Unveils ''Death Stranding Isolations'' From Game Creator Hideo Kojima — APAC Showcase |url=https://deadline.com/2025/11/disney-unveils-death-stranding-isolations-from-game-creator-hideo-kojima-1236616004/|website=[[Deadline Hollywood]]|date=November 13, 2025 |access-date=November 13, 2025}}</ref>
+|-
+| ''Decapolice''
+| {{TBA}}
+| ''[[Decapolice]]''
+| [[Level-5 (company)|Level-5]]
+| <ref>{{cite web |last=Mateo |first=Alex |title=Decapolice Game's Trailer Reveals Another Delay to 2027 |url=https://www.animenewsnetwork.com/news/2026-09-10/decapolice-game-trailer-reveals-another-delay-to-2027/.241635 |website=[[Anime News Network]] |date=September 10, 2026 |access-date=September 13, 2026 |quote=The game is getting a television anime that will premiere at the same time as the game.}}</ref>
+|-
+| ''[[Horizon Zero Dawn#Film adaptation|Horizon Zero Dawn]]''
+| Live-action feature film
+| Sony Pictures Releasing
+| ''[[Horizon (video game series)|Horizon]]''
+| Sony Interactive Entertainment
+| <ref>{{cite web |last=Makuch |first=Eddie |title=Sony's Horizon Movie Gets Release-Window Update |url=https://www.gamespot.com/articles/sonys-horizon-movie-gets-release-window-update/1100-6535520/ |website=[[GameSpot]] |date=October 17, 2025 |access-date=October 11, 2026 |quote=... the upcoming Horizon live-action movie is aiming to release in 2027.}}</ref>
+|-
+| ''[[Pokémon]] Tales: The Misadventures of Sirfetch'd & Pichu''
+| Stop-motion animated series
+| Disney+
+| rowspan="2" |''[[Pokémon]]''
+| rowspan="2" |{{vgrelease|JP|[[The Pokémon Company]]|WW|Nintendo}}
+| <ref>{{cite web |last=Petski |first=Denise |title=Disney+ Greenlights Pokémon Stop-Motion Series Under New Deal |url=https://deadline.com/2026/08/disney-pokemon-stop-motion-series-distribution-deal-1237062141/ |website=[[Deadline Hollywood]] |date=August 28, 2026 |access-date=August 29, 2026 |quote=Created by animation studio Aardman, the series will debut on Disney XD and stream exclusively on Disney+ in 2027.}}</ref>
+|-
+| ''[[Pokémon: Wild Card]]'' 
+| Anime feature film
+| {{TBA}}
+| <ref>{{cite web |last1=Sanchez |first1=Miranda |title=Pokémon: Wild Card Announced for 2027 |url=https://www.ign.com/articles/pokemon-wild-card-tcg-movie-announced-for-2027 |website=[[IGN]] |access-date=September 1, 2026 |date=August 31, 2026}}</ref>
+|}
+
+==References==
+{{reflist}}
+{{History of video games|chronology}}
+[[Category:2027 in video gaming]]
+[[Category:Video games by year]]
