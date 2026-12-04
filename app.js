@@ -134,9 +134,32 @@ function cover(g, title, size = 160, cls = "thumb") {
 }
 
 function scoreClass(n) { return n >= 75 ? "is-good" : n >= 50 ? "is-mid" : "is-bad"; }
+// Eine Zahl pro Spiel: Metacritic, sonst OpenCritic, sonst Durchschnitt der Magazine (auf 100 umgerechnet)
+const PRESS = ["IGN", "GameSpot", "Game Informer", "Eurogamer", "GamesRadar+", "Famitsu", "Destructoid", "PC Gamer", "Polygon"];
+function pressScore(v) {
+  const s = String(v).replace(",", ".");
+  let m = s.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+)/);
+  if (m && Number(m[2]) > 0) return (Number(m[1]) / Number(m[2])) * 100;
+  m = s.match(/^(\d+(?:\.\d+)?)\s*%/);
+  if (m) return Number(m[1]);
+  const stars = (s.match(/★/g) || []).length;
+  return stars ? stars * 20 : null;
+}
+function scoreOf(rev) {
+  if (!rev) return null;
+  if (typeof rev.Metacritic === "number") return { n: rev.Metacritic, label: "", title: "Metacritic" };
+  if (typeof rev.OpenCritic === "number") return { n: rev.OpenCritic, label: "OC ", title: "OpenCritic: so viele Kritiker empfehlen das Spiel" };
+  const vals = PRESS.map((k) => (rev[k] ? pressScore(rev[k]) : null)).filter((x) => x != null && x >= 0 && x <= 100);
+  if (!vals.length) return null;
+  return { n: Math.round(vals.reduce((a, b) => a + b, 0) / vals.length), label: "Ø ", title: `Durchschnitt aus ${vals.length} Magazin-Wertung${vals.length > 1 ? "en" : ""}` };
+}
 function mcBadge(r) {
-  const n = r?.reviews?.Metacritic;
-  return typeof n === "number" ? el("span", { class: `mc ${scoreClass(n)}`, title: "Metacritic", text: String(n) }) : null;
+  const sc = scoreOf(r?.reviews);
+  return sc ? el("span", { class: `mc ${scoreClass(sc.n)}`, title: sc.title, text: sc.label + sc.n }) : null;
+}
+function scorePill(rev) {
+  const sc = scoreOf(rev);
+  return sc ? el("span", { class: `pill ${scoreClass(sc.n)}`, title: sc.title, text: sc.label + sc.n }) : null;
 }
 
 // ---------- Zuordnung Release <-> PS-Store ----------
@@ -301,7 +324,6 @@ function tile(v, { badge, badge2, meta } = {}) {
 
 function releaseTile(r, mode) {
   const v = viewOfRelease(r);
-  const mc = reviewsOf(v)?.Metacritic;
   let badge = null;
   const meta = [];
   if (mode === "soon" && r.date) {
@@ -312,16 +334,14 @@ function releaseTile(r, mode) {
     meta.push(el("b", { text: priceText(v.store) }));
     if (v.store.d > 0) badge = el("span", { class: "pill pill--hot", text: `−${v.store.d} %` });
   }
-  const badge2 = typeof mc === "number" ? el("span", { class: `pill ${scoreClass(mc)}`, text: String(mc) }) : null;
-  return tile(v, { badge, badge2, meta });
+  return tile(v, { badge, badge2: scorePill(reviewsOf(v)), meta });
 }
 
 function dealTile(g) {
   const v = viewOfStore(g);
-  const mc = reviewsOf(v)?.Metacritic;
   return tile(v, {
     badge: el("span", { class: "pill pill--hot", text: `−${g.d} %` }),
-    badge2: typeof mc === "number" ? el("span", { class: `pill ${scoreClass(mc)}`, text: String(mc) }) : null,
+    badge2: scorePill(reviewsOf(v)),
     meta: [el("b", { text: euro(g.f) }), el("s", { text: euro(g.b) })],
   });
 }
@@ -629,7 +649,8 @@ function pageGame(route) {
   if (r?.date) tags.append(el("span", { class: "tag", text: upcoming ? `erscheint ${countdownText(daysUntil(r.date))}` : fmtDate(r.date, { day: "numeric", month: "short", year: "numeric" }) }));
   else if (r) tags.append(el("span", { class: "tag", text: approxDe(r.approx) }));
   const allRev = reviewsOf(v);
-  if (typeof allRev?.Metacritic === "number") tags.append(el("span", { class: `tag mc ${scoreClass(allRev.Metacritic)}`, style: "height:auto", text: `Metacritic ${allRev.Metacritic}` }));
+  const sc = scoreOf(allRev);
+  if (sc) tags.append(el("span", { class: `tag mc ${scoreClass(sc.n)}`, style: "height:auto", title: sc.title, text: sc.label ? `${sc.label === "OC " ? "OpenCritic" : "Presse Ø"} ${sc.n}` : `Metacritic ${sc.n}` }));
 
   const watchBtn = el("button", { type: "button", class: "btn" });
   const setWatchText = () => { const on = isWatched(v); watchBtn.setAttribute("aria-pressed", String(on)); watchBtn.textContent = on ? "♥ Gemerkt" : "♡ Merken"; };
