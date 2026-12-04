@@ -80,34 +80,39 @@ async function searchOne(token, title, platform, condition) {
   return best;
 }
 
-// games: [{ title, platform }] -> { "<norm titel>|PS5": { new, used, at } }
-export async function ebayPrices(games, { id, secret, previous = {}, maxCalls = 1600 }) {
+// games: [{ title, platform, key? }] -> { prices: { "<key>": { new, used, at } }, checked: [keys], calls, found }
+// Läuft mit 3 parallelen Abfragen, bis maxCalls oder deadline erreicht ist.
+export async function ebayPrices(games, { id, secret, maxCalls = 2400, deadline = Infinity, workers = 3 }) {
   const token = await ebayToken(id, secret);
-  const out = {};
-  let calls = 0, found = 0;
+  const prices = {};
+  const checked = [];
+  let calls = 0, found = 0, next = 0, stop = false;
   const errors = {};
-  for (const g of games) {
-    const key = `${norm(g.title)}|${g.platform}`;
-    if (calls + 2 > maxCalls) { if (previous[key]) out[key] = previous[key]; continue; }
-    try {
+  async function worker() {
+    while (!stop && next < games.length) {
+      if (calls + 2 > maxCalls || Date.now() > deadline) { stop = true; break; }
+      const g = games[next++];
+      const key = g.key || `${norm(g.title)}|${g.platform}`;
       const entry = { at: new Date().toISOString() };
+      let failed = false;
       for (const cond of ["new", "used"]) {
         calls++;
         try {
           const best = await searchOne(token, g.title, g.platform, cond);
           if (best) entry[cond] = best;
         } catch (err) {
-          if (/Tageslimit/.test(err.message)) throw err;
+          if (/Tageslimit/.test(err.message)) { stop = true; failed = true; break; }
           errors[cond] = (errors[cond] || 0) + 1;
+          failed = true;
         }
         await sleep(250);
       }
-      if (entry.new || entry.used) { out[key] = entry; found++; }
-    } catch (err) {
-      if (previous[key]) out[key] = previous[key];
-      if (/Tageslimit/.test(err.message)) break;
+      if (failed && !entry.new && !entry.used) continue; // alter Stand bleibt
+      checked.push(key);
+      if (entry.new || entry.used) { prices[key] = entry; found++; }
     }
   }
+  await Promise.all(Array.from({ length: workers }, worker));
   if (Object.keys(errors).length) console.warn("eBay-Fehler pro Zustand:", JSON.stringify(errors));
-  return { prices: out, calls, found };
+  return { prices, checked, calls, found };
 }

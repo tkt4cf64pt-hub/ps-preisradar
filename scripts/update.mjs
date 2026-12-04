@@ -272,33 +272,86 @@ async function updateReleases() {
 }
 
 // ---------- Disc-Preise (eBay, offizielle Schnittstelle) ----------
-const EBAY_EVERY_H = 12; // eBay erlaubt 5.000 Abfragen pro Tag
+// eBay erlaubt 5.000 Abfragen pro Tag. Neue Spiele (letzte 2 Jahre, Vorbestellungen)
+// werden bei jedem Lauf abgefragt, ältere bekannte Spiele (mit Wertung) reihum alle paar Tage.
+const EBAY_EVERY_H = 12; // neue Spiele höchstens alle 12 Stunden
+const EBAY_DAY_LIMIT = 4500; // Puffer unter dem eBay-Tageslimit von 5.000
+const EBAY_BUDGET_MS = 30 * 60 * 1000;
+const EBAY_OLD_EVERY_DAYS = 3;
 
 async function updateEbay() {
   const id = process.env.EBAY_CLIENT_ID, secret = process.env.EBAY_CLIENT_SECRET;
   if (!id || !secret) { console.log("eBay: keine Zugangsdaten hinterlegt, übersprungen."); return; }
   const file = join(DATA, "ebay.json");
   const prev = await readJson(file, null);
-  if (prev?.updated && Date.now() - new Date(prev.updated) < EBAY_EVERY_H * 3600 * 1000 && !process.env.FORCE_EBAY) {
-    console.log(`eBay: Stand ist jünger als ${EBAY_EVERY_H} Std., übersprungen.`);
-    return;
-  }
+  const day = new Date().toISOString().slice(0, 10);
+  // Ältere Stände ohne Zähler: Lauf von heute mit rund 1.700 Abfragen annehmen
+  const usedToday = prev?.usage ? (prev.usage.day === day ? prev.usage.calls : 0) : (prev?.updated?.startsWith(day) ? 1700 : 0);
+  const callsLeft = EBAY_DAY_LIMIT - usedToday;
+  if (callsLeft < 50) { console.log("eBay: Tageskontingent aufgebraucht, übersprungen."); return; }
+  const { ebayPrices, norm } = await import("./ebay.mjs");
+  const { baseName } = await import("./storeratings.mjs");
   const rel = await readJson(join(DATA, "releases.json"), { games: [] });
+  const cat = await readJson(join(DATA, "catalog.json"), { games: [] });
+  const ratings = (await readJson(join(DATA, "ratings.json"), {})).ratings || {};
   const now = new Date();
   const from = new Date(now); from.setFullYear(from.getFullYear() - 2);
   const until = new Date(now); until.setDate(until.getDate() + 60);
   const iso = (d) => d.toISOString().slice(0, 10);
-  // bekannte Spiele der letzten zwei Jahre und Vorbestellungen der nächsten 60 Tage
-  const games = [];
+
+  // 1) bekannte Spiele der letzten zwei Jahre und Vorbestellungen der nächsten 60 Tage
+  const recent = [];
+  const seen = new Set();
   for (const r of rel.games) {
     if (!r.wiki || !r.date || r.date < iso(from) || r.date > iso(until)) continue;
-    for (const platform of r.platforms) games.push({ title: r.title, platform });
+    for (const platform of r.platforms) {
+      const key = `${norm(r.title)}|${platform}`;
+      if (!seen.has(key)) { seen.add(key); recent.push({ title: r.title, platform, key }); }
+    }
   }
-  games.sort((a, b) => a.title.localeCompare(b.title));
-  const { ebayPrices } = await import("./ebay.mjs");
-  const { prices, calls, found } = await ebayPrices(games, { id, secret, previous: prev?.prices || {} });
-  await writeFile(file, JSON.stringify({ updated: new Date().toISOString(), source: "eBay Browse API (EBAY_DE)", prices }).replace(/\},"/g, '},\n"') + "\n");
-  console.log(`eBay: ${found} von ${games.length} Spielen mit Angebot (${calls} Abfragen)`);
+  // 2) ältere Spiele aus dem PS Store, die eine Wertung haben (also bekannt sind)
+  const platformsOf = new Map();
+  for (const g of cat.games) {
+    if (g.k !== "Vollversion") continue;
+    const k = norm(baseName(g.n));
+    if (!platformsOf.has(k)) platformsOf.set(k, new Set());
+    for (const p of g.p.split("/")) if (p === "PS4" || p === "PS5") platformsOf.get(k).add(p);
+  }
+  const old = [];
+  for (const r of rel.games) {
+    if (!r.wiki || !r.reviews || !r.date || r.date >= iso(from)) continue;
+    for (const platform of r.platforms) {
+      const key = `${norm(r.title)}|${platform}`;
+      if (!seen.has(key)) { seen.add(key); old.push({ title: r.title, platform, key, mc: r.reviews.Metacritic || 0 }); }
+    }
+  }
+  for (const [k, v] of Object.entries(ratings)) {
+    const title = String(v.w || "").replace(/\s*\([^)]*\)\s*$/, "");
+    for (const platform of platformsOf.get(k) || []) {
+      const key = `${k}|${platform}`;
+      if (title && !seen.has(key)) { seen.add(key); old.push({ title, platform, key, mc: v.r?.Metacritic || 0 }); }
+    }
+  }
+  const prevPrices = prev?.prices || {};
+  const checkedFile = join(DATA, "ebay-checked.json");
+  const lastChecked = (await readJson(checkedFile, {})).checked || {};
+  for (const [k, v] of Object.entries(prevPrices)) if (!lastChecked[k] && v.at) lastChecked[k] = v.at;
+  const due = (list, ms) => list
+    .filter((g) => !lastChecked[g.key] || Date.now() - new Date(lastChecked[g.key]) > ms)
+    .sort((a, b) => (lastChecked[a.key] || "").localeCompare(lastChecked[b.key] || "") || (b.mc || 0) - (a.mc || 0)); // bestbewertete zuerst
+  const games = [...due(recent, (EBAY_EVERY_H - 1) * 3600000), ...due(old, EBAY_OLD_EVERY_DAYS * 86400000)];
+  if (!games.length) { console.log("eBay: nichts fällig."); return; }
+
+  const { prices, checked, calls, found } = await ebayPrices(games, { id, secret, maxCalls: callsLeft, deadline: Date.now() + EBAY_BUDGET_MS });
+  // alten Stand übernehmen, neu geprüfte Spiele ersetzen, nicht mehr gesuchte Spiele entfernen
+  const out = {};
+  for (const [k, v] of Object.entries(prevPrices)) if (seen.has(k)) out[k] = v;
+  const stamp = new Date().toISOString();
+  for (const k of checked) { lastChecked[k] = stamp; if (prices[k]) out[k] = prices[k]; else delete out[k]; }
+  for (const k of Object.keys(lastChecked)) if (!seen.has(k)) delete lastChecked[k];
+  await writeFile(file, JSON.stringify({ updated: stamp, source: "eBay Browse API (EBAY_DE)", usage: { day, calls: usedToday + calls }, prices: out }).replace(/\},"/g, '},\n"') + "\n");
+  await writeFile(checkedFile, JSON.stringify({ checked: lastChecked }) + "\n");
+  console.log(`eBay: ${checked.length} von ${games.length} fälligen Spielen geprüft, ${found} mit Angebot, insgesamt ${Object.keys(out).length} Spiele mit Preis (${calls} Abfragen)`);
 }
 
 // ---------- Wertungen für ältere Spiele aus dem PS Store ----------

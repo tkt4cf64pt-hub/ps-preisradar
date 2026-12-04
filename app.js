@@ -595,7 +595,9 @@ function platformOf(v) {
 }
 function ebayOf(v) {
   const { pf } = platformOf(v);
-  return state.ebay[`${norm(v.release ? v.release.title : v.title)}|${pf}`] || null;
+  const keys = [v.release ? v.release.title : v.title, baseName(v.title), v.store ? baseName(v.store.n) : null, storeRating(v.store)?.w?.replace(/\s*\([^)]*\)\s*$/, "")];
+  for (const t of keys) if (t && state.ebay[`${norm(t)}|${pf}`]) return state.ebay[`${norm(t)}|${pf}`];
+  return null;
 }
 function bestEbay(v) {
   const eb = ebayOf(v);
