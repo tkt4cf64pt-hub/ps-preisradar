@@ -241,7 +241,7 @@ export function parseReviews(text) {
   for (const [field, name] of Object.entries(REVIEW_FIELDS)) {
     const m = chunk.match(new RegExp(`\\|\\s*${field}\\s*=\\s*([^|\\n}]*)`));
     if (!m) continue;
-    const full = plain(m[1]);
+    const full = plain(m[1].replace(/\{\{[^}]*$/, "")); // abgeschnittene Vorlagen wie "{{cite web" entfernen
     let v = field === "MC" ? full : full.replace(/\s*\(.*$/, "").trim();
     if (!v || (field !== "MC" && v.length > 30)) continue;
     if (field !== "MC" && field !== "OC") v = v.split(/,\s*/)[0];
