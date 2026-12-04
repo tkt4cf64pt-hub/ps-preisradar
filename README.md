@@ -40,6 +40,10 @@ aktualisiert sich von selbst.
 - **Releases und Wertungen:** `scripts/releases.mjs` liest täglich die Wikipedia-Listen
   „List of video games released in <Jahr>“ und die Wertungen aus den Artikeln der Spiele
   (`data/releases.json`). Bei Portierungen stammen die Wertungen oft von der Originalversion.
+- **Wertungen älterer Spiele:** `scripts/storeratings.mjs` sucht für Spiele aus dem PS Store, die
+  nicht in den Release-Listen stehen (z. B. Overwatch), den passenden Wikipedia-Artikel und liest
+  dessen Wertungen (`data/ratings.json`). Jeder Lauf prüft höchstens 8 Minuten lang und macht beim
+  nächsten Mal weiter; gefundene Spiele werden alle 30 Tage neu geprüft.
 - **Disc-Preise:** eBay über die offizielle Browse API (`scripts/ebay.mjs`, täglich,
   `data/ebay.json`): günstigstes Sofort-Kaufen-Angebot neu und gebraucht inklusive Versand, für
   bekannte Spiele der letzten zwei Jahre und Vorbestellungen der nächsten 60 Tage. Dafür braucht

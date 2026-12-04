@@ -56,7 +56,7 @@ const isGameRoute = (k) => k === "spiel" || k === "store";
 const $ = (id) => document.getElementById(id);
 const state = {
   store: [], storeById: new Map(), storeByNorm: new Map(), catalogUpdated: null,
-  releases: [], releasesUpdated: null, ebay: {}, ebayUpdated: null,
+  releases: [], releasesUpdated: null, ebay: {}, ebayUpdated: null, ratings: {}, ratingsUpdated: null, topRange: "2y",
   limit: 60, notable: true, dealSort: "off", gameTab: "preise", suggest: [], active: -1,
 };
 const matchCache = new Map();
@@ -101,6 +101,17 @@ const typeDe = (t) => (t ? t.split(/,\s*|\s*\+\s*/).map((x) => TYPES_DE[x] || x)
 const hue = (s) => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
 const countdownText = (d) => (d === 0 ? "heute" : d === 1 ? "morgen" : `in ${d} T.`);
 const priceText = (g) => (g.s && g.f === 0 ? "Im Abo" : euro(g.f));
+// "ELDEN RING PS4 & PS5 – Deluxe Edition" -> "ELDEN RING" (wie scripts/storeratings.mjs)
+const baseName = (n) => String(n).replace(/[™®©]/g, "")
+  .replace(/\s*\((?:ps4|ps5|playstation)[^)]*\)/gi, "")
+  .replace(/\s*[-–—:]\s*(standard|deluxe|digital|ultimate|gold|complete|definitive|game of the year|goty|director.?s cut|enhanced|ps4|ps5|playstation)\b.*$/i, "")
+  .replace(/\s+(ps4|ps5)(\s*(&|und|and|\/)\s*(ps4|ps5))?\s*$/i, "")
+  .replace(/\s+(standard|deluxe|digital|ultimate|gold|complete|definitive) edition\s*$/i, "")
+  .replace(/\s+/g, " ").trim();
+// Wertungen: aus den Release-Listen, sonst aus data/ratings.json (ältere Spiele)
+const storeRating = (g) => (g ? state.ratings[norm(baseName(g.n))] || null : null);
+const reviewsOf = (v) => v.release?.reviews || storeRating(v.store)?.r || null;
+const wikiOf = (v) => v.release?.wiki || storeRating(v.store)?.w || null;
 
 function approxDe(a) {
   if (!a) return "Termin offen";
@@ -201,7 +212,7 @@ function suggestRow(item, i) {
   if (s) {
     right.append(priceText(s));
     if (s.d > 0) right.append(el("small", { text: `−${s.d} %` }));
-  } else if (mcBadge(r)) right.append(mcBadge(r));
+  } else if (mcBadge({ reviews: reviewsOf(v) })) right.append(mcBadge({ reviews: reviewsOf(v) }));
   const li = el("li", { role: "option", id: `sg-${i}`, "aria-selected": String(i === state.active) },
     cover(s, v.title, 88),
     el("span", {}, el("span", { class: "s-name", text: v.title }), el("span", { class: "s-meta", text: meta.join(" · ") })),
@@ -290,7 +301,7 @@ function tile(v, { badge, badge2, meta } = {}) {
 
 function releaseTile(r, mode) {
   const v = viewOfRelease(r);
-  const mc = r.reviews?.Metacritic;
+  const mc = reviewsOf(v)?.Metacritic;
   let badge = null;
   const meta = [];
   if (mode === "soon" && r.date) {
@@ -307,7 +318,7 @@ function releaseTile(r, mode) {
 
 function dealTile(g) {
   const v = viewOfStore(g);
-  const mc = v.release?.reviews?.Metacritic;
+  const mc = reviewsOf(v)?.Metacritic;
   return tile(v, {
     badge: el("span", { class: "pill pill--hot", text: `−${g.d} %` }),
     badge2: typeof mc === "number" ? el("span", { class: `pill ${scoreClass(mc)}`, text: String(mc) }) : null,
@@ -468,10 +479,53 @@ function pageNew() {
   ];
 }
 
+// Alle Spiele aus dem PS Store mit Metacritic-Wertung, egal wie alt
+function topAllList() {
+  const pf = pfPref();
+  const seen = new Set();
+  const out = [];
+  for (const r of state.releases) {
+    if (typeof r.reviews?.Metacritic !== "number" || (pf && !r.platforms.includes(pf)) || !r.date || daysUntil(r.date) > 0) continue;
+    seen.add(r._n);
+    out.push({ v: viewOfRelease(r), mc: r.reviews.Metacritic });
+  }
+  for (const g of state.store) {
+    if (g.k !== "Vollversion" || (pf && !g.p.includes(pf))) continue;
+    const key = norm(baseName(g.n));
+    const mc = state.ratings[key]?.r?.Metacritic;
+    if (typeof mc !== "number" || seen.has(key)) continue;
+    seen.add(key);
+    const v = viewOfStore(g);
+    v.title = (state.ratings[key].w || "").replace(/\s*\([^)]*\)\s*$/, "") || clean(baseName(g.n)) || v.title;
+    out.push({ v, mc });
+  }
+  return out.sort((a, b) => b.mc - a.mc || a.v.title.localeCompare(b.v.title));
+}
+
+function storeRow(v, rank) {
+  const s = v.store;
+  const meta = [s ? s.p : v.release?.platforms.join("/"), v.release?.date ? fmtDate(v.release.date, { year: "numeric" }) : null, v.release?.genre].filter(Boolean).join(" · ");
+  const right = el("span", { class: "s-right" }, mcBadge({ reviews: reviewsOf(v) }), s ? el("small", { text: priceText(s) + (s.d > 0 ? ` −${s.d} %` : "") }) : null);
+  return el("li", {}, el("a", { class: "row", href: hrefOf(v), style: "text-decoration:none" },
+    el("span", { class: `rank${rank <= 3 ? ` is-${rank}` : ""}`, text: String(rank) }),
+    cover(s, v.title, 112), el("span", { style: "min-width:0" }, el("span", { class: "s-name", text: v.title }), el("span", { class: "s-meta", text: meta })), right));
+}
+
 function pageTop() {
+  const chip = (key, label) => el("button", { type: "button", class: "chip", "aria-pressed": String(state.topRange === key), text: label,
+    onclick: () => { state.topRange = key; state.limit = 60; render(false); } });
+  const chips = el("div", { class: "chips" }, chip("2y", "Letzte 2 Jahre"), chip("all", "Alle Zeiten"));
+  if (state.topRange === "all") {
+    const items = topAllList();
+    return [
+      pageHead("Best", "bewertet", "Alle Spiele im PS Store mit Metacritic-Wertung, auch ältere.", chips),
+      items.length ? el("ol", { class: "rows", style: "padding:0" }, ...items.slice(0, state.limit).map((x, i) => storeRow(x.v, i + 1))) : empty("Noch keine Wertungen", "Die Wertungen werden noch geladen."),
+      moreButton(items.length),
+    ];
+  }
   const items = topList();
   return [
-    pageHead("Best", "bewertet", "Die Spiele der letzten zwei Jahre mit der höchsten Metacritic-Wertung."),
+    pageHead("Best", "bewertet", "Die Spiele der letzten zwei Jahre mit der höchsten Metacritic-Wertung.", chips),
     items.length ? el("ol", { class: "rows", style: "padding:0" }, ...items.slice(0, state.limit).map((r, i) => releaseRow(r, "top", i + 1))) : empty("Noch keine Wertungen", "Die Wertungen werden noch geladen."),
     moreButton(items.length),
   ];
@@ -574,7 +628,8 @@ function pageGame(route) {
   if (!r && s) tags.append(el("span", { class: "tag", text: s.k }));
   if (r?.date) tags.append(el("span", { class: "tag", text: upcoming ? `erscheint ${countdownText(daysUntil(r.date))}` : fmtDate(r.date, { day: "numeric", month: "short", year: "numeric" }) }));
   else if (r) tags.append(el("span", { class: "tag", text: approxDe(r.approx) }));
-  if (typeof r?.reviews?.Metacritic === "number") tags.append(el("span", { class: `tag mc ${scoreClass(r.reviews.Metacritic)}`, style: "height:auto", text: `Metacritic ${r.reviews.Metacritic}` }));
+  const allRev = reviewsOf(v);
+  if (typeof allRev?.Metacritic === "number") tags.append(el("span", { class: `tag mc ${scoreClass(allRev.Metacritic)}`, style: "height:auto", text: `Metacritic ${allRev.Metacritic}` }));
 
   const watchBtn = el("button", { type: "button", class: "btn" });
   const setWatchText = () => { const on = isWatched(v); watchBtn.setAttribute("aria-pressed", String(on)); watchBtn.textContent = on ? "♥ Gemerkt" : "♡ Merken"; };
@@ -610,7 +665,7 @@ function pageGame(route) {
   const panel = el("div", { role: "tabpanel" });
   const fillPanel = () => {
     if (state.gameTab === "wertungen") {
-      const rev = r?.reviews;
+      const rev = allRev;
       const scores = el("div", { class: "scores" });
       if (rev) {
         if (typeof rev.Metacritic === "number") scores.append(el("div", { class: `score score--big ${scoreClass(rev.Metacritic)}` }, el("b", { text: String(rev.Metacritic) }), el("span", { text: "Metacritic" })));
@@ -636,7 +691,7 @@ function pageGame(route) {
         addFact("Edition", s.k);
       }
       const links = el("ul", { class: "shops" });
-      if (r?.wiki) links.append(...shopLinks([{ name: "Wikipedia", hint: "Handlung, Entwicklung, Rezeption", url: wikiUrl(r.wiki) }], v.title, pf));
+      if (wikiOf(v)) links.append(...shopLinks([{ name: "Wikipedia", hint: "Handlung, Entwicklung, Rezeption", url: wikiUrl(wikiOf(v)) }], v.title, pf));
       links.append(...shopLinks([{ name: "YouTube", hint: "Trailer und Gameplay", url: "https://www.youtube.com/results?search_query={q}+trailer" }], v.title, pf));
       panel.replaceChildren(
         el("div", { class: "card" }, el("div", { class: "card__head" }, el("h3", { text: "Steckbrief" })), facts.childElementCount ? facts : el("p", { class: "none", text: "Keine Angaben gefunden." })),
@@ -779,6 +834,14 @@ async function refresh() {
       changed = true;
     }
   } catch { /* noch keine eBay-Daten */ }
+  try {
+    const ra = await getJson("data/ratings.json");
+    if (ra.updated !== state.ratingsUpdated && ra.ratings && typeof ra.ratings === "object") {
+      state.ratings = ra.ratings;
+      state.ratingsUpdated = ra.updated || null;
+      changed = true;
+    }
+  } catch { /* noch keine Store-Wertungen */ }
   if (changed) {
     matchCache.clear();
     const y = window.scrollY;

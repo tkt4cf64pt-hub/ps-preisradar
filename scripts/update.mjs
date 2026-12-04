@@ -188,8 +188,30 @@ async function updateEbay() {
   console.log(`eBay: ${found} von ${games.length} Spielen mit Angebot (${calls} Abfragen)`);
 }
 
+// ---------- Wertungen für ältere Spiele aus dem PS Store ----------
+// data/ratings.json (für die Seite) und data/ratings-checked.json (Fortschritt)
+async function updateStoreRatings() {
+  const { storeRatings, baseName, norm } = await import("./storeratings.mjs");
+  const cat = await readJson(join(DATA, "catalog.json"), { games: [] });
+  const rel = await readJson(join(DATA, "releases.json"), { games: [] });
+  const known = new Set(rel.games.filter((r) => r.reviews).map((r) => norm(r.title)));
+  const names = new Map();
+  for (const g of cat.games) {
+    if (g.k !== "Vollversion") continue;
+    const b = baseName(g.n);
+    const k = norm(b);
+    if (k.length > 1 && !known.has(k) && !names.has(k)) names.set(k, b);
+  }
+  const prevFound = await readJson(join(DATA, "ratings.json"), {});
+  const prevChecked = await readJson(join(DATA, "ratings-checked.json"), {});
+  const { found, checked, done, open } = await storeRatings(names, { found: prevFound.ratings, checked: prevChecked.checked });
+  await writeFile(join(DATA, "ratings.json"), JSON.stringify({ updated: new Date().toISOString(), source: "Wikipedia (Video game reviews)", ratings: found }).replace(/\},"/g, '},\n"') + "\n");
+  await writeFile(join(DATA, "ratings-checked.json"), JSON.stringify({ checked }) + "\n");
+  console.log(`Store-Wertungen: ${done} Spiele geprüft, ${Object.keys(found).length} mit Wertung, ${open} noch offen`);
+}
+
 await mkdir(DATA, { recursive: true });
-for (const [name, job] of [["PS-Store-Katalog", updateCatalog], ["Releases", updateReleases], ["eBay", updateEbay]]) {
+for (const [name, job] of [["PS-Store-Katalog", updateCatalog], ["Releases", updateReleases], ["eBay", updateEbay], ["Store-Wertungen", updateStoreRatings]]) {
   try {
     await job();
   } catch (err) {
