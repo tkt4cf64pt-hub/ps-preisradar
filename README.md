@@ -2,7 +2,7 @@
 
 Eine Website, auf der du PS5- und PS4-Spiele suchst und direkt zu den Preisen in den
 wichtigsten Shops springst. Dazu kommende Releases, neue Spiele und Wertungen.
-Ein GitHub-Job aktualisiert die Daten alle 2 Stunden. Die geöffnete Seite lädt sie
+Ein GitHub-Job aktualisiert die Daten einmal täglich gegen 12 Uhr (im Sommer gegen 13 Uhr). Die geöffnete Seite lädt sie
 alle 10 Minuten neu.
 
 ## Was die Seite kann
@@ -34,13 +34,13 @@ aktualisiert sich von selbst.
 
 ## Woher die Daten kommen
 
-- **Digitale Preise:** `scripts/update.mjs` lädt alle 2 Stunden den Katalog über die inoffizielle
+- **Digitale Preise:** `scripts/update.mjs` lädt täglich den Katalog über die inoffizielle
   Schnittstelle, mit der store.playstation.com seine Kategorieseiten füllt (`data/catalog.json`).
   Sony kann sie jederzeit ändern. Dann bleibt der letzte Stand erhalten.
-- **Releases und Wertungen:** `scripts/releases.mjs` liest alle 12 Stunden die Wikipedia-Listen
+- **Releases und Wertungen:** `scripts/releases.mjs` liest täglich die Wikipedia-Listen
   „List of video games released in <Jahr>“ und die Wertungen aus den Artikeln der Spiele
   (`data/releases.json`). Bei Portierungen stammen die Wertungen oft von der Originalversion.
-- **Disc-Preise:** eBay über die offizielle Browse API (`scripts/ebay.mjs`, alle 12 Stunden,
+- **Disc-Preise:** eBay über die offizielle Browse API (`scripts/ebay.mjs`, täglich,
   `data/ebay.json`): günstigstes Sofort-Kaufen-Angebot neu und gebraucht inklusive Versand, für
   bekannte Spiele der letzten zwei Jahre und Vorbestellungen der nächsten 60 Tage. Dafür braucht
   das Repo die Secrets `EBAY_CLIENT_ID` und `EBAY_CLIENT_SECRET`

@@ -1,10 +1,11 @@
-# Holt alle 2 Stunden die PS-Store-Preise (Releases und Wertungen alle 12 Stunden)
+# Holt einmal täglich um 11:00 UTC (12 Uhr Winterzeit, 13 Uhr Sommerzeit) PS-Store-Preise,
+# Releases, Wertungen und eBay-Preise
 # und veröffentlicht die Seite auf GitHub Pages.
 name: Daten aktualisieren und veröffentlichen
 
 on:
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "0 11 * * *"
   workflow_dispatch:
   push:
     branches: [main]

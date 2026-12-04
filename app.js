@@ -453,7 +453,7 @@ function timeAgo(iso) {
 function renderStamp() {
   const s = $("stamp");
   if (!state.catalogUpdated && !state.releasesUpdated) { s.textContent = "Noch keine Daten"; s.classList.add("is-stale"); return; }
-  s.classList.toggle("is-stale", !state.catalogUpdated || Date.now() - new Date(state.catalogUpdated) > 6 * 3600 * 1000);
+  s.classList.toggle("is-stale", !state.catalogUpdated || Date.now() - new Date(state.catalogUpdated) > 30 * 3600 * 1000);
   s.textContent = `Preise ${timeAgo(state.catalogUpdated)} · Releases ${timeAgo(state.releasesUpdated)}`;
 }
 
