@@ -28,6 +28,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Neuesten Datenstand holen
+        run: git pull --ff-only origin main || true
       - name: Preise, Releases und Wertungen abrufen
         run: node scripts/update.mjs
         env:
