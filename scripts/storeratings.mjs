@@ -53,6 +53,13 @@ export function wikiTitle(n) {
   return t.length < 250 ? t : null;
 }
 
+// Weiterleitungen können auf ein anderes Spiel der Reihe zeigen ("Danger Zone 2" -> "Danger Zone").
+// Jede Zahl im Store-Namen muss deshalb auch im Artikeltitel stehen.
+export function sameGame(key, article) {
+  const words = new Set(norm(String(article).replace(/\s*\([^)]*\)\s*$/, "")).split(" "));
+  return key.split(" ").filter((w) => /^\d+$/.test(w)).every((w) => words.has(w));
+}
+
 function isPlayStation(text) {
   const i = text.search(/\{\{\s*Infobox video game/i);
   if (i < 0) return false;
@@ -89,7 +96,7 @@ export async function storeRatings(names, previous, { budgetMs = 8 * 60 * 1000, 
           const text = texts.get(a);
           if (!text || !isPlayStation(text)) continue;
           const r = parseReviews(text);
-          if (r) found[k] = { w: a, r };
+          if (r && sameGame(k, a)) found[k] = { w: a, r };
         }
       }
       const now = new Date().toISOString().slice(0, 10);
@@ -101,8 +108,8 @@ export async function storeRatings(names, previous, { budgetMs = 8 * 60 * 1000, 
     }
     await sleep(700);
   }
-  // Einträge entfernen, die nicht mehr im Katalog sind
-  for (const k of Object.keys(found)) if (!names.has(k)) delete found[k];
+  // Einträge entfernen, die nicht mehr im Katalog sind oder nicht passen
+  for (const k of Object.keys(found)) if (!names.has(k) || !sameGame(k, found[k].w)) delete found[k];
   for (const k of Object.keys(checked)) if (!names.has(k)) delete checked[k];
   return { found, checked, done, open: todo.length - done };
 }

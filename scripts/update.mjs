@@ -82,6 +82,106 @@ function toEntry(p, platform) {
   };
 }
 
+// Die PS4-/PS5-Kategorien sind unvollständig (z. B. fehlt Batman: Arkham Knight).
+// Die Gesamtliste "Alle Spiele" (nach Verkäufen sortiert, max. 10.000) enthält sie,
+// aber ohne Preise. Für fehlende Spiele wird der Preis einzeln abgefragt.
+const ALL_GAMES = "28c9c2b2-cecc-415c-9a08-482a605cb104";
+const CONCEPT_HASH = "906eef4a71644e7c6c9c7b300b68754e385f01149240c1767bbca493c5d92485";
+const normName = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[™®©]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+
+async function storeQuery(operationName, hash, variables) {
+  const params = new URLSearchParams({ operationName, variables: JSON.stringify(variables), extensions: JSON.stringify({ persistedQuery: { version: 1, sha256Hash: hash } }) });
+  const res = await fetch(`${STORE_API}?${params}`, {
+    headers: { "user-agent": UA, "content-type": "application/json", "x-psn-store-locale-override": "de-DE" },
+    signal: AbortSignal.timeout(60000),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+async function fetchConcepts() {
+  const concepts = [];
+  for (let offset = 0; offset < 10000; offset += PAGE) {
+    const body = await storeQuery("categoryGridRetrieve", GRID_HASH, { id: ALL_GAMES, pageArgs: { size: PAGE, offset }, sortBy: null, filterBy: [], facetOptions: [] });
+    const grid = body?.data?.categoryGridRetrieve;
+    if (!grid) break;
+    concepts.push(...(grid.concepts || []));
+    if (grid.pageInfo?.isLast) break;
+    await sleep(1500);
+  }
+  return concepts;
+}
+
+async function conceptInfo(id) {
+  const body = await storeQuery("queryRetrieveTelemetryDataPDPConcept", CONCEPT_HASH, { conceptId: id });
+  return body?.data?.conceptRetrieve?.defaultProduct || null;
+}
+
+// Fehlende Spiele ergänzen; nebenbei die Spielerwertung (Sterne) merken
+async function addMissingConcepts(concepts, byId, stars) {
+  const names = new Set([...byId.values()].map((g) => normName(g.n)));
+  const missing = concepts.filter((c) => c.name && !(c.products || []).some((p) => byId.has(p.id)) && !names.has(normName(c.name)));
+  let added = 0;
+  for (const c of missing.slice(0, 600)) {
+    try {
+      const prod = await conceptInfo(c.id);
+      if (prod) noteStars(stars, c, prod);
+      const price = prod?.webctas?.find((w) => w.price)?.price;
+      if (!prod?.id || !price || byId.has(prod.id)) continue;
+      const free = /kostenlos|free|gratis/i.test(price.discountedPrice || "");
+      const now = free ? 0 : euroToNumber(price.discountedPrice);
+      const base = free ? 0 : euroToNumber(price.basePrice) ?? now;
+      if (now == null) continue; // "Nicht verfügbar"
+      const media = c.media || [];
+      const img = (media.find((m) => m.role === "MASTER") || media.find((m) => m.role === "GAMEHUB_COVER_ART") || {}).url || "";
+      byId.set(prod.id, {
+        id: prod.id,
+        n: prod.name || c.name,
+        p: /^PPSA/.test(prod.npTitleId || "") ? "PS5" : "PS4",
+        k: "Vollversion",
+        b: base,
+        f: now,
+        d: base > now ? Math.round((1 - now / base) * 100) : 0,
+        s: 0,
+        u: 0,
+        i: img.startsWith(IMG_PREFIX) ? img.slice(IMG_PREFIX.length) : "",
+      });
+      added++;
+    } catch { /* einzelnes Spiel überspringen */ }
+    await sleep(300);
+  }
+  return added;
+}
+
+// ---------- Spielerwertung im PS Store (Sterne) ----------
+// data/psrating.json: { ratings: { "<norm titel>": { s: 4.64, c: "<concept id>", at: "YYYY-MM-DD" } } }
+// Pro Lauf höchstens STARS_BUDGET_MS, meistverkaufte Spiele zuerst, nach 30 Tagen erneut.
+const STARS_BUDGET_MS = 6 * 60 * 1000;
+const starKey = (name) => normName(String(name)
+  .replace(/\s*\((?:ps4|ps5|playstation)[^)]*\)/gi, "")
+  .replace(/\s*[-–—:]\s*(standard|deluxe|digital|ultimate|gold|complete|definitive|game of the year|goty|director.?s cut|enhanced|ps4|ps5|playstation)\b.*$/i, "")
+  .replace(/\s+(ps4|ps5)(\s*(&|und|and|\/)\s*(ps4|ps5))?\s*$/i, "")
+  .replace(/\s+(standard|deluxe|digital|ultimate|gold|complete|definitive) edition\s*$/i, ""));
+function noteStars(stars, c, prod) {
+  const s = prod?.starRating?.averageRating;
+  const key = starKey(c.name);
+  if (!key) return;
+  stars[key] = { ...(typeof s === "number" && s > 0 ? { s: Math.round(s * 100) / 100 } : {}), c: c.id, at: new Date().toISOString().slice(0, 10) };
+}
+async function updateStars(concepts, stars) {
+  const start = Date.now();
+  const stale = new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10);
+  let done = 0;
+  for (const c of concepts) {
+    if (Date.now() - start > STARS_BUDGET_MS) break;
+    const key = starKey(c.name || "");
+    if (!key || (stars[key] && stars[key].at >= stale)) continue;
+    try { noteStars(stars, c, await conceptInfo(c.id)); done++; } catch { /* nächstes Mal */ }
+    await sleep(300);
+  }
+  return done;
+}
+
 async function updateCatalog() {
   const byId = new Map();
   for (const cat of CATEGORIES) {
@@ -99,6 +199,19 @@ async function updateCatalog() {
     }
   }
   if (byId.size < 1000) throw new Error(`nur ${byId.size} Einträge, Katalog wird nicht ersetzt`);
+  const starFile = join(DATA, "psrating.json");
+  const stars = (await readJson(starFile, {})).ratings || {};
+  try {
+    const concepts = await fetchConcepts();
+    const added = await addMissingConcepts(concepts, byId, stars);
+    console.log(`Katalog: ${added} bekannte Spiele aus der Gesamtliste ergänzt`);
+    const done = await updateStars(concepts, stars);
+    const n = Object.values(stars).filter((x) => x.s).length;
+    await writeFile(starFile, JSON.stringify({ updated: new Date().toISOString(), source: "PlayStation Store Spielerwertung", ratings: stars }).replace(/\},"/g, '},\n"') + "\n");
+    console.log(`Spielerwertungen: ${done} abgefragt, ${n} Spiele mit Sternen`);
+  } catch (err) {
+    console.warn(`Katalog-Ergänzung fehlgeschlagen: ${err.message}`);
+  }
   const games = [...byId.values()].sort((a, b) => a.n.localeCompare(b.n, "de"));
   const out = { updated: new Date().toISOString(), source: "PlayStation Store (de-DE)", games };
   await writeFile(join(DATA, "catalog.json"), JSON.stringify(out).replace(/\},\{/g, "},\n{") + "\n");

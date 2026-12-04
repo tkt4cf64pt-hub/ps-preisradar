@@ -56,7 +56,7 @@ const isGameRoute = (k) => k === "spiel" || k === "store";
 const $ = (id) => document.getElementById(id);
 const state = {
   store: [], storeById: new Map(), storeByNorm: new Map(), catalogUpdated: null,
-  releases: [], releasesUpdated: null, ebay: {}, ebayUpdated: null, ratings: {}, ratingsUpdated: null, topRange: "2y",
+  releases: [], releasesUpdated: null, ebay: {}, ebayUpdated: null, ratings: {}, ratingsUpdated: null, stars: {}, starsUpdated: null, topRange: "2y",
   limit: 60, notable: true, dealSort: "off", gameTab: "preise", suggest: [], active: -1,
 };
 const matchCache = new Map();
@@ -112,6 +112,12 @@ const baseName = (n) => String(n).replace(/[™®©]/g, "")
 const storeRating = (g) => (g ? state.ratings[norm(baseName(g.n))] || null : null);
 const reviewsOf = (v) => v.release?.reviews || storeRating(v.store)?.r || null;
 const wikiOf = (v) => v.release?.wiki || storeRating(v.store)?.w || null;
+// Spielerwertung im PS Store (1 bis 5 Sterne)
+const starsOf = (v) => {
+  const s = (v.store && state.stars[norm(baseName(v.store.n))]) || state.stars[norm(baseName(v.title))];
+  return typeof s?.s === "number" ? s.s : null;
+};
+const starText = (n) => `★ ${n.toLocaleString("de-DE", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}`;
 
 function approxDe(a) {
   if (!a) return "Termin offen";
@@ -145,21 +151,21 @@ function pressScore(v) {
   const stars = (s.match(/★/g) || []).length;
   return stars ? stars * 20 : null;
 }
-function scoreOf(rev) {
-  if (!rev) return null;
+function scoreOf(rev, star) {
+  if (!rev) return typeof star === "number" ? { n: star * 20, label: "", text: starText(star), title: "Spielerwertung im PS Store" } : null;
   if (typeof rev.Metacritic === "number") return { n: rev.Metacritic, label: "", title: "Metacritic" };
   if (typeof rev.OpenCritic === "number") return { n: rev.OpenCritic, label: "OC ", title: "OpenCritic: so viele Kritiker empfehlen das Spiel" };
   const vals = PRESS.map((k) => (rev[k] ? pressScore(rev[k]) : null)).filter((x) => x != null && x >= 0 && x <= 100);
-  if (!vals.length) return null;
+  if (!vals.length) return scoreOf(null, star);
   return { n: Math.round(vals.reduce((a, b) => a + b, 0) / vals.length), label: "Ø ", title: `Durchschnitt aus ${vals.length} Magazin-Wertung${vals.length > 1 ? "en" : ""}` };
 }
-function mcBadge(r) {
-  const sc = scoreOf(r?.reviews);
-  return sc ? el("span", { class: `mc ${scoreClass(sc.n)}`, title: sc.title, text: sc.label + sc.n }) : null;
+function mcBadge(r, star) {
+  const sc = scoreOf(r?.reviews, star);
+  return sc ? el("span", { class: `mc ${scoreClass(sc.n)}`, title: sc.title, text: sc.text || sc.label + sc.n }) : null;
 }
-function scorePill(rev) {
-  const sc = scoreOf(rev);
-  return sc ? el("span", { class: `pill ${scoreClass(sc.n)}`, title: sc.title, text: sc.label + sc.n }) : null;
+function scorePill(rev, star) {
+  const sc = scoreOf(rev, star);
+  return sc ? el("span", { class: `pill ${scoreClass(sc.n)}`, title: sc.title, text: sc.text || sc.label + sc.n }) : null;
 }
 
 // ---------- Zuordnung Release <-> PS-Store ----------
@@ -235,7 +241,7 @@ function suggestRow(item, i) {
   if (s) {
     right.append(priceText(s));
     if (s.d > 0) right.append(el("small", { text: `−${s.d} %` }));
-  } else if (mcBadge({ reviews: reviewsOf(v) })) right.append(mcBadge({ reviews: reviewsOf(v) }));
+  } else if (mcBadge({ reviews: reviewsOf(v) }, starsOf(v))) right.append(mcBadge({ reviews: reviewsOf(v) }, starsOf(v)));
   const li = el("li", { role: "option", id: `sg-${i}`, "aria-selected": String(i === state.active) },
     cover(s, v.title, 88),
     el("span", {}, el("span", { class: "s-name", text: v.title }), el("span", { class: "s-meta", text: meta.join(" · ") })),
@@ -334,14 +340,14 @@ function releaseTile(r, mode) {
     meta.push(el("b", { text: priceText(v.store) }));
     if (v.store.d > 0) badge = el("span", { class: "pill pill--hot", text: `−${v.store.d} %` });
   }
-  return tile(v, { badge, badge2: scorePill(reviewsOf(v)), meta });
+  return tile(v, { badge, badge2: scorePill(reviewsOf(v), starsOf(v)), meta });
 }
 
 function dealTile(g) {
   const v = viewOfStore(g);
   return tile(v, {
     badge: el("span", { class: "pill pill--hot", text: `−${g.d} %` }),
-    badge2: scorePill(reviewsOf(v)),
+    badge2: scorePill(reviewsOf(v), starsOf(v)),
     meta: [el("b", { text: euro(g.f) }), el("s", { text: euro(g.b) })],
   });
 }
@@ -364,7 +370,7 @@ function releaseRow(r, mode, rank) {
   const right = el("span", { class: "s-right" });
   if (mode === "soon" && r.date) right.append(el("span", { class: "count", text: countdownText(daysUntil(r.date)) }));
   if (mode !== "soon") {
-    const badge = mcBadge(r);
+    const badge = mcBadge(r, starsOf({ title: r.title, store: s }));
     if (badge) right.append(badge);
     if (s) right.append(el("small", { text: priceText(s) }));
   }
@@ -525,7 +531,7 @@ function topAllList() {
 function storeRow(v, rank) {
   const s = v.store;
   const meta = [s ? s.p : v.release?.platforms.join("/"), v.release?.date ? fmtDate(v.release.date, { year: "numeric" }) : null, v.release?.genre].filter(Boolean).join(" · ");
-  const right = el("span", { class: "s-right" }, mcBadge({ reviews: reviewsOf(v) }), s ? el("small", { text: priceText(s) + (s.d > 0 ? ` −${s.d} %` : "") }) : null);
+  const right = el("span", { class: "s-right" }, mcBadge({ reviews: reviewsOf(v) }, starsOf(v)), s ? el("small", { text: priceText(s) + (s.d > 0 ? ` −${s.d} %` : "") }) : null);
   return el("li", {}, el("a", { class: "row", href: hrefOf(v), style: "text-decoration:none" },
     el("span", { class: `rank${rank <= 3 ? ` is-${rank}` : ""}`, text: String(rank) }),
     cover(s, v.title, 112), el("span", { style: "min-width:0" }, el("span", { class: "s-name", text: v.title }), el("span", { class: "s-meta", text: meta })), right));
@@ -651,6 +657,8 @@ function pageGame(route) {
   const allRev = reviewsOf(v);
   const sc = scoreOf(allRev);
   if (sc) tags.append(el("span", { class: `tag mc ${scoreClass(sc.n)}`, style: "height:auto", title: sc.title, text: sc.label ? `${sc.label === "OC " ? "OpenCritic" : "Presse Ø"} ${sc.n}` : `Metacritic ${sc.n}` }));
+  const stars = starsOf(v);
+  if (stars != null) tags.append(el("span", { class: "tag", title: "Spielerwertung im PS Store", text: `${starText(stars)} Spieler` }));
 
   const watchBtn = el("button", { type: "button", class: "btn" });
   const setWatchText = () => { const on = isWatched(v); watchBtn.setAttribute("aria-pressed", String(on)); watchBtn.textContent = on ? "♥ Gemerkt" : "♡ Merken"; };
@@ -693,7 +701,8 @@ function pageGame(route) {
         if (typeof rev.OpenCritic === "number") scores.append(el("div", { class: `score score--big ${scoreClass(rev.OpenCritic)}` }, el("b", { text: `${rev.OpenCritic}%` }), el("span", { text: "OpenCritic empfiehlt" })));
         for (const k of REVIEW_ORDER) if (rev[k]) scores.append(el("div", { class: "score" }, el("b", { text: rev[k] }), el("span", { text: k })));
       }
-      panel.replaceChildren(el("div", { class: "card" }, el("div", { class: "card__head" }, el("h3", { text: "Wertungen" }), el("span", { text: "Quelle: Wikipedia" })),
+      if (stars != null) scores.append(el("div", { class: `score score--big ${scoreClass(stars * 20)}` }, el("b", { text: starText(stars) }), el("span", { text: "PS-Store-Spieler" })));
+      panel.replaceChildren(el("div", { class: "card" }, el("div", { class: "card__head" }, el("h3", { text: "Wertungen" }), el("span", { text: "Wikipedia und PS Store" })),
         scores.childElementCount ? scores : el("p", { class: "none", text: upcoming ? "Noch nicht erschienen, Wertungen folgen nach dem Release." : "Keine Wertungen gefunden." })));
     } else if (state.gameTab === "infos") {
       const facts = el("dl", { class: "facts" });
@@ -863,6 +872,14 @@ async function refresh() {
       changed = true;
     }
   } catch { /* noch keine Store-Wertungen */ }
+  try {
+    const st = await getJson("data/psrating.json");
+    if (st.updated !== state.starsUpdated && st.ratings && typeof st.ratings === "object") {
+      state.stars = st.ratings;
+      state.starsUpdated = st.updated || null;
+      changed = true;
+    }
+  } catch { /* noch keine Spielerwertungen */ }
   if (changed) {
     matchCache.clear();
     const y = window.scrollY;
