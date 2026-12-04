@@ -43,7 +43,8 @@ aktualisiert sich von selbst.
 - **Disc-Preise:** eBay über die offizielle Browse API (`scripts/ebay.mjs`, alle 12 Stunden,
   `data/ebay.json`): günstigstes Sofort-Kaufen-Angebot neu und gebraucht inklusive Versand, für
   bekannte Spiele der letzten zwei Jahre und Vorbestellungen der nächsten 60 Tage. Dafür braucht
-  das Repo die Secrets `EBAY_CLIENT_ID` und `EBAY_CLIENT_SECRET`. idealo, Amazon, MediaMarkt und
+  das Repo die Secrets `EBAY_CLIENT_ID` und `EBAY_CLIENT_SECRET`
+  (Settings → Secrets and variables → Actions). idealo, Amazon, MediaMarkt und
   Saturn blockieren automatische Abrufe, dort gibt es Links zur Suche.
 
 ## Lokal ansehen
