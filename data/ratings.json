@@ -1,4 +1,4 @@
-{"updated":"2026-12-10T12:47:58.736Z","source":"Wikipedia (Video game reviews)","ratings":{"140":{"w":"140 (video game)","r":{"Metacritic":80,"OpenCritic":39,"IGN":"8/10","GameSpot":"7/10","Eurogamer":"8/10"}},
+{"updated":"2026-12-11T12:29:23.925Z","source":"Wikipedia (Video game reviews)","ratings":{"140":{"w":"140 (video game)","r":{"Metacritic":80,"OpenCritic":39,"IGN":"8/10","GameSpot":"7/10","Eurogamer":"8/10"}},
 "1001 spikes":{"w":"1001 Spikes","r":{"Metacritic":83,"IGN":"8/10","Famitsu":"32/40"}},
 "112 operator":{"w":"112 Operator","r":{"Metacritic":73}},
 "13 sentinels aegis rim":{"w":"13 Sentinels: Aegis Rim","r":{"Metacritic":85,"OpenCritic":97,"IGN":"8/10","GameSpot":"9/10","Game Informer":"8/10","Famitsu":"9/10","Eurogamer":"Essential","Destructoid":"8.5/10"}},
@@ -1781,7 +1781,6 @@
 "badland":{"w":"Badland (video game)","r":{"Metacritic":85}},
 "bastion":{"w":"Bastion (video game)","r":{"Metacritic":86,"IGN":"9/10","GameSpot":"8.5/10","Game Informer":"9.25/10","Eurogamer":"8/10"}},
 "batman arkham knight":{"w":"Batman: Arkham Knight","r":{"Metacritic":87,"OpenCritic":82,"IGN":"9.2/10","GameSpot":"7/10","Game Informer":"9.5/10","Destructoid":"7/10","GamesRadar+":"4/5","Polygon":"10/10"}},
-"bioshock the collection":{"w":"BioShock: The Collection","r":{"Metacritic":84,"IGN":"8.2/10"}},
 "bouncy bullets":{"w":"Bouncy Bullets","r":{"Metacritic":61}},
 "broken age":{"w":"Broken Age","r":{"Metacritic":76,"OpenCritic":69,"IGN":"9.5/10","GameSpot":"7/10","Game Informer":"8.5/10","Eurogamer":"7/10","Destructoid":"9.5/10","Polygon":"8/10"}},
 "call of duty advanced warfare":{"w":"Call of Duty: Advanced Warfare","r":{"Metacritic":78,"IGN":"9.1/10","GameSpot":"8/10","Game Informer":"9/10","Polygon":"9/10"}},
@@ -1814,7 +1813,6 @@
 "mekorama":{"w":"Mekorama","r":{"Metacritic":81,"Famitsu":"30/40"}},
 "othercide":{"w":"Othercide","r":{"Metacritic":78,"OpenCritic":68,"IGN":"9/10","GameSpot":"8/10","PC Gamer":"76/100"}},
 "shovel knight treasure trove":{"w":"Shovel Knight","r":{"Metacritic":92,"IGN":"9/10","GameSpot":"7/10","Eurogamer":"7/10"}},
-"steamworld dig 2":{"w":"SteamWorld Dig 2","r":{"Metacritic":88,"IGN":"8.8/10","GameSpot":"9/10","Game Informer":"8.5/10","Destructoid":"8.5/10"}},
 "super meat boy":{"w":"Super Meat Boy","r":{"Metacritic":90,"OpenCritic":96,"IGN":"9/10","Game Informer":"9/10","Eurogamer":"9/10","GamesRadar+":"9/10"}},
 "the surge":{"w":"The Surge","r":{"Metacritic":72,"IGN":"7.9/10","GameSpot":"7/10","Game Informer":"7/10","PC Gamer":"60/100","Destructoid":"6.5/10","Polygon":"8/10"}},
 "the unfinished swan":{"w":"The Unfinished Swan","r":{"Metacritic":79,"IGN":"9.0/10","GameSpot":"6.5/10","Game Informer":"8/10","Eurogamer":"6/10","Destructoid":"7.5/10","GamesRadar+":"4/5"}},
@@ -1824,4 +1822,7 @@
 "mercenary kings reloaded edition":{"w":"Mercenary Kings","r":{"Metacritic":76}},
 "pumped bmx":{"w":"Pumped BMX","r":{"Metacritic":56}},
 "vader immortal a star wars vr series":{"w":"Vader Immortal: A Star Wars VR Series","r":{"Metacritic":69}},
-"neverending nightmares":{"w":"Neverending Nightmares","r":{"Metacritic":68,"GameSpot":"7/10","Game Informer":"78/100","Eurogamer":"70/100","Destructoid":"70/100"}}}}
+"neverending nightmares":{"w":"Neverending Nightmares","r":{"Metacritic":68,"GameSpot":"7/10","Game Informer":"78/100","Eurogamer":"70/100","Destructoid":"70/100"}},
+"nidhogg":{"w":"Nidhogg (video game)","r":{"Metacritic":81,"IGN":"9/10","Game Informer":"7.5/10","Eurogamer":"9/10","Destructoid":"90%","Polygon":"8/10"}},
+"pix the cat":{"w":"Pix the Cat","r":{"Metacritic":80}},
+"steamworld heist":{"w":"SteamWorld Heist","r":{"Metacritic":86,"IGN":"8.8/10","Destructoid":"8.5/10"}}}}
