@@ -1,4 +1,4 @@
-{"updated":"2026-12-21T20:22:08.559Z","source":"Wikipedia (Video game reviews)","ratings":{"140":{"w":"140 (video game)","r":{"Metacritic":80,"OpenCritic":39,"IGN":"8/10","GameSpot":"7/10","Eurogamer":"8/10"}},
+{"updated":"2026-12-22T18:06:01.805Z","source":"Wikipedia (Video game reviews)","ratings":{"140":{"w":"140 (video game)","r":{"Metacritic":80,"OpenCritic":39,"IGN":"8/10","GameSpot":"7/10","Eurogamer":"8/10"}},
 "1001 spikes":{"w":"1001 Spikes","r":{"Metacritic":83,"IGN":"8/10","Famitsu":"32/40"}},
 "112 operator":{"w":"112 Operator","r":{"Metacritic":73}},
 "13 sentinels aegis rim":{"w":"13 Sentinels: Aegis Rim","r":{"Metacritic":85,"OpenCritic":97,"IGN":"8/10","GameSpot":"9/10","Game Informer":"8/10","Famitsu":"9/10","Eurogamer":"Essential","Destructoid":"8.5/10"}},
@@ -1807,7 +1807,6 @@
 "hue":{"w":"Hue (video game)","r":{"Metacritic":79}},
 "hyper void":{"w":"Hyper Void","r":{"Metacritic":70}},
 "jojo s bizarre adventure eyes of heaven":{"w":"JoJo's Bizarre Adventure: Eyes of Heaven","r":{"Metacritic":61,"GameSpot":"6/10","Famitsu":"34/40","Destructoid":"4.5/10"}},
-"knock knock":{"w":"Knock-Knock (video game)","r":{"Metacritic":70}},
 "lara croft go":{"w":"Lara Croft Go","r":{"Metacritic":83,"IGN":"8.5/10","Game Informer":"8/10"}},
 "marvel vs capcom infinite":{"w":"Marvel vs. Capcom: Infinite","r":{"Metacritic":69,"IGN":"7.7/10","GameSpot":"8/10","Game Informer":"8.25/10","Destructoid":"7.5/10","GamesRadar+":"3/5","Polygon":"7.7/10"}},
 "mekorama":{"w":"Mekorama","r":{"Metacritic":81,"Famitsu":"30/40"}},
@@ -1827,4 +1826,7 @@
 "steamworld heist":{"w":"SteamWorld Heist","r":{"Metacritic":86,"IGN":"8.8/10","Destructoid":"8.5/10"}},
 "octodad dadliest catch":{"w":"Octodad: Dadliest Catch","r":{"Metacritic":69,"IGN":"7.8/10","GameSpot":"6/10","Game Informer":"5.75/10","Eurogamer":"7/10","Destructoid":"8/10","GamesRadar+":"3.5/5"}},
 "dome keeper":{"w":"Dome Keeper","r":{"Metacritic":76,"PC Gamer":"80/100"}},
-"street fighter v champion edition":{"w":"Street Fighter V","r":{"Metacritic":74,"IGN":"8/10","GameSpot":"7/10","Game Informer":"7.25/10","Famitsu":"35/40","Eurogamer":"70","Destructoid":"8/10","GamesRadar+":"4.5/5","Polygon":"6.5"}}}}
+"street fighter v champion edition":{"w":"Street Fighter V","r":{"Metacritic":74,"IGN":"8/10","GameSpot":"7/10","Game Informer":"7.25/10","Famitsu":"35/40","Eurogamer":"70","Destructoid":"8/10","GamesRadar+":"4.5/5","Polygon":"6.5"}},
+"risk of rain":{"w":"Risk of Rain","r":{"Metacritic":77,"OpenCritic":73,"GameSpot":"8/10","Game Informer":"7.5/10","Eurogamer":"8/10","Polygon":"8.5/10"}},
+"steamworld dig 2":{"w":"SteamWorld Dig 2","r":{"Metacritic":88,"IGN":"8.8/10","GameSpot":"9/10","Game Informer":"8.5/10","Destructoid":"8.5/10"}},
+"the swindle":{"w":"The Swindle (video game)","r":{"Metacritic":70,"OpenCritic":33}}}}
